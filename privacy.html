@@ -779,6 +779,57 @@ html{scroll-behavior:smooth}
 .founder-story p{color:var(--muted);font-size:17.5px}
 @media (max-width:860px){.val-grid{grid-template-columns:1fr}.about-hero{padding:90px 0 80px}}
 
+/* ============ v9: top bar, calculator, included ============ */
+.topbar{background:linear-gradient(90deg,#147F76,#0D3A41 60%,#8C6A2E);color:#fff;font-size:13.5px;position:relative;z-index:30}
+.topbar .wrap{display:flex;justify-content:center;gap:14px;align-items:center;min-height:36px;flex-wrap:wrap;text-align:center}
+.topbar b{color:var(--gold-soft)}
+.topbar a{color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--gold)}
+.page-index .site-header.overlay{top:36px;transition:top .3s,background .35s,box-shadow .35s}
+.page-index .site-header.overlay.scrolled{top:0}
+@media (max-width:600px){.topbar{font-size:12px}.topbar .wrap{min-height:44px;gap:6px}.page-index .site-header.overlay{top:44px}}
+
+.calc-band{background:radial-gradient(50% 80% at 0% 0%,var(--mint),transparent 60%),radial-gradient(50% 80% at 100% 100%,var(--sand),transparent 60%),#FFFDF9}
+.calc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:36px}
+.calc-head h2{margin:0}
+.calc{display:grid;grid-template-columns:.85fr 1.15fr;gap:24px;align-items:stretch}
+.calc-in{background:linear-gradient(160deg,var(--ink),var(--ink-2));color:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:16px}
+.calc-in label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:rgba(255,255,255,.9)}
+.calc-in small{font-weight:400;color:rgba(255,255,255,.6)}
+.calc-in input[type=number],.calc-in select{font:inherit;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.07);color:#fff}
+.calc-in select option{color:var(--ink)}
+.calc-in input:focus,.calc-in select:focus{outline:2px solid var(--teal);outline-offset:1px}
+.cur{display:flex;gap:8px}
+.cur label{flex-direction:row}
+.cur input{position:absolute;opacity:0}
+.cur span{padding:8px 16px;border-radius:999px;border:1px solid rgba(255,255,255,.25);cursor:pointer;font-weight:600}
+.cur input:checked+span{background:var(--teal);color:var(--ink);border-color:var(--teal)}
+.cur input:focus-visible+span{outline:2px solid var(--gold)}
+.calc-out{background:#fff;border:1px solid var(--line);border-radius:20px;padding:26px}
+.calc-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}
+.calc-kpis>div{background:var(--paper);border-radius:14px;padding:14px}
+.calc-kpis .k{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.calc-kpis .v{display:block;font-family:var(--display);font-size:clamp(22px,2.6vw,30px);font-weight:600;color:var(--teal-text);margin:6px 0 2px;letter-spacing:-.02em}
+.calc-kpis .s{font-size:12.5px;color:var(--muted)}
+#c-chart{width:100%;height:auto;display:block}
+.link-under.dark{color:var(--ink)}
+
+.included{background:radial-gradient(55% 80% at 100% 0%,var(--sky),transparent 60%),var(--paper)}
+.inc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.inc{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:24px 22px;transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.inc:hover{transform:translateY(-6px);box-shadow:0 26px 50px -32px rgba(8,38,43,.5)}
+.inc-n{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:12px;background:linear-gradient(140deg,var(--ink),#147F76);color:var(--gold-soft);font-family:var(--mono);font-size:13px;margin-bottom:14px}
+.inc:nth-child(4n+2) .inc-n{background:linear-gradient(140deg,#8C6A2E,var(--gold));color:#fff}
+.inc:nth-child(4n+3) .inc-n{background:linear-gradient(140deg,#2B4C7E,#5B8BD0);color:#fff}
+.inc:nth-child(4n) .inc-n{background:linear-gradient(140deg,#147F76,var(--teal));color:var(--ink)}
+.inc h3{font-size:19px;font-weight:600;margin:0 0 6px}
+.inc p{color:var(--muted);font-size:14.5px;margin:0 0 12px}
+.inc ul{list-style:none;margin:0;padding:12px 0 0;border-top:1px solid var(--line)}
+.inc li{position:relative;padding-left:22px;font-size:14px;margin-bottom:7px}
+.inc li::before{content:"";position:absolute;left:2px;top:6px;width:10px;height:6px;border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg)}
+@media (max-width:1000px){.inc-grid{grid-template-columns:1fr 1fr}.calc{grid-template-columns:1fr}}
+@media (max-width:860px){.calc-head{grid-template-columns:1fr;gap:16px}}
+@media (max-width:600px){.inc-grid{grid-template-columns:1fr}.calc-kpis{grid-template-columns:1fr}}
+
 </style>
 </head>
 <body id="top" class="page-privacy">
@@ -788,12 +839,14 @@ html{scroll-behavior:smooth}
 <symbol id="b-wa" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#25D366"/><g transform="translate(6.4 6.4) scale(.8)"><path fill="#fff" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.94L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41"/></g></symbol>
 <symbol id="b-li" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#0A66C2"/><path fill="#fff" d="M9.6 12.6h3.5V24H9.6zM11.35 7a2.03 2.03 0 1 1 0 4.06 2.03 2.03 0 0 1 0-4.06M15.3 12.6h3.36v1.56h.05c.47-.88 1.61-1.81 3.32-1.81 3.55 0 4.2 2.33 4.2 5.37V24h-3.5v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V24H15.3z"/></symbol>
 </defs></svg>
+<div class="topbar"><div class="wrap"><span><b>Founding pilot</b> · 20 places for the 2027–28 cycle</span><a href="/pilot.html">See what's included →</a></div></div>
 <header class="site-header" id="top-bar">
   <div class="wrap">
     <a class="brand" href="/" aria-label="AdmitSage home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="31.2" cy="60" r="5.3" fill="#000"/></mask></defs><g mask="url(#m)"><line x1="10" y1="60" x2="90" y2="60" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6 5" stroke-linecap="round" opacity=".85"/><line x1="50" y1="16" x2="79" y2="84" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/><line x1="21" y1="84" x2="50" y2="16" stroke="#2EC4B6" stroke-width="10" stroke-linecap="round"/></g><circle cx="31.2" cy="60" r="7.5" fill="none" stroke="#2EC4B6" stroke-width="4.5"/></svg><span>AdmitSage</span></a>
     <nav class="nav" aria-label="Main">
       <a href="/about.html">About</a>
       <a href="/worth-report.html">Worth Report</a>
+      <a href="/#calculator">Calculator</a>
       <a href="/pilot.html">Founding pilot</a>
       <span class="social"><a class="icon-btn" href="https://www.linkedin.com/company/admit-sage/" target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href="https://wa.me/919999443175" target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></span>
       <a class="btn-ghost" href="/#join">Join the waitlist</a>
@@ -1000,7 +1053,7 @@ html{scroll-behavior:smooth}
   });
 
   // reveal targets
-  var sel='.why-grid > .why-card, .prog-grid > .prog, .school-grid > .school, .timeline > li, main section .wrap > *, main section .services > .service, main section .grid > *, main section .stats > .stat, .values li, .kpis > .kpi';
+  var sel='.inc-grid > .inc, .why-grid > .why-card, .prog-grid > .prog, .school-grid > .school, .timeline > li, main section .wrap > *, main section .services > .service, main section .grid > *, main section .stats > .stat, .values li, .kpis > .kpi';
   $(sel).forEach(function(el){
     if(el.closest('.cover')||el.closest('.hero'))return;
     if(el.matches('.photo-band, .chart, .report-card, .table-wrap'))return;
