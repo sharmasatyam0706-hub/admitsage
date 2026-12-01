@@ -810,7 +810,15 @@ html{scroll-behavior:smooth}
         <div class="stat"><div class="n">$520K+</div><div class="l">In scholarships won<sup>†</sup></div></div>
         <div class="stat"><div class="n">27+</div><div class="l">International applicants mentored<sup>†</sup></div></div>
       </div>
-      <div class="schools"><span class="schools-l">Students admitted to</span><ul><li>Carnegie Mellon Tepper</li><li>USC Marshall</li><li>Georgetown McDonough</li><li>Rochester Simon</li><li>UNC Kenan-Flagler</li></ul></div>
+      <p class="schools-l" style="margin:28px 0 12px">Students admitted to</p>
+      <div class="uni-row">
+        <div class="uni" style="--c1:#C41230"><div class="uni-logo tile"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#990000"><div class="uni-logo tile"><img src="/logo-marshall.png" alt="USC Marshall School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#041E42"><div class="uni-logo"><img src="/logo-mcdonough.png" alt="Georgetown University McDonough School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#003B71"><div class="uni-logo"><img src="/logo-simon.png" alt="University of Rochester Simon Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#4B9CD3"><div class="uni-logo"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#B31B1B"><div class="uni-logo"><img src="/logo-cornell.png" alt="Cornell SC Johnson College of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+      </div>
       <p class="footnote">† Includes applicants coached and mentored by our founder before AdmitSage was founded, including on GMAT Club.</p>
     </div>
   </div>
@@ -985,8 +993,7 @@ html{scroll-behavior:smooth}
 
 
   // school logo carousel: continuous scroll, pause on hover, arrows
-  var ur=document.querySelector('.uni-row');
-  if(ur){
+  $('.uni-row').forEach(function(ur){
     var box=document.createElement('div');box.className='uni-marquee';ur.parentNode.insertBefore(box,ur);box.appendChild(ur);
     ur.classList.add('uni-track');
     var prev=document.createElement('button'),next=document.createElement('button');
@@ -1004,7 +1011,7 @@ html{scroll-behavior:smooth}
     if(!reduce){(function loop(){var step=hover?0:speed;if(boost){var b=boost*0.12;if(Math.abs(b)<0.5)b=boost;boost-=b;step+=b;}
       x+=step;if(setW){if(x>=setW)x-=setW;if(x<0)x+=setW;}
       ur.style.transform='translate3d('+(-x).toFixed(2)+'px,0,0)';requestAnimationFrame(loop);})();}
-  }
+  });
 
   // reveal targets
   var sel='.why-grid > .why-card, .prog-grid > .prog, .school-grid > .school, .timeline > li, main section .wrap > *, main section .services > .service, main section .grid > *, main section .stats > .stat, .values li, .kpis > .kpi';

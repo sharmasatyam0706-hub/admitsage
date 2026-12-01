@@ -779,7 +779,7 @@ html{scroll-behavior:smooth}
         <figcaption><strong>Satyam Sharma</strong><span>Founder</span></figcaption>
       </figure>
     </div>
-    <p class="proof"><span class="live-dot" aria-hidden="true"></span><span>Round 1, 2026: <strong>8 of 8 admitted</strong></span><span class="sep" aria-hidden="true">·</span><span>Admits include <span class="rot" aria-live="off"><span>Carnegie Mellon Tepper</span><span>USC Marshall</span><span>Georgetown McDonough</span><span>Rochester Simon</span><span>UNC Kenan-Flagler</span></span></span></p>
+    <p class="proof"><span class="live-dot" aria-hidden="true"></span><span>Round 1, 2026: <strong>8 of 8 admitted</strong></span><span class="sep" aria-hidden="true">·</span><span>Admits include <span class="rot" aria-live="off"><span>Carnegie Mellon Tepper</span><span>USC Marshall</span><span>Georgetown McDonough</span><span>Rochester Simon</span><span>UNC Kenan-Flagler</span><span>Cornell Johnson</span></span></span></p>
     <div class="cover-foot">
       <p>AdmitSage prices every option you are considering in cost, loan repayments, likely salary, visa risk and the year it pays back. Then we help you get into the right one.</p>
       <div class="hero-actions">
@@ -808,6 +808,7 @@ html{scroll-behavior:smooth}
         <div class="uni" style="--c1:#041E42"><div class="uni-logo"><img src="/logo-mcdonough.png" alt="Georgetown University McDonough School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
         <div class="uni" style="--c1:#003B71"><div class="uni-logo"><img src="/logo-simon.png" alt="University of Rochester Simon Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
         <div class="uni" style="--c1:#4B9CD3"><div class="uni-logo"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#B31B1B"><div class="uni-logo"><img src="/logo-cornell.png" alt="Cornell SC Johnson College of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
       </div>
       <p class="small" style="margin:18px 0 0">All eight were admitted to one of their top 3 choices.</p>
     </div>
@@ -1185,8 +1186,7 @@ html{scroll-behavior:smooth}
 
 
   // school logo carousel: continuous scroll, pause on hover, arrows
-  var ur=document.querySelector('.uni-row');
-  if(ur){
+  $('.uni-row').forEach(function(ur){
     var box=document.createElement('div');box.className='uni-marquee';ur.parentNode.insertBefore(box,ur);box.appendChild(ur);
     ur.classList.add('uni-track');
     var prev=document.createElement('button'),next=document.createElement('button');
@@ -1204,7 +1204,7 @@ html{scroll-behavior:smooth}
     if(!reduce){(function loop(){var step=hover?0:speed;if(boost){var b=boost*0.12;if(Math.abs(b)<0.5)b=boost;boost-=b;step+=b;}
       x+=step;if(setW){if(x>=setW)x-=setW;if(x<0)x+=setW;}
       ur.style.transform='translate3d('+(-x).toFixed(2)+'px,0,0)';requestAnimationFrame(loop);})();}
-  }
+  });
 
   // reveal targets
   var sel='.why-grid > .why-card, .prog-grid > .prog, .school-grid > .school, .timeline > li, main section .wrap > *, main section .services > .service, main section .grid > *, main section .stats > .stat, .values li, .kpis > .kpi';

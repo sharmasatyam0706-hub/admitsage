@@ -1007,8 +1007,7 @@ html{scroll-behavior:smooth}
 
 
   // school logo carousel: continuous scroll, pause on hover, arrows
-  var ur=document.querySelector('.uni-row');
-  if(ur){
+  $('.uni-row').forEach(function(ur){
     var box=document.createElement('div');box.className='uni-marquee';ur.parentNode.insertBefore(box,ur);box.appendChild(ur);
     ur.classList.add('uni-track');
     var prev=document.createElement('button'),next=document.createElement('button');
@@ -1026,7 +1025,7 @@ html{scroll-behavior:smooth}
     if(!reduce){(function loop(){var step=hover?0:speed;if(boost){var b=boost*0.12;if(Math.abs(b)<0.5)b=boost;boost-=b;step+=b;}
       x+=step;if(setW){if(x>=setW)x-=setW;if(x<0)x+=setW;}
       ur.style.transform='translate3d('+(-x).toFixed(2)+'px,0,0)';requestAnimationFrame(loop);})();}
-  }
+  });
 
   // reveal targets
   var sel='.why-grid > .why-card, .prog-grid > .prog, .school-grid > .school, .timeline > li, main section .wrap > *, main section .services > .service, main section .grid > *, main section .stats > .stat, .values li, .kpis > .kpi';
