@@ -1118,6 +1118,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .ab-solo .ab-portrait{justify-self:center;max-width:340px}
 .ab-hero:has(.ab-solo){padding:90px 0 80px}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.globe-3d{display:flex;flex-direction:column;align-items:center}
+.globe-3d canvas{width:100%;max-width:520px;aspect-ratio:1;display:block;cursor:grab;touch-action:pan-y}
+.globe-3d canvas:active{cursor:grabbing}
+.globe-3d .globe-legend{justify-content:center}
+@media (max-width:900px){.globe-grid{grid-template-columns:1fr}.globe-3d canvas{max-width:360px}}
 
 </style>
 </head>
@@ -1202,7 +1207,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <div class="foot-grid">
       <div class="foot-brand">
         <a class="brand" href="/" aria-label="AdmitSage home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="31.2" cy="60" r="5.3" fill="#000"/></mask></defs><g mask="url(#m)"><line x1="10" y1="60" x2="90" y2="60" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6 5" stroke-linecap="round" opacity=".85"/><line x1="50" y1="16" x2="79" y2="84" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/><line x1="21" y1="84" x2="50" y2="16" stroke="#2EC4B6" stroke-width="10" stroke-linecap="round"/></g><circle cx="31.2" cy="60" r="7.5" fill="none" stroke="#2EC4B6" stroke-width="4.5"/></svg><span>AdmitSage</span></a>
-        <p>An independent MBA and Master's admissions advisory. We price every option, then help you get in.</p>
+        <p>An MBA and Master's admissions advisory. We price every option, then help you get in.</p>
         <div class="social foot-social"><a class="icon-btn" href= + LI +  target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href= + WA +  target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></div>
       </div>
       <div>
