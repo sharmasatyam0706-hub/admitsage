@@ -1189,6 +1189,34 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 /* 4. CTA: teal-to-gold */
 .page-about .cta{background:linear-gradient(110deg,#0F4A4F,#147F76 45%,#B7863A)}
 
+/* ============ v20: comparison reframed ============ */
+.compare{background:radial-gradient(50% 70% at 0% 0%,rgba(46,196,182,.14),transparent 60%),radial-gradient(50% 70% at 100% 100%,rgba(217,168,91,.16),transparent 60%),linear-gradient(180deg,#F5FBFA,#FFF9EF)}
+.cmp{border:0;border-radius:26px;overflow:visible;background:#fff;box-shadow:0 40px 80px -50px rgba(8,38,43,.45),0 0 0 1px rgba(8,38,43,.06);padding:0 0 0 0}
+.cmp-row{grid-template-columns:1fr 1.15fr 1.35fr;align-items:stretch}
+.cmp-row>span{display:flex;align-items:center;padding:22px 26px;border-top:1px solid rgba(8,38,43,.07);font-size:16px;line-height:1.45}
+.cmp-k{font-weight:700;color:var(--ink);font-size:16.5px!important}
+.cmp-old{background:transparent!important;color:#6B7B7E;text-decoration:none!important;gap:12px}
+.cmp-old::before{content:"";flex:0 0 22px;width:22px;height:22px;border-radius:50%;background:#F3E4E1 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M5 5l6 6M11 5l-6 6' stroke='%23B5554A' stroke-width='1.8' stroke-linecap='round'/%3E%3C/svg%3E") center/12px no-repeat;margin:0!important}
+.cmp-new{position:relative;gap:12px;padding-left:26px!important;background:linear-gradient(90deg,rgba(46,196,182,.10),rgba(46,196,182,.04))!important;border-left:2px solid #2EC4B6;border-right:2px solid #2EC4B6}
+.cmp-new::before{position:static!important;flex:0 0 22px;width:22px!important;height:22px!important;margin:0!important;background-size:13px!important}
+.cmp-head>span{padding:20px 26px;border-top:0}
+.cmp-head>span:nth-child(1){border-top-left-radius:26px}
+.cmp-head>span:nth-child(2){background:transparent;color:#8A9799}
+.cmp-head>span:nth-child(3){position:relative;border-radius:18px 18px 0 0;margin-top:-14px;padding-top:30px;background:linear-gradient(120deg,#147F76,#0F4A4F);color:#fff;font-weight:600;letter-spacing:.16em;box-shadow:0 -10px 30px -12px rgba(20,127,118,.6)}
+.cmp-row:last-child .cmp-new{border-bottom:2px solid #2EC4B6;border-radius:0 0 18px 18px;margin-bottom:-14px;padding-bottom:36px;background:linear-gradient(180deg,rgba(46,196,182,.10),rgba(46,196,182,.16))!important;box-shadow:0 24px 40px -24px rgba(20,127,118,.55)}
+.cmp-row:not(.cmp-head):hover>span:not(.cmp-new){background:rgba(8,38,43,.02)!important}
+.cmp-foot{display:inline-flex;align-items:center;gap:12px;margin-top:44px;padding:16px 24px;border-radius:999px;background:linear-gradient(90deg,#0F4A4F,#147F76);color:#fff!important;font-size:clamp(16px,1.8vw,19px)!important;box-shadow:0 20px 40px -24px rgba(15,74,79,.7)}
+.cmp-foot::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px rgba(217,168,91,.3)}
+@media (max-width:700px){
+ .cmp{border-radius:20px;overflow:hidden}
+ .cmp-row{grid-template-columns:1fr}
+ .cmp-row>span{padding:14px 18px}
+ .cmp-k{background:linear-gradient(90deg,#0F4A4F,#147F76)!important;color:#fff!important}
+ .cmp-old{font-size:15px}
+ .cmp-new,.cmp-row:last-child .cmp-new{border:0;border-radius:0;margin:0;padding-bottom:14px;box-shadow:none}
+ .cmp-foot{border-radius:18px}
+}
+
 </style>
 </head>
 <body id="top" class="page-about">
