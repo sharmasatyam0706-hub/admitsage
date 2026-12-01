@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* AdmitSage — shared styles for inner pages (matches index.html tokens) */
 :root{
@@ -748,6 +748,36 @@ html{scroll-behavior:smooth}
 .q-by{gap:0}
 .nudge{border-left-width:4px}
 .why-head{grid-template-columns:1fr}
+
+/* ============ About redesign ============ */
+:root{--serif:"Fraunces",Georgia,"Times New Roman",serif}
+.accent-serif{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--teal-text)}
+.about-hero{position:relative;overflow:hidden;color:#fff;padding:120px 0 110px;background:radial-gradient(120% 120% at 100% 0%,#0F4A4F 0%,var(--ink) 50%,#061C20 100%)}
+.about-hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px}
+.about-hero::after{content:"";position:absolute;width:620px;height:620px;right:-160px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(217,168,91,.28),transparent 65%)}
+.about-hero .wrap{position:relative;z-index:1}
+.about-hero h1{font-size:clamp(38px,5.8vw,68px);font-weight:500;max-width:980px;line-height:1.05}
+.about-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--teal)}
+.mission-band{background:radial-gradient(60% 90% at 100% 0%,var(--sand),transparent 60%),#FFFDF9}
+.mission-band .statement-sm{font-size:clamp(28px,3.6vw,46px)}
+.values-band{background:radial-gradient(55% 80% at 0% 0%,var(--mint),transparent 60%),radial-gradient(55% 80% at 100% 100%,var(--sky),transparent 60%),var(--paper)}
+.big-line{font-family:var(--display);font-size:clamp(26px,3.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 44px;max-width:900px}
+.val-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.val-card{position:relative;background:#fff;border-radius:20px;padding:34px 32px 30px;border:1px solid var(--line);overflow:hidden;transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.val-card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--teal),var(--gold))}
+.val-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(8,38,43,.5)}
+.val-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;color:#fff;background:linear-gradient(140deg,var(--ink),#147F76);margin-bottom:18px}
+.val-card:nth-child(2) .val-ic{background:linear-gradient(140deg,#8C6A2E,var(--gold))}
+.val-card:nth-child(3) .val-ic{background:linear-gradient(140deg,#2B4C7E,#5B8BD0)}
+.val-card:nth-child(4) .val-ic{background:linear-gradient(140deg,#147F76,var(--teal))}
+.val-ic svg{width:26px;height:26px}
+.val-n{position:absolute;right:26px;top:22px;font-family:var(--serif);font-style:italic;font-size:44px;color:rgba(8,38,43,.08)}
+.val-card h3{font-size:24px;font-weight:600;margin:0 0 10px}
+.val-card p{color:var(--muted);margin:0;font-size:16.5px}
+.founder-band{background:radial-gradient(50% 70% at 100% 100%,var(--sand),transparent 60%),#FFFDF9}
+.founder-story .lede{font-family:var(--display);font-size:clamp(21px,2.2vw,27px);line-height:1.35;color:var(--ink);margin-bottom:22px}
+.founder-story p{color:var(--muted);font-size:17.5px}
+@media (max-width:860px){.val-grid{grid-template-columns:1fr}.about-hero{padding:90px 0 80px}}
 
 </style>
 </head>

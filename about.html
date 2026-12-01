@@ -18,7 +18,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* AdmitSage — shared styles for inner pages (matches index.html tokens) */
 :root{
@@ -749,6 +749,36 @@ html{scroll-behavior:smooth}
 .nudge{border-left-width:4px}
 .why-head{grid-template-columns:1fr}
 
+/* ============ About redesign ============ */
+:root{--serif:"Fraunces",Georgia,"Times New Roman",serif}
+.accent-serif{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--teal-text)}
+.about-hero{position:relative;overflow:hidden;color:#fff;padding:120px 0 110px;background:radial-gradient(120% 120% at 100% 0%,#0F4A4F 0%,var(--ink) 50%,#061C20 100%)}
+.about-hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px}
+.about-hero::after{content:"";position:absolute;width:620px;height:620px;right:-160px;top:-260px;border-radius:50%;background:radial-gradient(circle,rgba(217,168,91,.28),transparent 65%)}
+.about-hero .wrap{position:relative;z-index:1}
+.about-hero h1{font-size:clamp(38px,5.8vw,68px);font-weight:500;max-width:980px;line-height:1.05}
+.about-hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;color:var(--teal)}
+.mission-band{background:radial-gradient(60% 90% at 100% 0%,var(--sand),transparent 60%),#FFFDF9}
+.mission-band .statement-sm{font-size:clamp(28px,3.6vw,46px)}
+.values-band{background:radial-gradient(55% 80% at 0% 0%,var(--mint),transparent 60%),radial-gradient(55% 80% at 100% 100%,var(--sky),transparent 60%),var(--paper)}
+.big-line{font-family:var(--display);font-size:clamp(26px,3.4vw,42px);line-height:1.15;letter-spacing:-.02em;margin:0 0 44px;max-width:900px}
+.val-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.val-card{position:relative;background:#fff;border-radius:20px;padding:34px 32px 30px;border:1px solid var(--line);overflow:hidden;transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.val-card::after{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(180deg,var(--teal),var(--gold))}
+.val-card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -36px rgba(8,38,43,.5)}
+.val-ic{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;color:#fff;background:linear-gradient(140deg,var(--ink),#147F76);margin-bottom:18px}
+.val-card:nth-child(2) .val-ic{background:linear-gradient(140deg,#8C6A2E,var(--gold))}
+.val-card:nth-child(3) .val-ic{background:linear-gradient(140deg,#2B4C7E,#5B8BD0)}
+.val-card:nth-child(4) .val-ic{background:linear-gradient(140deg,#147F76,var(--teal))}
+.val-ic svg{width:26px;height:26px}
+.val-n{position:absolute;right:26px;top:22px;font-family:var(--serif);font-style:italic;font-size:44px;color:rgba(8,38,43,.08)}
+.val-card h3{font-size:24px;font-weight:600;margin:0 0 10px}
+.val-card p{color:var(--muted);margin:0;font-size:16.5px}
+.founder-band{background:radial-gradient(50% 70% at 100% 100%,var(--sand),transparent 60%),#FFFDF9}
+.founder-story .lede{font-family:var(--display);font-size:clamp(21px,2.2vw,27px);line-height:1.35;color:var(--ink);margin-bottom:22px}
+.founder-story p{color:var(--muted);font-size:17.5px}
+@media (max-width:860px){.val-grid{grid-template-columns:1fr}.about-hero{padding:90px 0 80px}}
+
 </style>
 </head>
 <body id="top" class="page-about">
@@ -771,51 +801,57 @@ html{scroll-behavior:smooth}
   </div>
 </header>
 <main>
-<section class="page-title">
+<section class="about-hero">
   <div class="wrap">
-    <p class="eyebrow">AdmitSage</p>
-    <h1>About</h1>
+    <p class="eyebrow" style="color:var(--teal)">About AdmitSage</p>
+    <h1>Admissions advice that starts with <em>what your degree is worth.</em></h1>
   </div>
 </section>
 
-<section class="block white" style="border-top:0">
+<section class="block mission-band" style="border-top:0">
   <div class="wrap">
     <div class="mission">
       <h2 class="eyebrow" style="font-size:11.5px;font-family:var(--mono);font-weight:400;letter-spacing:.22em">Mission</h2>
-      <p class="statement-sm">To help every applicant know what a degree is worth to them, then get into the one that is.</p>
-    </div>
-    <div class="photo-band">
-      <div class="pb-text">
-        <p class="eyebrow" style="color:var(--teal)">Why AdmitSage exists</p>
-        <p class="pb-quote">"One of the biggest financial decisions most people make before 30 was being taken on rankings and word of mouth."</p>
-        <p class="pb-by">Satyam Sharma · Founder</p>
-      </div>
+      <p class="statement-sm">To help every applicant know what a degree is worth to them, <em class="accent-serif">then get into the one that is.</em></p>
     </div>
   </div>
 </section>
 
-<section class="block">
+<section class="block values-band">
   <div class="wrap">
     <p class="eyebrow">Values</p>
-    <h2 style="margin-bottom:40px">What we stand for</h2>
-    <ul class="values">
-      <li><h4>Independence</h4><p>Our advice is shaped by your career goals and your fit with each school, not by rankings.</p></li>
-      <li><h4>Rigour</h4><p>Every option is priced in cost, financing, earnings and risk, and shown as honest ranges rather than promises.</p></li>
-      <li><h4>Candour</h4><p>We tell you when a program isn't worth it, even when that means you don't apply.</p></li>
-    </ul>
+    <h2 style="margin-bottom:14px">What we stand for</h2>
+    <p class="big-line">The right school beats the <em class="accent-serif">highest-ranked</em> one.</p>
+    <div class="val-grid">
+      <div class="val-card"><span class="val-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><span class="val-n">01</span><h3>Your goals set the shortlist.</h3><p>Your career goals and your fit with each school decide where you apply. Not a ranking, not a trend.</p></div>
+      <div class="val-card"><span class="val-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M6 20h12M5 8h14M5 8l-2.5 6a2.5 2.5 0 0 0 5 0zM19 8l-2.5 6a2.5 2.5 0 0 0 5 0z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="val-n">02</span><h3>Every option, priced.</h3><p>Cost, loan, salary, visa risk and payback for every program, shown as honest ranges before you commit a rupee.</p></div>
+      <div class="val-card"><span class="val-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span class="val-n">03</span><h3>The truth, even when it costs us.</h3><p>If a program isn't worth it for you, we'll say so, even if it means one less application.</p></div>
+      <div class="val-card"><span class="val-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></span><span class="val-n">04</span><h3>In it until you decide.</h3><p>From the first conversation to the final offer and scholarship, you have one advisor beside you.</p></div>
+    </div>
   </div>
 </section>
 
-<section class="block white">
-  <div class="wrap intro-band">
-    <p class="eyebrow">Our record in numbers</p>
-    <div>
-      <div class="stats" style="border-top:1px solid var(--ink)">
-        <div class="stat"><div class="n">8/8</div><div class="l">Coached applicants admitted in Round 1, 2026<sup>†</sup></div></div>
-        <div class="stat"><div class="n">$520K+</div><div class="l">In scholarships won<sup>†</sup></div></div>
-        <div class="stat"><div class="n">27+</div><div class="l">International applicants mentored<sup>†</sup></div></div>
-      </div>
-      <p class="schools-l" style="margin:28px 0 12px">Students admitted to</p>
+<section class="quotes" id="quotes" aria-roledescription="carousel" aria-label="In Satyam's words">
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--teal)">In Satyam's words</p>
+    <div class="q-stage">
+      <svg class="q-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
+      <figure class="q on"><blockquote>Applicants receive plenty of guidance on how to get in, but very little on whether a program makes financial sense for them.</blockquote></figure>
+      <figure class="q"><blockquote>One of the biggest financial decisions most people make before 30 is often taken on rankings and word of mouth. It deserves better.</blockquote></figure>
+      <figure class="q"><blockquote>I evaluate each option the way I would evaluate an investment at work: total cost, financing, outcomes, visa risk and payback.</blockquote></figure>
+      <figure class="q"><blockquote>Eight applicants trusted me in Round 1. All eight were admitted to one of their top 3 choices.</blockquote></figure>
+    </div>
+    <div class="q-foot">
+      <div class="q-by"><img src="/satyam.jpg" alt="" width="44" height="44"><span><strong>Satyam Sharma</strong>Founder, AdmitSage</span></div>
+      <div class="q-dots" role="tablist" aria-label="Choose quote"><button aria-label="Quote 1" class="on"></button><button aria-label="Quote 2"></button><button aria-label="Quote 3"></button><button aria-label="Quote 4"></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="block white" id="admits">
+  <div class="wrap">
+    <p class="eyebrow">Round 1 2026</p>
+    <h2 style="margin-bottom:28px">Where our students got in</h2>
       <div class="uni-row">
         <div class="uni" style="--c1:#C41230"><div class="uni-logo tile"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
         <div class="uni" style="--c1:#990000"><div class="uni-logo tile"><img src="/logo-marshall.png" alt="USC Marshall School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
@@ -824,12 +860,10 @@ html{scroll-behavior:smooth}
         <div class="uni" style="--c1:#4B9CD3"><div class="uni-logo"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
         <div class="uni" style="--c1:#B31B1B"><div class="uni-logo"><img src="/logo-cornell.png" alt="Cornell SC Johnson College of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
       </div>
-      <p class="footnote">† Includes applicants coached and mentored by our founder before AdmitSage was founded, including on GMAT Club.</p>
-    </div>
   </div>
 </section>
 
-<section class="block">
+<section class="block founder-band">
   <div class="wrap about-founder">
     <div>
       <p class="eyebrow">Founder</p>
@@ -839,10 +873,11 @@ html{scroll-behavior:smooth}
       <p class="muted" style="margin-top:-8px">Incoming Georgetown McDonough MBA, Class of 2029.</p>
       <p style="margin-top:20px"><a class="more" href="https://www.linkedin.com/in/satyamsharma75/" rel="noopener">Connect on LinkedIn →</a></p>
     </div>
-    <div>
-      <blockquote style="margin-top:0">"Applicants receive plenty of guidance on how to get in, but very little on whether a program makes financial sense for them."</blockquote>
-      <p class="muted">I started AdmitSage after years of mentoring applicants on GMAT Club and advising candidates through their applications. The pattern was always the same: one of the biggest financial decisions most people make before 30 was being taken on rankings and word of mouth.</p>
-      <p class="muted">AdmitSage evaluates each option the way I would evaluate an investment at work: total cost, financing, expected outcomes, visa considerations and payback. Only then do we move to school selection and applications.</p>
+    <div class="founder-story">
+      <p class="eyebrow">Why I started AdmitSage</p>
+      <p class="lede">I started AdmitSage after years of mentoring applicants on GMAT Club and guiding candidates through their applications. I kept seeing the same thing: one of the biggest financial decisions people make before 30 was being made on <em class="accent-serif">rankings and word of mouth.</em></p>
+      <p>So AdmitSage starts where I start at work: with the numbers. Total cost, financing, likely outcomes, visa risk and payback, for every option on your list.</p>
+      <p>Once you know what each degree is worth to you, we put everything into getting you in.</p>
     </div>
   </div>
 </section>
