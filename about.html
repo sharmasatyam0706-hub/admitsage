@@ -1217,6 +1217,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
  .cmp-foot{border-radius:18px}
 }
 .page-about .q-foot{justify-content:flex-start}
+.globe-3d canvas{opacity:0;transition:opacity 1s ease;contain:layout paint size}
+.globe-3d .globe-legend .lg.adv{background:#F2BD66;box-shadow:0 0 0 4px rgba(242,189,102,.2)}
+.globe-hint{margin-left:12px;padding-left:12px;border-left:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5)}
+.globe-map.globe-3d{position:relative}
+.globe-map.globe-3d::before{content:"";position:absolute;inset:8% 8% 14%;border-radius:50%;background:radial-gradient(circle,rgba(46,196,182,.18),transparent 65%);filter:blur(30px);z-index:-1}
 
 </style>
 </head>
