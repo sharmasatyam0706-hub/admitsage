@@ -1137,6 +1137,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .me-tags span{font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(46,196,182,.4)}
 .me-tags span:first-child{background:linear-gradient(90deg,var(--teal),var(--gold));color:#061C20;border-color:transparent}
 @media (max-width:900px){.me-grid{grid-template-columns:1fr;gap:40px}.me-photo{max-width:300px}.me{padding:70px 0 64px}}
+.me-text .hero-actions{margin-top:26px}
+.me-text .me-lede{font-size:clamp(19px,1.8vw,22px)!important;line-height:1.5!important;color:#fff!important;font-weight:500}
+.me-grid{grid-template-columns:minmax(0,.45fr) minmax(0,1.55fr);gap:56px}
+.me-photo{max-width:270px}
+.me-text .me-body{font-size:17.5px!important;line-height:1.75!important}
+@media (max-width:900px){.me-grid{grid-template-columns:1fr}.me-photo{max-width:220px}}
+.me-grid{align-items:start}
+.me-photo{margin-top:34px}
+.me-photo::before{inset:-10px 10px 10px -10px}
+@media (max-width:900px){.me-photo{margin-top:0}}
 
 </style>
 </head>
@@ -1321,10 +1331,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
         <p class="eyebrow" style="color:var(--teal)">Global reach</p>
         <h2>Wherever you are. <span class="accent-grad">Wherever you're headed.</span></h2>
         <p class="globe-lead">Everything we do is online, so where you live doesn't limit where you apply. We work with applicants across time zones on programs in the US, UK, Europe, Canada, Singapore and India.</p>
-        <div class="globe-stats">
-          <div><strong>6</strong><span>regions whose programs we advise on</span></div>
-          <div><strong>100%</strong><span>online, on your schedule, in your time zone</span></div>
-        </div>
       </div>
       <figure class="globe-map globe-3d">
         <canvas id="globe" role="img" aria-label="A revolving globe marking the regions whose programs AdmitSage advises on: the US, UK, Europe, Canada, Singapore and India."></canvas>
