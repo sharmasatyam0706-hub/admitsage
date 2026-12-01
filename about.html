@@ -1124,6 +1124,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .globe-3d .globe-legend{justify-content:center}
 @media (max-width:900px){.globe-grid{grid-template-columns:1fr}.globe-3d canvas{max-width:360px}}
 
+/* ============ v15: About me ============ */
+.me{position:relative;overflow:hidden;padding:100px 0 90px;color:#fff;background:radial-gradient(70% 90% at 90% 10%,rgba(46,196,182,.2),transparent 60%),radial-gradient(60% 80% at 0% 100%,rgba(217,168,91,.16),transparent 60%),linear-gradient(160deg,#061C20,var(--ink) 55%,#0B3A40)}
+.me-grid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.35fr);gap:64px;align-items:center}
+.me-photo{margin:0;position:relative;isolation:isolate;max-width:400px}
+.me-photo::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border-radius:30px;background:linear-gradient(140deg,var(--teal),var(--gold));opacity:.55;z-index:-1}
+.me-photo img{width:100%;height:auto;display:block;border-radius:26px;border:1px solid rgba(255,255,255,.15);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.me-text h1{color:#fff;font-size:clamp(38px,5vw,58px);letter-spacing:-.03em;margin:6px 0 6px}
+.me-role{color:var(--gold-soft);font-weight:600;font-size:16px;margin:0 0 22px}
+.me-text>p:not(.eyebrow):not(.me-role){color:rgba(255,255,255,.82);font-size:17px;line-height:1.65;margin:0 0 14px}
+.me-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.me-tags span{font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(46,196,182,.4)}
+.me-tags span:first-child{background:linear-gradient(90deg,var(--teal),var(--gold));color:#061C20;border-color:transparent}
+@media (max-width:900px){.me-grid{grid-template-columns:1fr;gap:40px}.me-photo{max-width:300px}.me{padding:70px 0 64px}}
+
 </style>
 </head>
 <body id="top" class="page-about">
@@ -1150,10 +1164,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   </div>
 </header>
 <main id="main">
-<section class="ab-hero">
-  <div class="wrap ab-hero-grid ab-solo">
-    <h1 class="sr-only">About Satyam Sharma, founder of AdmitSage</h1>
-    <figure class="ab-portrait"><img src="/satyam.jpg" alt="Satyam Sharma, founder of AdmitSage" width="448" height="560"><figcaption><strong>Satyam Sharma</strong>Founder, AdmitSage</figcaption></figure>
+<section class="me">
+  <div class="wrap me-grid">
+    <figure class="me-photo"><img src="/satyam.jpg" alt="Satyam Sharma, founder of AdmitSage" width="448" height="560"></figure>
+    <div class="me-text">
+      <p class="eyebrow" style="color:var(--teal)">About me</p>
+      <h1>Satyam Sharma</h1>
+      <p class="me-role">Founder, AdmitSage · Incoming Georgetown McDonough MBA, Class of 2029</p>
+      <p>I applied to business school on my own, with no consultant, and was admitted to an MBA at 23. I built my own shortlist, worked out what each program would really cost, wrote every essay and prepared for every interview myself. I know first-hand what this process asks of you.</p>
+      <p>Along the way, I started helping others. I've spent years mentoring applicants on GMAT Club and guiding candidates through their applications, and I kept seeing the same thing: one of the biggest financial decisions people make before 30, made on rankings and word of mouth.</p>
+      <p>That's why I started AdmitSage. We start with the numbers: total cost, financing, likely salary, visa risk and payback. Then we put everything into getting you into the school that's right for you. In Round 1, 2026, all eight applicants I worked with were admitted to one of their top 3 choices, with more than $770K in scholarships between them.</p>
+      <p>AdmitSage is founder-led. When you work with us, you work with me, from the first call to the final offer.</p>
+      <div class="me-tags"><span>Admitted to an MBA at 23</span><span>Applied without a consultant</span><span>8/8 Round 1 2026</span><span>$770K+ in scholarships</span></div>
+      <div class="hero-actions"><a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a><a class="link-under" href="https://www.linkedin.com/in/satyamsharma75/" target="_blank" rel="noopener">Connect on LinkedIn</a></div>
+    </div>
   </div>
 </section>
 
@@ -1164,62 +1188,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   </div>
 </section>
 
-<section class="block ab-story" id="story">
-  <div class="wrap">
-    <p class="eyebrow">My story</p>
-    <h2 class="ab-story-h">From applicant to advisor, <span class="accent-grad">in five chapters.</span></h2>
-    <ol class="ch-list">
-      <li class="ch">
-        <div class="ch-text"><span class="ch-n">Chapter 01</span><h3>I was exactly where you are.</h3><p>A spreadsheet of schools, a dozen browser tabs and the same questions you're asking now. Is an MBA worth it? Am I too young? Which schools are realistic? Can I do this without paying someone to hold my hand?</p><p>Nobody could give me straight answers, so I went looking for them myself.</p></div>
-        <div class="ch-media ch-m1"><p class="chm-k">The questions on my mind</p><ul><li>Is this degree worth the money?</li><li>Am I too young to apply?</li><li>Which schools are realistic for me?</li><li>Can I do this on my own?</li></ul></div>
-      </li>
-      <li class="ch">
-        <div class="ch-text"><span class="ch-n">Chapter 02</span><h3>I did my applications myself.</h3><p>No consultant. I built my own shortlist, worked out what each program would really cost and pay back, wrote and rewrote every essay, and prepared for every interview on my own.</p><p>At 23, I was admitted to an MBA. Today I'm an incoming Georgetown McDonough MBA, Class of 2029.</p></div>
-        <div class="ch-media ch-m2"><div class="chm-logo"><img src="/logo-mcdonough.png" width="385" height="302" alt="Georgetown University McDonough School of Business" loading="lazy"></div><p class="chm-big">Admitted at 23</p><p class="chm-s">Incoming MBA · Class of 2029</p><p class="chm-tag">Every essay, every interview, my own</p></div>
-      </li>
-      <li class="ch">
-        <div class="ch-text"><span class="ch-n">Chapter 03</span><h3>Then people started asking me for help.</h3><p>I spent years mentoring applicants on GMAT Club and guiding friends and strangers through their applications. I saw the same pattern again and again: one of the biggest financial decisions people make before 30, made on rankings and word of mouth.</p></div>
-        <div class="ch-media ch-m3"><p class="chm-k">What I kept seeing</p><p class="chm-quote">"Everyone helps you get in. Almost no one asks whether the school is worth it for you."</p></div>
-      </li>
-      <li class="ch">
-        <div class="ch-text"><span class="ch-n">Chapter 04</span><h3>So I started AdmitSage.</h3><p>An advisory that starts with the numbers, the way I did: total cost, financing, likely salary, visa risk and the year each option pays back. Then we put everything into getting you into the right one.</p><p>In Round 1, 2026, eight applicants trusted me. All eight were admitted to one of their top 3 choices, with more than $770K in scholarships between them.</p></div>
-        <div class="ch-media ch-m4"><div class="chm-stat"><strong>8/8</strong><span>admitted in Round 1, 2026</span></div><div class="chm-stat"><strong>$770K+</strong><span>in scholarships</span></div><div class="chm-stat"><strong>Top 3</strong><span>choice for every applicant</span></div></div>
-      </li>
-      <li class="ch">
-        <div class="ch-text"><span class="ch-n">Chapter 05</span><h3>Founder-led. Always.</h3><p>When you work with AdmitSage, you work with me. I take every call, read every draft, run every mock interview and answer every message myself. No hand-offs to junior writers, no rotating team.</p><p>That's why the founding pilot is capped at 20 applicants. I'd rather do twenty applications brilliantly than a hundred averagely.</p></div>
-        <div class="ch-media ch-m5"><p class="chm-k">Who does what at AdmitSage</p><div class="chm-rows"><span>Strategy call</span><b>Satyam</b><span>Worth Report</span><b>Satyam</b><span>Essays & resume</span><b>Satyam</b><span>Mock interviews</span><b>Satyam</b><span>Scholarships & offers</span><b>Satyam</b></div></div>
-      </li>
-    </ol>
-  </div>
-</section>
 
-<section class="pfx" id="proof" aria-roledescription="carousel" aria-label="Results and client stories">
-  <div class="wrap">
-    <p class="eyebrow" style="color:var(--teal)">Results and client stories</p>
-    <div class="pf-stage">
-      <div class="pf-slide on"><div class="pf-stat"><strong>8/8</strong><span>Round 1 2026 applicants admitted, every one to a top-3 choice</span></div><div class="pf-logos"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"><img src="/logo-owen.png" alt="Vanderbilt Owen" loading="lazy"><img src="/logo-kelley.png" alt="Indiana Kelley" loading="lazy"></div></div>
-      <div class="pf-slide"><div class="pf-stat"><strong>$770K+</strong><span>in scholarships won by our Round 1 2026 applicants</span></div></div>
-      <figure class="pf-slide pf-t"><svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg><blockquote>With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with over $210K in scholarships. He knows exactly how to bring out the strongest version of your story.</blockquote><figcaption><strong>Medhansh Kumar</strong>Admitted to USC Marshall, Georgetown McDonough &amp; Rochester Simon · $210K+ in scholarships</figcaption></figure>
-      <figure class="pf-slide pf-t"><svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg><blockquote>I genuinely don't think I would have had the same cycle without Satyam in my corner. Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with offers from CMU Tepper &amp; UNC KF.</blockquote><figcaption><strong>Riya</strong>Offers from Carnegie Mellon Tepper &amp; UNC Kenan-Flagler</figcaption></figure>
-      <figure class="pf-slide pf-t"><svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg><blockquote>Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach. Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure admits to my #1 choice - Cornell Johnson.</blockquote><figcaption><strong>Andrew</strong>Admitted to his #1 choice, Cornell Johnson</figcaption></figure>
-      <figure class="pf-slide pf-t"><svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg><blockquote>Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote><figcaption><strong>Niharika Vissapragada</strong></figcaption></figure>
-    </div>
-    <div class="pf-ctrl">
-      <button class="pf-prev" aria-label="Previous">←</button>
-      <div class="pf-dots" role="group" aria-label="Choose slide"></div>
-      <button class="pf-next" aria-label="Next">→</button>
-    </div>
-  </div>
-</section>
-<script>
-(function(){var s=document.getElementById('proof');if(!s)return;var sl=[].slice.call(s.querySelectorAll('.pf-slide')),d=s.querySelector('.pf-dots'),i=0,t,paused=false,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-sl.forEach(function(_,k){var b=document.createElement('button');b.setAttribute('aria-label','Slide '+(k+1));b.onclick=function(){go(k,true)};d.appendChild(b)});
-var bs=[].slice.call(d.children);function go(k,user){sl[i].classList.remove('on');bs[i].classList.remove('on');i=(k+sl.length)%sl.length;sl[i].classList.add('on');bs[i].classList.add('on');restart()}
-function restart(){clearTimeout(t);if(!rm&&!paused)t=setTimeout(function(){go(i+1)},6500)}
-s.querySelector('.pf-prev').onclick=function(){go(i-1,true)};s.querySelector('.pf-next').onclick=function(){go(i+1,true)};
-s.addEventListener('mouseenter',function(){paused=true;clearTimeout(t)});s.addEventListener('mouseleave',function(){paused=false;restart()});
-bs[0].classList.add('on');restart();})();
-</script>
 
 <section class="block values-dark">
   <div class="wrap">
@@ -1242,7 +1211,7 @@ bs[0].classList.add('on');restart();})();
       <svg class="q-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
       <figure class="q on"><blockquote>Applicants receive plenty of guidance on how to get in, but very little on whether a program makes financial sense for them.</blockquote></figure>
       <figure class="q"><blockquote>One of the biggest financial decisions most people make before 30 is often taken on rankings and word of mouth. It deserves better.</blockquote></figure>
-      <figure class="q"><blockquote>I evaluate each option the way I would evaluate an investment at work: total cost, financing, outcomes, visa risk and payback.</blockquote></figure>
+      <figure class="q"><blockquote>I evaluate each option the way I would evaluate an investment: total cost, financing, outcomes, visa risk and payback.</blockquote></figure>
       <figure class="q"><blockquote>Eight applicants trusted me in Round 1. All eight were admitted to one of their top 3 choices.</blockquote></figure>
     </div>
     <div class="q-foot">

@@ -1124,6 +1124,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .globe-3d .globe-legend{justify-content:center}
 @media (max-width:900px){.globe-grid{grid-template-columns:1fr}.globe-3d canvas{max-width:360px}}
 
+/* ============ v15: About me ============ */
+.me{position:relative;overflow:hidden;padding:100px 0 90px;color:#fff;background:radial-gradient(70% 90% at 90% 10%,rgba(46,196,182,.2),transparent 60%),radial-gradient(60% 80% at 0% 100%,rgba(217,168,91,.16),transparent 60%),linear-gradient(160deg,#061C20,var(--ink) 55%,#0B3A40)}
+.me-grid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.35fr);gap:64px;align-items:center}
+.me-photo{margin:0;position:relative;isolation:isolate;max-width:400px}
+.me-photo::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border-radius:30px;background:linear-gradient(140deg,var(--teal),var(--gold));opacity:.55;z-index:-1}
+.me-photo img{width:100%;height:auto;display:block;border-radius:26px;border:1px solid rgba(255,255,255,.15);box-shadow:0 40px 80px -40px rgba(0,0,0,.7)}
+.me-text h1{color:#fff;font-size:clamp(38px,5vw,58px);letter-spacing:-.03em;margin:6px 0 6px}
+.me-role{color:var(--gold-soft);font-weight:600;font-size:16px;margin:0 0 22px}
+.me-text>p:not(.eyebrow):not(.me-role){color:rgba(255,255,255,.82);font-size:17px;line-height:1.65;margin:0 0 14px}
+.me-tags{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 28px}
+.me-tags span{font-size:13.5px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(46,196,182,.4)}
+.me-tags span:first-child{background:linear-gradient(90deg,var(--teal),var(--gold));color:#061C20;border-color:transparent}
+@media (max-width:900px){.me-grid{grid-template-columns:1fr;gap:40px}.me-photo{max-width:300px}.me{padding:70px 0 64px}}
+
 </style>
 </head>
 <body id="top" class="page-privacy">
