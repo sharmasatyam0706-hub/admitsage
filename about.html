@@ -267,7 +267,7 @@ section.block{padding:112px 0}
 .service{padding:32px 28px 36px 0;border-right:1px solid var(--line)}
 .service+.service{padding-left:28px}
 .service:last-child{border-right:0}
-.service h5{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin:0 0 18px;color:var(--teal-text)}
+.service .h5{font-family:var(--mono);font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:500;margin:0 0 18px;color:var(--teal-text)}
 .service h3{font-weight:500;font-size:24px;margin-bottom:12px}
 .service p{color:var(--muted);font-size:16px;margin-bottom:24px}
 
@@ -305,7 +305,7 @@ section.block{padding:112px 0}
 .site-footer a:hover{color:#fff}
 .foot-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:48px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.12)}
 .foot-brand p{max-width:360px;margin-top:18px;font-size:15px}
-.foot-grid h6{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:500;margin:6px 0 16px}
+.foot-grid .h6{font-family:var(--mono);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--teal);font-weight:500;margin:6px 0 16px}
 .foot-grid > div:not(.foot-brand) a,.foot-grid > div:not(.foot-brand) span{display:block;margin-bottom:10px;font-size:15px}
 .disclaimer{font-size:12.5px;line-height:1.6;color:rgba(255,255,255,.5);max-width:880px;margin:28px 0}
 .foot-bottom{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
@@ -340,8 +340,8 @@ section.block.white,.statement{background:#FFFDF9}
 .statement q em{color:var(--teal-text);background:linear-gradient(transparent 72%,var(--gold-soft) 72%)}
 .values{border-top-color:var(--gold)}
 .services{border-top:1px solid var(--gold)}
-.service h5{color:var(--gold)}
-.service h5{color:#B7863A}
+.service .h5{color:var(--gold)}
+.service .h5{color:#B7863A}
 .btn{background:var(--teal);box-shadow:0 10px 30px -12px rgba(46,196,182,.6)}
 .btn:hover{background:#3fd3c5}
 .btn,.more,.btn-ghost{transition:all .3s ease}
@@ -1050,7 +1050,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     </div>
     <div class="q-foot">
       <div class="q-by"><img src="/satyam.jpg" alt="" width="44" height="44"><span><strong>Satyam Sharma</strong>Founder, AdmitSage</span></div>
-      <div class="q-dots" role="tablist" aria-label="Choose quote"><button aria-label="Quote 1" class="on"></button><button aria-label="Quote 2"></button><button aria-label="Quote 3"></button><button aria-label="Quote 4"></button></div>
+      <div class="q-dots" role="group" aria-label="Choose quote"><button aria-label="Quote 1" class="on"></button><button aria-label="Quote 2"></button><button aria-label="Quote 3"></button><button aria-label="Quote 4"></button></div>
     </div>
   </div>
 </section>
@@ -1060,14 +1060,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <p class="eyebrow">Round 1 2026</p>
     <h2 style="margin-bottom:28px">Where our students got in</h2>
       <div class="uni-row">
-        <div class="uni" style="--c1:#C41230"><div class="uni-logo tile"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#990000"><div class="uni-logo tile"><img src="/logo-marshall.png" alt="USC Marshall School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#041E42"><div class="uni-logo"><img src="/logo-mcdonough.png" alt="Georgetown University McDonough School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#003B71"><div class="uni-logo"><img src="/logo-simon.png" alt="University of Rochester Simon Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#4B9CD3"><div class="uni-logo"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#B31B1B"><div class="uni-logo"><img src="/logo-cornell.png" alt="Cornell SC Johnson College of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#866D4B"><div class="uni-logo"><img src="/logo-owen.png" alt="Vanderbilt Owen Graduate School of Management" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
-        <div class="uni" style="--c1:#990000"><div class="uni-logo"><img src="/logo-kelley.png" alt="Indiana University Kelley School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#C41230"><div class="uni-logo tile"><img src="/logo-tepper.png" width="447" height="447" alt="Carnegie Mellon Tepper School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#990000"><div class="uni-logo tile"><img src="/logo-marshall.png" width="400" height="400" alt="USC Marshall School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#041E42"><div class="uni-logo"><img src="/logo-mcdonough.png" width="385" height="302" alt="Georgetown University McDonough School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#003B71"><div class="uni-logo"><img src="/logo-simon.png" width="235" height="154" alt="University of Rochester Simon Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#4B9CD3"><div class="uni-logo"><img src="/logo-kenan-flagler.png" width="304" height="58" alt="UNC Kenan-Flagler Business School" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#B31B1B"><div class="uni-logo"><img src="/logo-cornell.png" width="480" height="114" alt="Cornell SC Johnson College of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#866D4B"><div class="uni-logo"><img src="/logo-owen.png" width="480" height="328" alt="Vanderbilt Owen Graduate School of Management" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
+        <div class="uni" style="--c1:#990000"><div class="uni-logo"><img src="/logo-kelley.png" width="381" height="365" alt="Indiana University Kelley School of Business" loading="lazy"></div><span class="badge">Admitted · R1 2026</span></div>
       </div>
   </div>
 </section>
@@ -1118,14 +1118,14 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
         <div class="social foot-social"><a class="icon-btn" href= + LI +  target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href= + WA +  target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></div>
       </div>
       <div>
-        <h6>Explore</h6>
+        <p class="h6">Explore</p>
         <a href="/about.html">About</a>
         <a href="/services.html">Services</a>
         <a href="/worth-report.html">Sample Worth Report</a>
         <a href="/pilot.html">Founding pilot</a>
       </div>
       <div>
-        <h6>Contact</h6>
+        <p class="h6">Contact</p>
         <a href="/#join">Join the waitlist</a>
         <a href= + WA +  target="_blank" rel="noopener">Chat on WhatsApp</a>
         <a href= + LI +  target="_blank" rel="noopener">AdmitSage on LinkedIn</a>
