@@ -1155,6 +1155,40 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .me-text .hero-actions{align-items:center}
 @media (min-width:900px){.page-about .pv-grid{grid-template-columns:repeat(3,1fr)}}
 
+/* ============ v19: About colour pass ============ */
+/* 1. About me: light, warm, colourful */
+.page-about .me{color:var(--ink);background:radial-gradient(55% 70% at 8% 10%,rgba(46,196,182,.28),transparent 60%),radial-gradient(50% 70% at 95% 15%,rgba(91,139,208,.20),transparent 60%),radial-gradient(60% 70% at 70% 100%,rgba(217,168,91,.30),transparent 60%),linear-gradient(160deg,#F2FBF9,#FFF8EC)}
+.page-about .me-text h1{color:var(--ink);background:linear-gradient(90deg,#0F4A4F,#147F76 45%,#B7863A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.page-about .me-role{color:#147F76}
+.page-about .me-text>p.me-body{color:#2E4448!important}
+.page-about .me .eyebrow{color:#B7863A!important}
+.page-about .me-photo img{box-shadow:0 30px 60px -28px rgba(15,74,79,.55),0 0 0 6px #fff}
+/* 2. Promises: coloured cards */
+.page-about .values-dark{background:radial-gradient(60% 80% at 100% 0%,rgba(91,139,208,.28),transparent 60%),radial-gradient(60% 80% at 0% 100%,rgba(217,168,91,.26),transparent 60%),linear-gradient(150deg,#0B3A40,#0F4A4F 50%,#123B5C)}
+.page-about .pv{border:0;background:rgba(255,255,255,.07)}
+.page-about .pv::before{content:"";position:absolute;left:0;right:0;top:0;height:5px}
+.page-about .pv:nth-child(1){background:linear-gradient(160deg,rgba(46,196,182,.22),rgba(255,255,255,.04))}
+.page-about .pv:nth-child(1)::before{background:linear-gradient(90deg,#2EC4B6,#7FE3D8)}
+.page-about .pv:nth-child(2){background:linear-gradient(160deg,rgba(217,168,91,.24),rgba(255,255,255,.04))}
+.page-about .pv:nth-child(2)::before{background:linear-gradient(90deg,#B7863A,#F0C987)}
+.page-about .pv:nth-child(3){background:linear-gradient(160deg,rgba(91,139,208,.26),rgba(255,255,255,.04))}
+.page-about .pv:nth-child(3)::before{background:linear-gradient(90deg,#3E6CB0,#8DB3EA)}
+.page-about .pv:nth-child(2) .pv-ic{background:linear-gradient(140deg,#8C6A2E,#D9A85B)}
+.page-about .pv:nth-child(3) .pv-ic{background:linear-gradient(140deg,#2B4C7E,#5B8BD0)}
+.page-about .vd-line{color:#F0C987}
+/* 3. Quotes: warm sand */
+.page-about .quotes{color:var(--ink);background:radial-gradient(50% 80% at 90% 10%,rgba(46,196,182,.18),transparent 60%),linear-gradient(140deg,#FBF1DE,#F3E2C2)}
+.page-about .quotes::after{background:radial-gradient(600px 360px at 10% 90%,rgba(91,139,208,.12),transparent 60%)}
+.page-about .quotes blockquote{color:var(--ink)}
+.page-about .quotes .eyebrow{color:#147F76!important}
+.page-about .q-mark{color:#B7863A;opacity:.35}
+.page-about .q-foot{border-top-color:rgba(8,38,43,.15)}
+.page-about .q-by,.page-about .q-by span{color:#4F6366}
+.page-about .q-by strong{color:var(--ink)}
+.page-about .q-dots button{background:rgba(8,38,43,.18)}
+/* 4. CTA: teal-to-gold */
+.page-about .cta{background:linear-gradient(110deg,#0F4A4F,#147F76 45%,#B7863A)}
+
 </style>
 </head>
 <body id="top" class="page-about">
