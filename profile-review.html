@@ -1526,7 +1526,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     prev.innerHTML='&#8249;';next.innerHTML='&#8250;';box.appendChild(prev);box.appendChild(next);
     var orig=Array.prototype.slice.call(ur.children);
     if(!reduce){for(var r=0;r<3;r++)orig.forEach(function(c){var k=c.cloneNode(true);k.setAttribute('aria-hidden','true');ur.appendChild(k);});}
-    var x=0,speed=isT?0.32:0.5,hover=false,boost=0,setW=0;
+    var x=0,speed=isT?0.5:0.8,hover=false,boost=0,setW=0;
     function measure(){var g=parseFloat(getComputedStyle(ur).columnGap||getComputedStyle(ur).gap)||0;setW=orig.reduce(function(s,c){return s+c.getBoundingClientRect().width+g},0);}
     measure();addEventListener('resize',measure);
     box.addEventListener('mouseenter',function(){hover=true});box.addEventListener('mouseleave',function(){hover=false});
