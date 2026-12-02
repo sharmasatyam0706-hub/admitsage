@@ -1222,6 +1222,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .globe-hint{margin-left:12px;padding-left:12px;border-left:1px solid rgba(255,255,255,.2);color:rgba(255,255,255,.5)}
 .globe-map.globe-3d{position:relative}
 .globe-map.globe-3d::before{content:"";position:absolute;inset:8% 8% 14%;border-radius:50%;background:radial-gradient(circle,rgba(46,196,182,.18),transparent 65%);filter:blur(30px);z-index:-1}
+.cover .dots{display:none!important}
 
 </style>
 </head>
@@ -1371,10 +1372,6 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   $('.cover, .hero').forEach(function(s){var g=document.createElement('div');g.className='glow';g.setAttribute('aria-hidden','true');s.insertBefore(g,s.firstChild);});
   var cover=document.querySelector('.cover');
   if(cover){
-    // floating dots
-    if(!reduce){var dots=document.createElement('div');dots.className='dots';
-      for(var k=0;k<16;k++){var i=document.createElement('i');i.style.left=(Math.random()*100)+'%';i.style.top=(Math.random()*100)+'%';i.style.animationDelay=(-Math.random()*14)+'s';i.style.animationDuration=(10+Math.random()*10)+'s';dots.appendChild(i);}
-      cover.insertBefore(dots,cover.firstChild);}
     requestAnimationFrame(function(){requestAnimationFrame(function(){cover.classList.add('go');if(tl)tl.classList.add('go');});});
   }
 
