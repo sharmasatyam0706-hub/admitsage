@@ -1254,6 +1254,25 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
  body{padding-bottom:76px}
  .nudge{display:none!important}
 }
+.globe-gl{width:100%;max-width:560px;aspect-ratio:1;margin:0 auto;opacity:0;transition:opacity 1.2s ease;cursor:grab}
+.globe-gl.ready{opacity:1}
+.globe-gl canvas{display:block;outline:none}
+.globe-gl .scene-tooltip{display:none}
+@media (max-width:900px){.globe-gl{max-width:380px}}
+.globe-3d .globe-gl canvas{opacity:1!important;max-width:none;aspect-ratio:auto;contain:none;cursor:grab}
+
+/* ============ v22: polish ============ */
+.btn-outline{background:transparent!important;color:#fff!important;border:1.5px solid rgba(255,255,255,.45)!important;box-shadow:none!important}
+.btn-outline:hover{border-color:#2EC4B6!important;color:#2EC4B6!important}
+@media (min-width:1001px){
+ .why-grid{display:flex;flex-wrap:wrap;justify-content:center}
+ .why-grid>.why-card{flex:0 0 calc((100% - 40px)/3)}
+}
+@media (min-width:601px) and (max-width:1000px){
+ .why-grid{display:flex;flex-wrap:wrap;justify-content:center}
+ .why-grid>.why-card{flex:0 0 calc((100% - 20px)/2)}
+}
+@media (max-width:760px){.mob-cta{transform:translateY(130%);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s}.mob-cta.show{transform:none;opacity:1}}
 
 </style>
 </head>
@@ -1402,9 +1421,9 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
       <table>
         <thead><tr><th>Factor</th><th>What it means</th><th>Risk</th></tr></thead>
         <tbody>
-          <tr><td>Post-study work (OPT)</td><td>12 months, or 36 months if the program is STEM-designated</td><td><div class="risk" aria-label="Low risk"><span class="on"></span><span></span><span></span></div></td></tr>
-          <tr><td>Longer-term work visa</td><td>The H-1B is allocated by lottery, so selection isn't guaranteed</td><td><div class="risk" aria-label="High risk"><span class="on"></span><span class="on"></span><span class="on"></span></div></td></tr>
-          <tr><td>Fallback: return to India</td><td>The report re-prices the path at Indian post-MBA salaries</td><td><div class="risk" aria-label="Medium risk"><span class="on"></span><span class="on"></span><span></span></div></td></tr>
+          <tr><td>Post-study work (OPT)</td><td>12 months, or 36 months if the program is STEM-designated</td><td><div class="risk" role="img" aria-label="Low risk"><span class="on"></span><span></span><span></span></div></td></tr>
+          <tr><td>Longer-term work visa</td><td>The H-1B is allocated by lottery, so selection isn't guaranteed</td><td><div class="risk" role="img" aria-label="High risk"><span class="on"></span><span class="on"></span><span class="on"></span></div></td></tr>
+          <tr><td>Fallback: return to India</td><td>The report re-prices the path at Indian post-MBA salaries</td><td><div class="risk" role="img" aria-label="Medium risk"><span class="on"></span><span class="on"></span><span></span></div></td></tr>
         </tbody>
       </table>
     </div>
@@ -1637,6 +1656,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   $('.reveal, main svg, .stat .n').forEach(function(e){io.observe(e)});
   $('.wipe').forEach(function(w){var par=w.parentElement;(par._wipe=par._wipe||[]).push(w);io.observe(par);});
 })();
+;(function(){var m=document.querySelector('.mob-cta');if(!m)return;function u(){m.classList.toggle('show',window.scrollY>520)}window.addEventListener('scroll',u,{passive:true});u();})();
 
 </script>
 </body>
