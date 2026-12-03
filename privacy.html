@@ -1224,6 +1224,37 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .globe-map.globe-3d::before{content:"";position:absolute;inset:8% 8% 14%;border-radius:50%;background:radial-gradient(circle,rgba(46,196,182,.18),transparent 65%);filter:blur(30px);z-index:-1}
 .cover .dots{display:none!important}
 
+/* ============ v21: destinations + mobile CTA ============ */
+.dest-band{background:radial-gradient(50% 70% at 0% 0%,rgba(46,196,182,.14),transparent 60%),radial-gradient(50% 70% at 100% 100%,rgba(217,168,91,.16),transparent 60%),linear-gradient(180deg,#F5FBFA,#FFF9EF);border-top:0}
+.dc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dc{position:relative;background:#fff;border-radius:22px;padding:26px 26px 22px;box-shadow:0 30px 60px -44px rgba(8,38,43,.5),0 0 0 1px rgba(8,38,43,.06);overflow:hidden;display:flex;flex-direction:column;transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.dc::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--dc)}
+.dc:hover{transform:translateY(-5px)}
+.dc-top{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.dc-code{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:var(--dc);color:#fff;font-weight:700;font-size:14px;letter-spacing:.06em}
+.dc h3{margin:0;font-size:22px;letter-spacing:-.02em}
+.dc-line{color:var(--muted);font-size:15.5px;margin:0 0 14px}
+.dc-row{display:grid;grid-template-columns:118px 1fr;gap:10px;padding:10px 0;border-top:1px solid rgba(8,38,43,.08);font-size:14.5px}
+.dc-row span{color:#8A9799;font-size:12.5px;text-transform:uppercase;letter-spacing:.08em;padding-top:2px}
+.dc-row strong{font-weight:600;color:var(--ink)}
+.dc-note{margin:auto 0 0;padding-top:14px;font-size:14px;color:#2E4448;border-top:1px dashed rgba(8,38,43,.14)}
+.dest-how{background:#fff}
+.dest-how-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.3fr);gap:56px;align-items:start}
+.dq{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.dq li{display:flex;gap:16px;align-items:flex-start;padding:16px 18px;border-radius:16px;background:linear-gradient(90deg,rgba(46,196,182,.08),rgba(217,168,91,.06));font-size:15.5px;color:var(--muted)}
+.dq li>span{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(140deg,#0F4A4F,#147F76);color:#fff;font-weight:700;font-size:13px}
+.dq strong{display:block;color:var(--ink);font-size:16.5px;margin-bottom:2px}
+.globe-link{display:inline-block;margin-top:6px;color:var(--teal)!important}
+.mob-cta{display:none}
+@media (max-width:1000px){.dc-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){
+ .dc-grid{grid-template-columns:1fr}.dest-how-grid{grid-template-columns:1fr;gap:28px}
+ .mob-cta{display:block;position:fixed;left:12px;right:84px;bottom:14px;z-index:60;text-align:center;padding:15px 16px;border-radius:14px;background:linear-gradient(90deg,#147F76,#2EC4B6);color:#061C20;font-weight:700;font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;box-shadow:0 18px 36px -16px rgba(8,38,43,.6)}
+ .wa-float{bottom:14px!important}
+ body{padding-bottom:76px}
+ .nudge{display:none!important}
+}
+
 </style>
 </head>
 <body id="top" class="page-privacy">
@@ -1242,6 +1273,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <nav class="nav" id="main-nav" aria-label="Main">
       <a href="/about.html">About</a>
       <a href="/services.html">Services</a>
+      <a href="/destinations.html">Destinations</a>
       <a href="/worth-report.html">Worth Report</a>
       <a href="/pilot.html">Founding pilot</a>
       <span class="social"><a class="icon-btn" href="https://www.linkedin.com/company/admit-sage/" target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href="https://wa.me/919999443175" target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></span>
@@ -1301,6 +1333,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
         <p class="h6">Explore</p>
         <a href="/about.html">About</a>
         <a href="/services.html">Services</a>
+        <a href="/destinations.html">Destinations</a>
         <a href="/profile-review.html">Free profile review</a>
         <a href="/worth-report.html">Sample Worth Report</a>
         <a href="/pilot.html">Founding pilot</a>
@@ -1321,6 +1354,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   </div>
 </footer>
 <a class="wa-float" href="https://wa.me/919999443175" target="_blank" rel="noopener" aria-label="Chat with Satyam on WhatsApp"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg><span>Chat with Satyam</span></a>
+<a class="mob-cta" href="/profile-review.html">Get a free profile review</a>
 <script>
 (function(){
   var d=document.documentElement; d.classList.add('js');
