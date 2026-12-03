@@ -4,7 +4,8 @@
 <script>document.documentElement.classList.add('js')</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3Cmask id='m' maskUnits='userSpaceOnUse' x='0' y='0' width='100' height='100'%3E%3Crect width='100' height='100' fill='%23fff'/%3E%3Ccircle cx='31.2' cy='60' r='5.3' fill='%23000'/%3E%3C/mask%3E%3C/defs%3E%3Cg mask='url(%23m)'%3E%3Cline x1='10' y1='60' x2='90' y2='60' stroke='%23FFFFFF' stroke-width='4' stroke-dasharray='6 5' stroke-linecap='round' opacity='.85'/%3E%3Cline x1='50' y1='16' x2='79' y2='84' stroke='%23FFFFFF' stroke-width='10' stroke-linecap='round'/%3E%3Cline x1='21' y1='84' x2='50' y2='16' stroke='%232EC4B6' stroke-width='10' stroke-linecap='round'/%3E%3C/g%3E%3Ccircle cx='31.2' cy='60' r='7.5' fill='none' stroke='%232EC4B6' stroke-width='4.5'/%3E%3C/svg%3E">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="theme-color" content="#08262B">
 <title>Sample Worth Report · AdmitSage</title>
 <meta name="description" content="A worked example of the AdmitSage Worth Report: what a two-year US MBA costs, how the loan is repaid, what it may earn, the visa risk and the year it pays back.">
@@ -19,7 +20,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,400;1,9..144,600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <style>
 /* AdmitSage — shared styles for inner pages (matches index.html tokens) */
 :root{
@@ -1274,6 +1275,21 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 }
 @media (max-width:760px){.mob-cta{transform:translateY(130%);opacity:0;transition:transform .35s cubic-bezier(.22,1,.36,1),opacity .35s}.mob-cta.show{transform:none;opacity:1}}
 
+/* ============ v23: two-font system + colour rhythm ============ */
+:root{--mono:var(--body);--serif:var(--display)}
+.eyebrow,.svc-k,.cmp-head>span,.pr-sec,.pr-get-k,.tl-n,.chm-k,.f-ptitle,.dc-row span{font-family:var(--body)!important;font-weight:600}
+.eyebrow{letter-spacing:.16em}
+.price,.kpi .v,.num,table td.num,.stat .n,.pf-stat strong{font-variant-numeric:tabular-nums}
+.pv-n{font-family:var(--display)!important;font-style:normal!important;font-weight:700}
+/* light section palette: cream / white / mint, alternating */
+.page-index .svc-band{background:#FBF7EF!important}
+.page-index #process{background:#FFFFFF!important}
+.page-index .why{background:#F2F9F7!important}
+.page-index .compare{background:#FBF7EF!important}
+.page-index .programs{background:#FFFFFF!important}
+.page-index .statement{background:#F2F9F7!important}
+.page-index .block{border-top:0}
+
 </style>
 </head>
 <body id="top" class="page-worth-report">
@@ -1331,7 +1347,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
     <div class="chart" role="img" aria-label="Cumulative net position chart: falls to minus 230 thousand dollars at the end of year two, then recovers, breaking even around year five in the base case, between year four and year six across the range.">
       <svg viewBox="0 0 720 330" xmlns="http://www.w3.org/2000/svg">
-        <g font-family="IBM Plex Mono, monospace" font-size="12" fill="#4F6366">
+        <g font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#4F6366">
           <line x1="60" y1="90" x2="680" y2="90" stroke="#D5DFDD"/>
           <line x1="60" y1="150" x2="680" y2="150" stroke="#4F6366" stroke-dasharray="4 4"/>
           <line x1="60" y1="210" x2="680" y2="210" stroke="#D5DFDD"/>
@@ -1351,11 +1367,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
         <polygon points="260,288 360,228 460,168 560,108 660,48 660,144 560,180 460,216 360,252" fill="#2EC4B6" opacity=".16"/>
         <polyline points="60,150 160,219 260,288 360,240 460,192 560,144 660,96" fill="none" stroke="#1A8F84" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
         <circle cx="547.5" cy="150" r="7" fill="#fff" stroke="#1A8F84" stroke-width="3"/>
-        <g font-family="IBM Plex Mono, monospace" font-size="12" font-weight="500" fill="#1A8F84">
+        <g font-family="IBM Plex Sans, sans-serif" font-size="12" font-weight="500" fill="#1A8F84">
           <text x="547.5" y="134" text-anchor="middle">BREAK-EVEN</text>
           <text x="666" y="90">+$90K</text>
         </g>
-        <text x="268" y="306" font-family="IBM Plex Mono, monospace" font-size="12" fill="#0B2E33">−$230K</text>
+        <text x="268" y="306" font-family="IBM Plex Sans, sans-serif" font-size="12" fill="#0B2E33">−$230K</text>
       </svg>
       <p class="small" style="margin:10px 0 0">Line: base case ($80K a year uplift). Shaded band: low case ($60K) to high case ($100K). Cumulative position against staying in your current role.</p>
     </div>
