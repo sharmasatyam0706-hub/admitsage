@@ -1340,7 +1340,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <symbol id="b-wa" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#25D366"/><g transform="translate(6.4 6.4) scale(.8)"><path fill="#fff" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.87 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.94L.06 24l6.31-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.49-8.41"/></g></symbol>
 <symbol id="b-li" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#0A66C2"/><path fill="#fff" d="M9.6 12.6h3.5V24H9.6zM11.35 7a2.03 2.03 0 1 1 0 4.06 2.03 2.03 0 0 1 0-4.06M15.3 12.6h3.36v1.56h.05c.47-.88 1.61-1.81 3.32-1.81 3.55 0 4.2 2.33 4.2 5.37V24h-3.5v-5.6c0-1.34-.03-3.06-1.86-3.06-1.87 0-2.15 1.46-2.15 2.96V24H15.3z"/></symbol>
 </defs></svg>
-<div class="topbar"><div class="wrap"><span><b>Applying for 2027?</b> · Round 1 strategy starts now</span><a href="/profile-review.html">Get a free profile review →</a></div></div>
+<div class="topbar"><div class="wrap"><span><b>Applying for 2027?</b></span><a href="/profile-review.html">Get a free profile review →</a></div></div>
 <header class="site-header overlay" id="top-bar">
   <div class="wrap">
     <a class="brand" href="/" aria-label="AdmitSage home"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect width="100" height="100" fill="#fff"/><circle cx="31.2" cy="60" r="5.3" fill="#000"/></mask></defs><g mask="url(#m)"><line x1="10" y1="60" x2="90" y2="60" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="6 5" stroke-linecap="round" opacity=".85"/><line x1="50" y1="16" x2="79" y2="84" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/><line x1="21" y1="84" x2="50" y2="16" stroke="#2EC4B6" stroke-width="10" stroke-linecap="round"/></g><circle cx="31.2" cy="60" r="7.5" fill="none" stroke="#2EC4B6" stroke-width="4.5"/></svg><span>AdmitSage</span></a>
@@ -1364,7 +1364,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
       </ul>
     </div>
     <div class="cover-foot">
-      <p>We price every MBA and MiM on your list in cost, likely salary, visa risk and the year it pays back. Then we help you get into the right one, one to one with the founder.</p>
+      <p>We price every MBA and MiM on your list in cost, likely salary, visa risk and the year it pays back. Then we help you get into the right one.</p>
       <div class="hero-actions">
         <a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a>
         <a class="btn btn-outline" href="#testimonials">Read client stories</a>
@@ -1507,17 +1507,16 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     if(started)return;started=true;
     var s=document.createElement('script');s.src='/globe.min.js';s.onload=function(){
       try{
-      g=Globe()(el).backgroundColor('rgba(0,0,0,0)').globeImageUrl('/earth-night.webp')
-        .showAtmosphere(true).atmosphereColor('#2EC4B6').atmosphereAltitude(0.2)
-        .labelsData(pts).labelText('name').labelSize(2.1).labelDotRadius(0.6).labelColor(function(){return '#F2BD66'}).labelResolution(3).labelAltitude(0.012)
+      g=Globe({animateIn:false})(el).backgroundColor('rgba(0,0,0,0)').globeImageUrl('/earth-teal.webp')
+        .showAtmosphere(true).atmosphereColor('#3FE0CF').atmosphereAltitude(0.24)
+        .labelsData(pts).labelText('name').labelSize(2.1).labelDotRadius(0.6).labelColor(function(){return '#FFD58A'}).labelResolution(3).labelAltitude(0.012)
         .ringsData(pts).ringColor(function(){return function(t){return 'rgba(242,189,102,'+(1-t)+')'}}).ringMaxRadius(4.5).ringPropagationSpeed(2.2).ringRepeatPeriod(1300)
         .arcsData(arcs).arcColor(function(){return ['rgba(46,196,182,0.9)','rgba(242,189,102,0.9)']}).arcStroke(0.6).arcAltitudeAutoScale(0.3)
         .arcDashLength(0.45).arcDashGap(0.25).arcDashAnimateTime(2600)
         .width(el.clientWidth).height(el.clientWidth);
       g.pointOfView({lat:32,lng:-25,altitude:1.95},0);
       var c=g.controls();c.enableZoom=false;c.autoRotate=!rm;c.autoRotateSpeed=0.55;
-      var m=g.globeMaterial();g.onGlobeReady(function(){if(m&&m.map){m.emissiveMap=m.map;m.emissive&&m.emissive.set('#ffffff');m.emissiveIntensity=0.85;m.needsUpdate=true;}});
-      el.classList.add('ready');
+      var m=g.globeMaterial();g.onGlobeReady(function(){if(m){if(m.map){m.emissiveMap=m.map;m.emissive&&m.emissive.set('#ffffff');m.emissiveIntensity=0.3;}m.shininess=8;m.needsUpdate=true;}requestAnimationFrame(function(){el.classList.add('ready');});});
       window.addEventListener('resize',function(){g.width(el.clientWidth).height(el.clientWidth);});
       if('IntersectionObserver' in window){new IntersectionObserver(function(e){if(!g)return;e[0].isIntersecting?g.resumeAnimation():g.pauseAnimation();}).observe(el);}
       }catch(err){el.classList.add('nogl');}
