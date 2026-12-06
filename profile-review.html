@@ -1317,6 +1317,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
  .site-header .nav .btn-ghost{margin-left:auto}
 }
 
+/* ============ v26 ============ */
+@media (min-width:901px){
+ .site-header .nav .social{margin-left:auto}
+ .site-header .nav .btn-ghost{margin-left:0}
+}
+.t-more{display:none}
+@media (max-width:760px){
+ .t-card blockquote{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:10px}
+ .t-card.open blockquote{display:block;-webkit-line-clamp:unset;overflow:visible}
+ .t-more{display:inline-block;align-self:flex-start;background:none;border:0;padding:0;margin:0 0 22px;color:#2EC4B6;font:600 14px var(--body);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+}
+.svc-faq{background:#FBF7EF;border-top:0}
+
 </style>
 </head>
 <body id="top" class="page-profile-review">
@@ -1346,10 +1359,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <div>
       <p class="eyebrow">Free profile review</p>
       <h1>Know where you stand. <span class="accent">Book your free call with Satyam.</span></h1>
-      <p class="lead">Share a few details below and pick a time that suits you. Satyam reads them before the call, so you spend it on real answers, not introductions.</p>
+      <p class="lead">Pick a 30-minute slot that suits you, then share a few details below. Satyam reads them before the call, so you spend it on real answers, not introductions.</p>
+      <div class="hero-actions" style="margin-top:22px"><a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/30min" target="_blank" rel="noopener">Book your free call now</a><a class="link-under" href="#book">Share your details first</a></div>
       <ol class="pr-steps">
-        <li><span>1</span><div><strong>Tell us about you</strong>Two minutes. Your background, scores, goals and target schools.</div></li>
-        <li><span>2</span><div><strong>Pick a time</strong>Choose the days and time of day that work in your time zone.</div></li>
+        <li><span>1</span><div><strong>Pick a time</strong>Choose a free 30-minute slot on <a href="https://calendly.com/sharma-satyam0706/30min" target="_blank" rel="noopener">Calendly</a>, in your time zone.</div></li>
+        <li><span>2</span><div><strong>Tell us about you</strong>Two minutes. Your background, scores, goals and target schools.</div></li>
         <li><span>3</span><div><strong>Talk to Satyam</strong>A one-to-one call on your profile, your realistic schools and what to do next.</div></li>
       </ol>
     </div>
@@ -1372,7 +1386,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
       <p class="eyebrow" style="color:var(--teal)">Book your call</p>
       <h2 style="color:#fff">Your details, before we talk.</h2>
       <p class="join-lead">The more you share, the more useful the call. Fields marked optional can be skipped.</p>
-      <p class="join-small">When you tap the button, WhatsApp opens with your details written out, ready to send to Satyam. He'll reply to confirm a time. Nothing you type is stored on this page.</p>
+      <p class="join-small">When you tap the button, WhatsApp opens with your details written out, ready to send to Satyam.  Nothing you type is stored on this page.</p>
       <p class="join-small">Prefer to just talk? <a href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20I%27d%20like%20to%20book%20a%20free%20profile%20review%20call." target="_blank" rel="noopener">Message Satyam directly</a>.</p>
     </div>
     <form class="join-form" id="pr-form" novalidate>
@@ -1668,6 +1682,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   $('.wipe').forEach(function(w){var par=w.parentElement;(par._wipe=par._wipe||[]).push(w);io.observe(par);});
 })();
 ;(function(){var m=document.querySelector('.mob-cta');if(!m)return;function u(){m.classList.toggle('show',window.scrollY>520)}window.addEventListener('scroll',u,{passive:true});u();})();
+;document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.t-more');if(!b)return;var c=b.closest('.t-card');var o=c.classList.toggle('open');document.querySelectorAll('.t-card').forEach(function(x){if(x!==c&&x.querySelector('blockquote').textContent===c.querySelector('blockquote').textContent){x.classList.toggle('open',o)}});b.textContent=o?'Show less':'Read more';b.setAttribute('aria-expanded',o);});
 
 </script>
 </body>

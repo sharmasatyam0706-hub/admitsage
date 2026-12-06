@@ -1317,6 +1317,19 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
  .site-header .nav .btn-ghost{margin-left:auto}
 }
 
+/* ============ v26 ============ */
+@media (min-width:901px){
+ .site-header .nav .social{margin-left:auto}
+ .site-header .nav .btn-ghost{margin-left:0}
+}
+.t-more{display:none}
+@media (max-width:760px){
+ .t-card blockquote{display:-webkit-box;-webkit-line-clamp:6;-webkit-box-orient:vertical;overflow:hidden;margin-bottom:10px}
+ .t-card.open blockquote{display:block;-webkit-line-clamp:unset;overflow:visible}
+ .t-more{display:inline-block;align-self:flex-start;background:none;border:0;padding:0;margin:0 0 22px;color:#2EC4B6;font:600 14px var(--body);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+}
+.svc-faq{background:#FBF7EF;border-top:0}
+
 </style>
 </head>
 <body id="top" class="page-services">
@@ -1366,13 +1379,33 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 </section>
 
 
+<section class="block svc-faq" id="faq">
+  <div class="wrap faq-grid">
+    <div class="faq-side">
+      <p class="eyebrow">FAQ</p>
+      <h2>Questions applicants ask us.</h2>
+      <p class="muted">Something else on your mind? Ask Satyam directly.</p>
+      <a class="btn btn-wa" href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Ask on WhatsApp</a>
+    </div>
+    <div class="faq-list">
+      <details><summary>What's included in the free profile review?</summary><p>A 30-minute one-to-one call with Satyam. You'll get an honest read of your strengths and gaps, a realistic range of schools for your profile, and what would make the biggest difference before you apply.</p></details>
+      <details><summary>MBA or Master's in Management: which is right for me?</summary><p>It mostly depends on your work experience and goals. MiM programs suit early-career applicants with little or no full-time experience; MBAs suit those with a few years behind them. We compare both on your profile, cost and likely payback.</p></details>
+      <details><summary>When should I start?</summary><p>Ideally four to six months before your first deadline. That leaves time for a considered shortlist, several essay drafts and interview practice. If your deadline is closer, get in touch anyway and we'll tell you honestly what's realistic.</p></details>
+      <details><summary>Can you guarantee an admit?</summary><p>No one honestly can. What we can promise is a balanced list, applications as strong as they can be, and straight answers about your odds at every stage.</p></details>
+      <details><summary>Will you write my essays?</summary><p>No. Admissions committees want your voice. We help you find your story, structure it and sharpen it draft by draft, but every word stays yours.</p></details>
+      <details><summary>Can I get help with just one part, like interviews?</summary><p>Yes. You can work with us end to end or only on the part you need: shortlist, essays and resume, interviews, or scholarships and offers.</p></details>
+    </div>
+  </div>
+</section>
+
 <section class="cta">
   <div class="wrap">
     <h2>Not sure where to start?</h2>
     <p>Begin with a free profile review. You'll know where you stand and what to do next.</p>
-    <div class="hero-actions"><a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a><a class="link-under" href="/about.html">Meet your advisor</a></div>
+    <div class="hero-actions"><a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/30min" target="_blank" rel="noopener">Book your free call</a><a class="link-under" href="/profile-review.html">Share your details first</a></div>
   </div>
 </section>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What's included in the free profile review?", "acceptedAnswer": {"@type": "Answer", "text": "A 30-minute one-to-one call with Satyam. You'll get an honest read of your strengths and gaps, a realistic range of schools for your profile, and what would make the biggest difference before you apply."}}, {"@type": "Question", "name": "MBA or Master's in Management: which is right for me?", "acceptedAnswer": {"@type": "Answer", "text": "It mostly depends on your work experience and goals. MiM programs suit early-career applicants with little or no full-time experience; MBAs suit those with a few years behind them. We compare both on your profile, cost and likely payback."}}, {"@type": "Question", "name": "When should I start?", "acceptedAnswer": {"@type": "Answer", "text": "Ideally four to six months before your first deadline. That leaves time for a considered shortlist, several essay drafts and interview practice. If your deadline is closer, get in touch anyway and we'll tell you honestly what's realistic."}}, {"@type": "Question", "name": "Can you guarantee an admit?", "acceptedAnswer": {"@type": "Answer", "text": "No one honestly can. What we can promise is a balanced list, applications as strong as they can be, and straight answers about your odds at every stage."}}, {"@type": "Question", "name": "Will you write my essays?", "acceptedAnswer": {"@type": "Answer", "text": "No. Admissions committees want your voice. We help you find your story, structure it and sharpen it draft by draft, but every word stays yours."}}, {"@type": "Question", "name": "Can I get help with just one part, like interviews?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can work with us end to end or only on the part you need: shortlist, essays and resume, interviews, or scholarships and offers."}}]}</script>
 
 </main>
 <footer class="site-footer">
@@ -1579,6 +1612,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   $('.wipe').forEach(function(w){var par=w.parentElement;(par._wipe=par._wipe||[]).push(w);io.observe(par);});
 })();
 ;(function(){var m=document.querySelector('.mob-cta');if(!m)return;function u(){m.classList.toggle('show',window.scrollY>520)}window.addEventListener('scroll',u,{passive:true});u();})();
+;document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.t-more');if(!b)return;var c=b.closest('.t-card');var o=c.classList.toggle('open');document.querySelectorAll('.t-card').forEach(function(x){if(x!==c&&x.querySelector('blockquote').textContent===c.querySelector('blockquote').textContent){x.classList.toggle('open',o)}});b.textContent=o?'Show less':'Read more';b.setAttribute('aria-expanded',o);});
 
 </script>
 </body>
