@@ -1565,6 +1565,43 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
 @media (prefers-reduced-motion:reduce){.foot-mark{clip-path:none}}
 .foot-mark{filter:none}
 
+/* v38: responsive polish */
+/* readable small labels in Cardo */
+.eyebrow{font-size:13.5px!important;letter-spacing:.16em}
+.site-footer .h6{font-size:13px!important}
+.topbar,.topbar a{font-size:14px!important}
+.badge,.svc .badge,.proc-tag{font-size:13px!important}
+/* readable body copy in cards and lists */
+.df-card p,.proc-body p,.svc p,.svc li,.hfaq-a p,.inc-card p,.inc-card li,.t-card blockquote,.timeline p,.pv p,.me-body,.faq-list details p,.join-small,.site-footer p,.site-footer a,.site-footer span{font-size:17px}
+.t-card blockquote{line-height:1.6}
+.site-footer .disclaimer{font-size:14px}
+/* wider canvas on large desktops */
+@media (min-width:1440px){.wrap{max-width:1240px}}
+@media (min-width:1800px){.wrap{max-width:1320px}body{font-size:19px}}
+/* tablets */
+@media (max-width:1024px){.wrap{padding:0 28px}.df-grid{gap:20px}.incl-grid{gap:18px}}
+/* phones */
+@media (max-width:760px){
+  body{padding-bottom:0}
+  .site-footer{padding-bottom:112px}
+  .cover{min-height:auto!important}
+  .cover .wrap{padding-top:120px!important;padding-bottom:120px!important}
+  .taglines li{font-size:clamp(30px,8.6vw,40px)}
+  .wrap{padding:0 18px}
+  .block{padding-top:72px;padding-bottom:72px}
+  .globe-gl{max-width:300px}
+  .globe-grid{gap:20px}
+  .df-card,.inc-card{border-radius:20px}
+  .proc h2,.hfaq h2{font-size:clamp(30px,8vw,38px)}
+  .hfaq-t{font-size:17px}
+  .foot-mark{margin:40px 0 20px}
+  .hero-actions{flex-direction:column;align-items:center;gap:14px}
+  .hero-actions .btn{width:100%;max-width:340px;justify-content:center}
+  .close-actions .btn{width:100%;max-width:340px;justify-content:center}
+}
+@media (max-width:380px){.wrap{padding:0 14px}.taglines li{font-size:28px}}
+.pr-get-k,.pr-sec{font-size:13.5px!important}.svc .free,.svc-tag,.tag-free,.free-tag{font-size:12.5px!important}
+
 </style>
 </head>
 <body id="top" class="page-index">
