@@ -1701,6 +1701,18 @@ html body .cover ul.taglines li:not(.hl):not(.eyebrow):not(.inc-num){color:var(-
 html body .cover ul.taglines li:not(.hl) span:not(.hl):not(.eyebrow):not(.inc-num){color:var(--navy)!important}
 html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){color:var(--gold-h)!important}
 
+/* v40: stronger testimonials */
+.t-stars{color:var(--gold);letter-spacing:.18em;font-size:16px;margin:6px 0 10px}
+.t-head{font-family:var(--display);font-weight:700;font-size:21px!important;line-height:1.35;color:var(--navy)!important;margin:0 0 12px!important}
+.t-card blockquote{font-size:16px!important;color:#5A6577!important}
+.t-hl{color:var(--navy)!important;font-weight:700;background:linear-gradient(transparent 62%,rgba(198,160,101,.28) 62%)}
+.t-proof{margin:6px 0 0}
+.t-proof img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 14px 30px -18px rgba(1,32,72,.55)}
+.t-proof figcaption{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:13.5px!important;letter-spacing:.06em;text-transform:uppercase;color:#A8844F!important}
+.t-proof figcaption::before{content:"";width:16px;height:16px;border-radius:50%;background:#25D366 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/10px no-repeat}
+.sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:760px){.t-head{font-size:19px!important}}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -1780,7 +1792,7 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
     <div class="t-grid">
       <figure class="t-card">
         <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with over $210K in scholarships. He knows exactly how to bring out the strongest version of your story.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“He knows exactly how to bring out the strongest version of your story.”</p><blockquote>With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with <strong class="t-hl">over $210K in scholarships</strong>.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
         <figcaption>
           <span class="t-av" aria-hidden="true">M</span>
           <span class="t-who"><strong>Medhansh Arora</strong></span>
@@ -1788,7 +1800,7 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
       </figure>
       <figure class="t-card">
         <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>I genuinely don't think I would have had the same cycle without Satyam in my corner. Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with offers from CMU Tepper &amp; UNC KF.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“I genuinely don’t think I would have had the same cycle without Satyam in my corner.”</p><blockquote>Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with <strong class="t-hl">offers from CMU Tepper &amp; UNC KF</strong>.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
         <figcaption>
           <span class="t-av" aria-hidden="true">R</span>
           <span class="t-who"><strong>Riya Goel</strong></span>
@@ -1796,7 +1808,7 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
       </figure>
       <figure class="t-card">
         <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach. Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to my #1 choice - Cornell Johnson.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.”</p><blockquote>Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to <strong class="t-hl">my #1 choice - Cornell Johnson</strong>.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
         <figcaption>
           <span class="t-av" aria-hidden="true">A</span>
           <span class="t-who"><strong>Andrew</strong></span>
@@ -1804,7 +1816,7 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
       </figure>
       <figure class="t-card">
         <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“He also cross checked each application before I submitted it.”</p><blockquote class="sr-only">Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote><figure class="t-proof"><img src="/wa-niharika.webp" width="1151" height="318" alt="Niharika's message to Satyam on WhatsApp" loading="lazy"><figcaption>Received on WhatsApp</figcaption></figure>
         <figcaption>
           <span class="t-av" aria-hidden="true">N</span>
           <span class="t-who"><strong>Niharika Vissapragada</strong></span>
@@ -2248,7 +2260,7 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
   $('.wipe').forEach(function(w){var par=w.parentElement;(par._wipe=par._wipe||[]).push(w);io.observe(par);});
 })();
 ;(function(){var m=document.querySelector('.mob-cta');if(!m)return;function u(){m.classList.toggle('show',window.scrollY>520)}window.addEventListener('scroll',u,{passive:true});u();})();
-;document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.t-more');if(!b)return;var c=b.closest('.t-card');var o=c.classList.toggle('open');document.querySelectorAll('.t-card').forEach(function(x){if(x!==c&&x.querySelector('blockquote').textContent===c.querySelector('blockquote').textContent){x.classList.toggle('open',o)}});b.textContent=o?'Show less':'Read more';b.setAttribute('aria-expanded',o);});
+;document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.t-more');if(!b)return;var c=b.closest('.t-card');var o=c.classList.toggle('open');document.querySelectorAll('.t-card').forEach(function(x){if(x!==c&&x.querySelector('blockquote')&&c.querySelector('blockquote')&&x.querySelector('blockquote').textContent===c.querySelector('blockquote').textContent){x.classList.toggle('open',o)}});b.textContent=o?'Show less':'Read more';b.setAttribute('aria-expanded',o);});
 ;(function(){var s=document.querySelector('.proc-steps');if(!s)return;var steps=[].slice.call(s.querySelectorAll('.proc-step')),wrap=s.querySelector('.proc-line'),line=wrap.querySelector('i');
 var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function c(st){var r=st.querySelector('.proc-n').getBoundingClientRect();return r.top+r.height/2}
