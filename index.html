@@ -1713,6 +1713,62 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
 .sr-only{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:760px){.t-head{font-size:19px!important}}
 
+/* v41: testimonials wall */
+.tw{background:linear-gradient(180deg,#fff 0%,#FAFBFD 100%)!important}
+.tw-headr{text-align:center}
+.tw-proof{display:flex;align-items:center;justify-content:center;gap:36px;margin:34px auto 48px;padding:22px 34px;max-width:980px;border:1px solid #EFE4CF;border-radius:20px;background:#FCF8F1}
+.tw-stat{display:flex;flex-direction:column;align-items:center;text-align:center;gap:4px}
+.tw-stat>span:last-child{font-size:15px!important;color:#5A6577!important}
+.tw-big{font-family:var(--display);font-weight:700;font-size:clamp(34px,3.6vw,46px)!important;line-height:1;color:var(--navy)!important}
+.tw-schools{font-family:var(--display);font-weight:700;font-size:clamp(17px,1.5vw,20px)!important;color:var(--navy)!important;line-height:1.35}
+.tw-sep{width:1px;align-self:stretch;background:#EAD9B8}
+.tw-stars{color:var(--gold);width:96px;margin-bottom:14px}.tw-stars svg{display:block;width:100%;height:auto}
+/* featured */
+.tw-feature{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;align-items:center;margin:0 0 28px;padding:44px 52px;border-radius:28px;background:#fff;border:1px solid #E6E9EF;box-shadow:0 40px 80px -56px rgba(1,32,72,.45);position:relative;overflow:hidden;opacity:0;transform:translateY(30px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.tw-feature::before{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(198,160,101,.16),transparent 65%);pointer-events:none}
+.tw-feature.show{opacity:1;transform:none}
+.tw-phone{position:relative;display:block;width:100%;max-width:470px;margin:0 auto;padding:46px 16px 54px;border-radius:38px;border:0;cursor:zoom-in;background:#0B141A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Ccircle cx='4' cy='4' r='1.2' fill='%23ffffff' fill-opacity='.05'/%3E%3C/svg%3E");box-shadow:0 0 0 10px #101418,0 0 0 11px #2A2F35,0 40px 70px -30px rgba(1,32,72,.7);transform:rotate(-2deg);transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.tw-phone:hover{transform:rotate(0) scale(1.02)}
+.tw-notch{position:absolute;top:14px;left:50%;width:90px;height:18px;margin-left:-45px;border-radius:12px;background:#101418}
+.tw-chat{display:block;border-radius:14px;overflow:hidden;box-shadow:0 10px 24px -14px rgba(0,0,0,.8)}
+.tw-chat img{display:block;width:100%;height:auto}
+.tw-zoom{position:absolute;left:0;right:0;bottom:16px;text-align:center;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+@media (prefers-reduced-motion:no-preference){.tw-feature.show .tw-phone{animation:twFloat 6s ease-in-out 1s infinite}}
+@keyframes twFloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
+.tw-fhead{font-family:var(--display);font-weight:700;font-size:clamp(26px,2.6vw,36px)!important;line-height:1.2;color:var(--navy)!important;margin:0 0 16px!important}
+.tw-fnote{font-size:17px!important;color:#5A6577!important;margin:0 0 26px!important;line-height:1.6}
+.tw figcaption{display:flex;align-items:center;gap:14px}
+.tw figcaption strong{color:var(--navy)!important;font-size:18px}
+.tw-wa{display:flex;align-items:center;gap:7px;margin-top:3px;font-size:13px!important;letter-spacing:.08em;text-transform:uppercase;color:#1E9E57!important}
+.tw-wa::before{content:"";width:14px;height:14px;border-radius:50%;background:#25D366 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/9px no-repeat}
+.tw figcaption>span:last-child{display:flex;flex-direction:column}
+.tw-av{flex:0 0 46px;height:46px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:var(--gold)!important;font-family:var(--display);font-weight:700;font-size:19px}
+/* wall */
+.tw-wall{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.tw-card{display:flex;flex-direction:column;margin:0;padding:32px 30px 28px;border-radius:24px;background:#fff;border:1px solid #E6E9EF;box-shadow:0 26px 50px -40px rgba(1,32,72,.4);opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1),box-shadow .4s,border-color .4s;transition-delay:calc(var(--d)*120ms),calc(var(--d)*120ms),0s,0s}
+.tw-card.show{opacity:1;transform:none}
+.tw-card:hover{border-color:rgba(198,160,101,.55);box-shadow:0 34px 60px -38px rgba(1,32,72,.5)}
+.tw-head{font-family:var(--display);font-weight:700;font-size:21px!important;line-height:1.35;color:var(--navy)!important;margin:0 0 14px!important}
+.tw-body{margin:0 0 24px;font-size:16.5px!important;line-height:1.65;color:#5A6577!important;flex:1}
+.tw-body .t-hl{color:var(--navy)!important}
+.tw-card figcaption{padding-top:20px;border-top:1px solid #EEF1F5}
+/* lightbox */
+.tw-lightbox{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);overflow:visible}
+.tw-lightbox::backdrop{background:rgba(1,20,45,.72);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px)}
+.tw-lightbox img{display:block;width:100%;height:auto;border-radius:16px;box-shadow:0 40px 80px -20px rgba(0,0,0,.6)}
+.tw-x{position:absolute;top:-18px;right:-18px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:var(--navy);font-size:26px;line-height:1;cursor:pointer;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+/* responsive */
+@media (max-width:1024px){.tw-feature{grid-template-columns:1fr;gap:36px;padding:36px 30px}.tw-fcopy{text-align:center}.tw-fcopy .tw-stars{margin-left:auto;margin-right:auto}.tw-fcopy figcaption{justify-content:center}.tw figcaption>span:last-child{align-items:flex-start;text-align:left}}
+@media (max-width:900px){.tw-wall{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 18px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.tw-wall::-webkit-scrollbar{display:none}.tw-card{scroll-snap-align:start}}
+@media (max-width:700px){.tw-proof{flex-direction:column;gap:16px;padding:20px 18px;margin:26px auto 32px}.tw-sep{width:60%;height:1px;align-self:center}.tw-feature{padding:28px 18px;border-radius:22px}.tw-phone{padding:40px 12px 46px;border-radius:30px;transform:none}.tw-fhead{font-size:24px!important}.tw-card{padding:26px 22px 22px}}
+@media (prefers-reduced-motion:reduce){.tw-card,.tw-feature{opacity:1;transform:none}}
+.tw-notch{display:none}
+.tw-phone{padding:22px 18px 46px;border-radius:24px;transform:rotate(-1.2deg);box-shadow:0 0 0 1px #2A2F35,0 40px 70px -30px rgba(1,32,72,.6)}
+.tw-zoom{bottom:14px}
+.tw-body{border-left:2px solid rgba(198,160,101,.55)!important;padding-left:16px!important}
+.tw blockquote::before{display:none!important}
+@media (max-width:700px){.tw-phone{padding:16px 10px 40px;border-radius:18px;transform:none}}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -1785,45 +1841,58 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
 
 
 
-<section class="block testimonials" id="testimonials">
+<section class="block testimonials tw" id="testimonials">
   <div class="wrap">
-    <p class="eyebrow">Client stories</p>
-    <h2>What our clients <span class="hl">say</span></h2>
-    <div class="t-grid">
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“He knows exactly how to bring out the strongest version of your story.”</p><blockquote>With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with <strong class="t-hl">over $210K in scholarships</strong>.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">M</span>
-          <span class="t-who"><strong>Medhansh Arora</strong></span>
-        </figcaption>
+    <div class="tw-headr">
+      <p class="eyebrow">Client stories</p>
+      <h2>What our clients <span class="hl">say</span></h2>
+    </div>
+    <div class="tw-proof">
+      <div class="tw-stat"><span class="tw-big">$770K+</span><span>in merit scholarships won by our clients</span></div>
+      <div class="tw-sep" aria-hidden="true"></div>
+      <div class="tw-stat"><span class="tw-schools">Tepper · Cornell · USC Marshall · Georgetown · UNC Kenan-Flagler</span><span>and more, admits across the US and Europe</span></div>
+    </div>
+
+    <figure class="tw-feature">
+      <button class="tw-phone" type="button" aria-label="View Niharika's WhatsApp message full size">
+        <span class="tw-notch" aria-hidden="true"></span>
+        <span class="tw-chat"><img src="/wa-niharika.webp" width="1151" height="318" alt="Niharika's message to Satyam on WhatsApp"></span>
+        <span class="tw-zoom" aria-hidden="true">Tap to enlarge</span>
+      </button>
+      <div class="tw-fcopy">
+        <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
+        <p class="tw-fhead">“He also cross checked each application before I submitted it.”</p>
+        <blockquote class="sr-only">Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote>
+        <p class="tw-fnote">Niharika applied to LSE, NUS, HEC, INSEAD and BITSOM with AdmitSage. This is the message she sent after her applications, unedited.</p>
+        <figcaption><span class="tw-av" aria-hidden="true">N</span><span><strong>Niharika Vissapragada</strong><span class="tw-wa">Received on WhatsApp</span></span></figcaption>
+      </div>
+    </figure>
+
+    <div class="tw-wall">
+      <figure class="tw-card" style="--d:0">
+        <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
+        <p class="tw-head">“He knows exactly how to bring out the strongest version of your story.”</p>
+        <blockquote class="tw-body">With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with <strong class="t-hl">over $210K in scholarships</strong>.</blockquote>
+        <figcaption><span class="tw-av" aria-hidden="true">M</span><strong>Medhansh Arora</strong></figcaption>
       </figure>
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“I genuinely don’t think I would have had the same cycle without Satyam in my corner.”</p><blockquote>Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with <strong class="t-hl">offers from CMU Tepper &amp; UNC KF</strong>.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">R</span>
-          <span class="t-who"><strong>Riya Goel</strong></span>
-        </figcaption>
+      <figure class="tw-card" style="--d:1">
+        <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
+        <p class="tw-head">“I genuinely don’t think I would have had the same cycle without Satyam in my corner.”</p>
+        <blockquote class="tw-body">Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with <strong class="t-hl">offers from CMU Tepper &amp; UNC KF</strong>.</blockquote>
+        <figcaption><span class="tw-av" aria-hidden="true">R</span><strong>Riya Goel</strong></figcaption>
       </figure>
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.”</p><blockquote>Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to <strong class="t-hl">my #1 choice - Cornell Johnson</strong>.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">A</span>
-          <span class="t-who"><strong>Andrew</strong></span>
-        </figcaption>
-      </figure>
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <div class="t-stars" aria-label="Rated 5 out of 5">★★★★★</div><p class="t-head">“He also cross checked each application before I submitted it.”</p><blockquote class="sr-only">Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote><figure class="t-proof"><img src="/wa-niharika.webp" width="1151" height="318" alt="Niharika's message to Satyam on WhatsApp" loading="lazy"><figcaption>Received on WhatsApp</figcaption></figure>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">N</span>
-          <span class="t-who"><strong>Niharika Vissapragada</strong></span>
-        </figcaption>
+      <figure class="tw-card" style="--d:2">
+        <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
+        <p class="tw-head">“Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.”</p>
+        <blockquote class="tw-body">Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to <strong class="t-hl">my #1 choice - Cornell Johnson</strong>.</blockquote>
+        <figcaption><span class="tw-av" aria-hidden="true">A</span><strong>Andrew</strong></figcaption>
       </figure>
     </div>
   </div>
+  <dialog class="tw-lightbox" aria-label="Niharika's WhatsApp message">
+    <button class="tw-x" type="button" aria-label="Close">&times;</button>
+    <img src="/wa-niharika.webp" width="1151" height="318" alt="Niharika's message to Satyam on WhatsApp">
+  </dialog>
 </section>
 
 <section class="block white proc" id="process">
@@ -2284,6 +2353,11 @@ s+='<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="2.2"/>';}g.innerH
 function loop(){if(!run)return;draw();requestAnimationFrame(loop);}
 draw();if(!('IntersectionObserver' in window)){fm.classList.add('in');return}
 new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fm.classList.add('in');if(!run&&!rm){run=true;loop();}}else{run=false;}})},{threshold:.15}).observe(fm.closest('footer')||fm.parentElement);})();
+;(function(){var b=document.querySelector('.tw-phone'),d=document.querySelector('.tw-lightbox');if(!b||!d)return;
+b.addEventListener('click',function(){if(d.showModal)d.showModal();else d.setAttribute('open','')});
+d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.tw-x')){if(d.close)d.close();else d.removeAttribute('open')}});
+var cs=[].slice.call(document.querySelectorAll('.tw-card,.tw-feature'));if(!('IntersectionObserver' in window)){cs.forEach(function(c){c.classList.add('show')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}})},{threshold:.15});cs.forEach(function(c){io.observe(c)});})();
 
 </script>
 </body>
