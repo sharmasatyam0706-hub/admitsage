@@ -1602,6 +1602,105 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
 @media (max-width:380px){.wrap{padding:0 14px}.taglines li{font-size:28px}}
 .pr-get-k,.pr-sec{font-size:13.5px!important}.svc .free,.svc-tag,.tag-free,.free-tag{font-size:12.5px!important}
 
+/* ===================== v39: ALL-WHITE THEME ===================== */
+:root{--txt:#4A5568;--line2:#E6E9EF}
+body{background:#fff!important;color:var(--txt)}
+/* top bar + header */
+.topbar{background:#FBF6EC!important;color:var(--navy)!important;border-bottom:1px solid #F0E6D2}
+.topbar a,.topbar b,.topbar span{color:var(--navy)!important}
+.topbar a{text-decoration-color:var(--gold)}
+.site-header,.site-header.overlay,.site-header.overlay.scrolled{background:rgba(255,255,255,.96)!important;border-bottom:1px solid var(--line2)!important;box-shadow:0 8px 24px -20px rgba(1,32,72,.35)!important;-webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px)}
+.site-header .nav a{color:var(--navy)!important}
+.site-header .nav a:hover,.site-header .nav a[aria-current]{color:#A8844F!important}
+.menu-btn{border-color:var(--line2)!important}.menu-btn span{background:var(--navy)!important}
+@media (max-width:860px){.nav{background:rgba(255,255,255,.98)!important}.nav a{color:var(--navy)!important}}
+/* dark sections -> white */
+.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.pr-form-band,.site-footer,.results-wrap{background:#fff!important;background-image:none!important;color:var(--navy)!important}
+.cover::before,.cover::after,.hero::before,.hero::after,.testimonials::before,.testimonials::after,.globe::before,.globe::after,.close-cta::before,.close-cta::after,.cta::before,.cta::after,.values-dark::before,.values-dark::after,.join::before,.join::after,.incl-bg{display:none!important}
+.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer,.hfaq,.proc,.differ,.svc-band,.svc-faq{border-top:1px solid var(--line2)}
+.differ,.svc-band,.proc,.hfaq,.svc-faq,.quotes,.me{background:#fff!important;background-image:none!important}
+:is(.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer) :is(h1,h2,h3,h4,strong):not(.hl){color:var(--navy)!important}
+:is(.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer) :is(p,li,span,blockquote,figcaption,label,small,dd,dt):not(.hl):not(.eyebrow):not(.inc-num):not(.proc-tag){color:var(--txt)!important}
+:is(.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer) a:not(.btn):not(.btn-wa):not(.icon-btn):not(.brand){color:var(--navy)!important}
+.taglines li{color:var(--navy)!important}.taglines li.hl{color:var(--gold-h)!important}
+.eyebrow{color:#A8844F!important}
+.cover-top{border-color:var(--line2)!important}.cover-foot{border-color:var(--line2)!important}
+.scroll-cue{background:var(--gold)!important}
+.btn-outline{color:var(--navy)!important;border-color:var(--navy)!important}
+.link-under{color:var(--navy)!important}
+/* hero (services / profile review) */
+.hero .lead,.svc-hero .lead{color:var(--txt)!important}
+.pr-steps li,.pr-step{background:#F8FAFC!important;border-color:var(--line2)!important}
+.pr-steps strong{color:var(--navy)!important}
+/* testimonial cards */
+.t-card{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 24px 50px -34px rgba(1,32,72,.35)!important}
+.t-card blockquote{color:#334155!important}
+.t-mark{color:var(--gold)!important;opacity:.6}
+.t-av{background:var(--navy)!important;color:var(--gold)!important}
+.t-who strong{color:var(--navy)!important}
+.t-more{color:#A8844F!important}
+.t-marquee .uni-arrow{background:#fff!important;color:var(--navy)!important;border:1px solid var(--line2)!important}
+.t-marquee{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+/* everything included (light) */
+.inc-card{background:#fff!important;border:1px solid var(--line2)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 22px 44px -34px rgba(1,32,72,.35)}
+.inc-card h3{color:var(--navy)!important}
+.inc-card p{color:var(--txt)!important}
+.inc-card li{color:#334155!important}
+.inc-card ul{border-top-color:var(--line2)!important}
+.inc-card:hover{border-color:rgba(198,160,101,.55)!important;box-shadow:0 30px 60px -34px rgba(1,32,72,.45)!important}
+.inc-card::before{background:radial-gradient(460px circle at var(--mx) var(--my),rgba(198,160,101,.13),transparent 45%)!important}
+.inc-ic{background:#FBF6EC!important}
+.incl .incl-sub{color:var(--txt)!important}
+.incl-foot{background:#FBF6EC!important;border-color:#EBDDC2!important}
+.incl .incl-foot p{color:var(--navy)!important}.incl-foot p span{color:#A8844F!important}
+.incl .btn{background:var(--navy)!important;color:#fff!important;border-color:var(--gold)!important}
+.incl h2{color:var(--navy)!important}
+/* globe */
+.globe .globe-lead{color:var(--txt)!important}
+.globe-legend,.globe-legend *{color:var(--txt)!important}
+/* close cta / cta */
+.close-cta h2,.cta h2{color:var(--navy)!important}
+/* about values */
+.pv{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 20px 40px -32px rgba(1,32,72,.35)}
+.pv h3{color:var(--navy)!important}.pv p,.pv span:not(.pv-n){color:var(--txt)!important}
+.pv-n{color:rgba(1,32,72,.08)!important}
+.vd-title{color:var(--navy)!important}.vd-line{color:#A8844F!important}
+/* profile review form band */
+.join-form{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 30px 60px -40px rgba(1,32,72,.4)!important}
+.join .join-small a{color:#A8844F!important}
+/* footer */
+.site-footer .h6{color:#A8844F!important}
+.site-footer a{color:var(--navy)!important}
+.site-footer a:hover{color:#A8844F!important}
+.foot-bottom{border-color:var(--line2)!important}
+.foot-grid{border-color:var(--line2)!important}
+.fm-net line{stroke:rgba(255,255,255,.55)!important}
+/* misc */
+.results-card{box-shadow:0 30px 60px -36px rgba(1,32,72,.35),0 0 0 1px var(--line2)!important}
+.results-wrap{padding-top:10px}
+/* v39b white cleanup */
+.glow,.hero::after,.quotes::after,.page-about .quotes::after{display:none!important}
+.hero,.svc-hero,.pr-hero,.page-about .me,.page-about .quotes,.me,.quotes,.svc-band,.svc-faq,section.block.svc-band{background:#fff!important;background-image:none!important}
+.btn,.btn-wa,.btn.btn-outline,a.btn,a.btn *,.btn span,.btn svg{color:#fff!important}
+.btn-outline{background:var(--navy)!important;border:1px solid var(--gold)!important}
+.svc .svc-k,.svc-label,.svc p.eyebrow,.svc .kicker{color:#A8844F!important}
+.svc li::before,.pr-get li::before{color:var(--gold)!important}
+.page-about .me h1,.me h1{color:var(--navy)!important}
+.me-role{color:#A8844F!important}
+.page-about .quotes .eyebrow{color:#A8844F!important}
+.quotes q,.quotes blockquote,.q-text{color:var(--navy)!important}
+.t-mark{opacity:.45}
+.cover .taglines li:not(.hl){color:var(--navy)!important}
+.cover .taglines li.hl{color:var(--gold-h)!important}
+body.menu-open .nav,.menu-open .nav{background:#fff!important}
+body.menu-open .site-header,.menu-open .site-header{background:#fff!important}
+body.menu-open .nav a,.menu-open .nav a{color:var(--navy)!important}
+.menu-open .menu-btn{border-color:var(--line2)!important}
+html body .cover ul.taglines li:not(.hl):not(.eyebrow):not(.inc-num){color:var(--navy)!important}
+@media (max-width:860px){.site-header,.site-header.overlay,.site-header.overlay.scrolled{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+html body .cover ul.taglines li:not(.hl) span:not(.hl):not(.eyebrow):not(.inc-num){color:var(--navy)!important}
+html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){color:var(--gold-h)!important}
+
 </style>
 </head>
 <body id="top" class="page-privacy">
@@ -1615,7 +1714,7 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
 <div class="topbar"><div class="wrap"><span><b>Applying for 2027?</b></span><a href="/profile-review.html">Get a free profile review →</a></div></div>
 <header class="site-header" id="top-bar">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-light.png" alt="AdmitSage" width="178" height="44"></a>
+    <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-dark.png" alt="AdmitSage" width="178" height="44"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav class="nav" id="main-nav" aria-label="Main">
       <a href="/about.html">About</a>
@@ -1667,7 +1766,7 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-light.png" alt="AdmitSage" width="178" height="44"></a>
+        <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-dark.png" alt="AdmitSage" width="178" height="44"></a>
         <p>Founder-led MBA &amp; MiM admissions advisory. We price every option, then help you get in.</p>
         <div class="social foot-social"><a class="icon-btn" href= + LI +  target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href= + WA +  target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></div>
       </div>

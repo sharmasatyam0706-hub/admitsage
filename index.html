@@ -1602,6 +1602,105 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
 @media (max-width:380px){.wrap{padding:0 14px}.taglines li{font-size:28px}}
 .pr-get-k,.pr-sec{font-size:13.5px!important}.svc .free,.svc-tag,.tag-free,.free-tag{font-size:12.5px!important}
 
+/* ===================== v39: ALL-WHITE THEME ===================== */
+:root{--txt:#4A5568;--line2:#E6E9EF}
+body{background:#fff!important;color:var(--txt)}
+/* top bar + header */
+.topbar{background:#FBF6EC!important;color:var(--navy)!important;border-bottom:1px solid #F0E6D2}
+.topbar a,.topbar b,.topbar span{color:var(--navy)!important}
+.topbar a{text-decoration-color:var(--gold)}
+.site-header,.site-header.overlay,.site-header.overlay.scrolled{background:rgba(255,255,255,.96)!important;border-bottom:1px solid var(--line2)!important;box-shadow:0 8px 24px -20px rgba(1,32,72,.35)!important;-webkit-backdrop-filter:saturate(1.4) blur(8px);backdrop-filter:saturate(1.4) blur(8px)}
+.site-header .nav a{color:var(--navy)!important}
+.site-header .nav a:hover,.site-header .nav a[aria-current]{color:#A8844F!important}
+.menu-btn{border-color:var(--line2)!important}.menu-btn span{background:var(--navy)!important}
+@media (max-width:860px){.nav{background:rgba(255,255,255,.98)!important}.nav a{color:var(--navy)!important}}
+/* dark sections -> white */
+.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.pr-form-band,.site-footer,.results-wrap{background:#fff!important;background-image:none!important;color:var(--navy)!important}
+.cover::before,.cover::after,.hero::before,.hero::after,.testimonials::before,.testimonials::after,.globe::before,.globe::after,.close-cta::before,.close-cta::after,.cta::before,.cta::after,.values-dark::before,.values-dark::after,.join::before,.join::after,.incl-bg{display:none!important}
+.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer,.hfaq,.proc,.differ,.svc-band,.svc-faq{border-top:1px solid var(--line2)}
+.differ,.svc-band,.proc,.hfaq,.svc-faq,.quotes,.me{background:#fff!important;background-image:none!important}
+:is(.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer) :is(h1,h2,h3,h4,strong):not(.hl){color:var(--navy)!important}
+:is(.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer) :is(p,li,span,blockquote,figcaption,label,small,dd,dt):not(.hl):not(.eyebrow):not(.inc-num):not(.proc-tag){color:var(--txt)!important}
+:is(.cover,.hero,.testimonials,.incl,.globe,.close-cta,.cta,.values-dark,.join,.site-footer) a:not(.btn):not(.btn-wa):not(.icon-btn):not(.brand){color:var(--navy)!important}
+.taglines li{color:var(--navy)!important}.taglines li.hl{color:var(--gold-h)!important}
+.eyebrow{color:#A8844F!important}
+.cover-top{border-color:var(--line2)!important}.cover-foot{border-color:var(--line2)!important}
+.scroll-cue{background:var(--gold)!important}
+.btn-outline{color:var(--navy)!important;border-color:var(--navy)!important}
+.link-under{color:var(--navy)!important}
+/* hero (services / profile review) */
+.hero .lead,.svc-hero .lead{color:var(--txt)!important}
+.pr-steps li,.pr-step{background:#F8FAFC!important;border-color:var(--line2)!important}
+.pr-steps strong{color:var(--navy)!important}
+/* testimonial cards */
+.t-card{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 24px 50px -34px rgba(1,32,72,.35)!important}
+.t-card blockquote{color:#334155!important}
+.t-mark{color:var(--gold)!important;opacity:.6}
+.t-av{background:var(--navy)!important;color:var(--gold)!important}
+.t-who strong{color:var(--navy)!important}
+.t-more{color:#A8844F!important}
+.t-marquee .uni-arrow{background:#fff!important;color:var(--navy)!important;border:1px solid var(--line2)!important}
+.t-marquee{-webkit-mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(90deg,transparent,#000 5%,#000 95%,transparent)}
+/* everything included (light) */
+.inc-card{background:#fff!important;border:1px solid var(--line2)!important;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:0 22px 44px -34px rgba(1,32,72,.35)}
+.inc-card h3{color:var(--navy)!important}
+.inc-card p{color:var(--txt)!important}
+.inc-card li{color:#334155!important}
+.inc-card ul{border-top-color:var(--line2)!important}
+.inc-card:hover{border-color:rgba(198,160,101,.55)!important;box-shadow:0 30px 60px -34px rgba(1,32,72,.45)!important}
+.inc-card::before{background:radial-gradient(460px circle at var(--mx) var(--my),rgba(198,160,101,.13),transparent 45%)!important}
+.inc-ic{background:#FBF6EC!important}
+.incl .incl-sub{color:var(--txt)!important}
+.incl-foot{background:#FBF6EC!important;border-color:#EBDDC2!important}
+.incl .incl-foot p{color:var(--navy)!important}.incl-foot p span{color:#A8844F!important}
+.incl .btn{background:var(--navy)!important;color:#fff!important;border-color:var(--gold)!important}
+.incl h2{color:var(--navy)!important}
+/* globe */
+.globe .globe-lead{color:var(--txt)!important}
+.globe-legend,.globe-legend *{color:var(--txt)!important}
+/* close cta / cta */
+.close-cta h2,.cta h2{color:var(--navy)!important}
+/* about values */
+.pv{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 20px 40px -32px rgba(1,32,72,.35)}
+.pv h3{color:var(--navy)!important}.pv p,.pv span:not(.pv-n){color:var(--txt)!important}
+.pv-n{color:rgba(1,32,72,.08)!important}
+.vd-title{color:var(--navy)!important}.vd-line{color:#A8844F!important}
+/* profile review form band */
+.join-form{background:#fff!important;border:1px solid var(--line2)!important;box-shadow:0 30px 60px -40px rgba(1,32,72,.4)!important}
+.join .join-small a{color:#A8844F!important}
+/* footer */
+.site-footer .h6{color:#A8844F!important}
+.site-footer a{color:var(--navy)!important}
+.site-footer a:hover{color:#A8844F!important}
+.foot-bottom{border-color:var(--line2)!important}
+.foot-grid{border-color:var(--line2)!important}
+.fm-net line{stroke:rgba(255,255,255,.55)!important}
+/* misc */
+.results-card{box-shadow:0 30px 60px -36px rgba(1,32,72,.35),0 0 0 1px var(--line2)!important}
+.results-wrap{padding-top:10px}
+/* v39b white cleanup */
+.glow,.hero::after,.quotes::after,.page-about .quotes::after{display:none!important}
+.hero,.svc-hero,.pr-hero,.page-about .me,.page-about .quotes,.me,.quotes,.svc-band,.svc-faq,section.block.svc-band{background:#fff!important;background-image:none!important}
+.btn,.btn-wa,.btn.btn-outline,a.btn,a.btn *,.btn span,.btn svg{color:#fff!important}
+.btn-outline{background:var(--navy)!important;border:1px solid var(--gold)!important}
+.svc .svc-k,.svc-label,.svc p.eyebrow,.svc .kicker{color:#A8844F!important}
+.svc li::before,.pr-get li::before{color:var(--gold)!important}
+.page-about .me h1,.me h1{color:var(--navy)!important}
+.me-role{color:#A8844F!important}
+.page-about .quotes .eyebrow{color:#A8844F!important}
+.quotes q,.quotes blockquote,.q-text{color:var(--navy)!important}
+.t-mark{opacity:.45}
+.cover .taglines li:not(.hl){color:var(--navy)!important}
+.cover .taglines li.hl{color:var(--gold-h)!important}
+body.menu-open .nav,.menu-open .nav{background:#fff!important}
+body.menu-open .site-header,.menu-open .site-header{background:#fff!important}
+body.menu-open .nav a,.menu-open .nav a{color:var(--navy)!important}
+.menu-open .menu-btn{border-color:var(--line2)!important}
+html body .cover ul.taglines li:not(.hl):not(.eyebrow):not(.inc-num){color:var(--navy)!important}
+@media (max-width:860px){.site-header,.site-header.overlay,.site-header.overlay.scrolled{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}}
+html body .cover ul.taglines li:not(.hl) span:not(.hl):not(.eyebrow):not(.inc-num){color:var(--navy)!important}
+html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){color:var(--gold-h)!important}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -1615,7 +1714,7 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
 <div class="topbar"><div class="wrap"><span><b>Applying for 2027?</b></span><a href="/profile-review.html">Get a free profile review →</a></div></div>
 <header class="site-header overlay" id="top-bar">
   <div class="wrap">
-    <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-light.png" alt="AdmitSage" width="178" height="44"></a>
+    <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-dark.png" alt="AdmitSage" width="178" height="44"></a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
     <nav class="nav" id="main-nav" aria-label="Main">
       <a href="/about.html">About</a>
@@ -1630,12 +1729,12 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
     <p class="eyebrow" style="color:var(--teal)">MBA &amp; MiM admissions advisory</p>
     <div class="cover-top">
       <ul class="taglines">
-        <li>Know what your degree is worth.</li>
-        <li class="hl">Get into a program that actually makes financial sense.</li>
+        <li>Get into the business school you’re aiming for.</li>
+        <li class="hl">With one advisor and a plan built around your story.</li>
       </ul>
     </div>
     <div class="cover-foot">
-      <p>We price every MBA and MiM on your list in cost, likely salary, visa risk and the year it pays back. Then we help you get into the right one.</p>
+      <p>From your school list to your final offer, we help you build an application that gets you in, and make sure the school you choose is the right one for you.</p>
       <div class="hero-actions">
         <a class="btn btn-outline" href="#testimonials">Read client stories</a>
       </div>
@@ -1661,6 +1760,8 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
         <div class="uni" style="--c1:#990000"><div class="uni-logo"><img src="/logo-kelley.png" width="381" height="365" alt="Indiana University Kelley School of Business" loading="lazy"></div></div>
         <div class="uni" style="--c1:#E4032E"><div class="uni-logo tile"><img src="/logo-lse.png" width="400" height="400" alt="London School of Economics and Political Science" loading="lazy"></div></div>
         <div class="uni" style="--c1:#0057B8"><div class="uni-logo"><img src="/logo-warwick.png" width="400" height="475" alt="Warwick Business School, The University of Warwick" loading="lazy"></div></div>
+        <div class="uni" style="--c1:#00205B"><div class="uni-logo"><img src="/logo-hec.png" width="571" height="262" alt="HEC Paris" loading="lazy"></div></div>
+        <div class="uni" style="--c1:#00684A"><div class="uni-logo"><img src="/logo-insead.png" width="470" height="218" alt="INSEAD" loading="lazy"></div></div>
       </div>
     </div>
   </div>
@@ -1671,6 +1772,47 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
 
 
 
+
+<section class="block testimonials" id="testimonials">
+  <div class="wrap">
+    <p class="eyebrow">Client stories</p>
+    <h2>What our clients <span class="hl">say</span></h2>
+    <div class="t-grid">
+      <figure class="t-card">
+        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
+        <blockquote>With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with over $210K in scholarships. He knows exactly how to bring out the strongest version of your story.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <figcaption>
+          <span class="t-av" aria-hidden="true">M</span>
+          <span class="t-who"><strong>Medhansh Arora</strong></span>
+        </figcaption>
+      </figure>
+      <figure class="t-card">
+        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
+        <blockquote>I genuinely don't think I would have had the same cycle without Satyam in my corner. Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with offers from CMU Tepper &amp; UNC KF.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <figcaption>
+          <span class="t-av" aria-hidden="true">R</span>
+          <span class="t-who"><strong>Riya Goel</strong></span>
+        </figcaption>
+      </figure>
+      <figure class="t-card">
+        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
+        <blockquote>Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach. Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to my #1 choice - Cornell Johnson.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <figcaption>
+          <span class="t-av" aria-hidden="true">A</span>
+          <span class="t-who"><strong>Andrew</strong></span>
+        </figcaption>
+      </figure>
+      <figure class="t-card">
+        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
+        <blockquote>Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
+        <figcaption>
+          <span class="t-av" aria-hidden="true">N</span>
+          <span class="t-who"><strong>Niharika Vissapragada</strong></span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
 
 <section class="block white proc" id="process">
   <div class="wrap proc-grid">
@@ -1773,49 +1915,21 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
   </div>
 </section>
 
-<section class="block testimonials" id="testimonials">
+<section class="block svc-band" id="services">
   <div class="wrap">
-    <p class="eyebrow">Client stories</p>
-    <h2>What our clients <span class="hl">say</span></h2>
-    <div class="t-grid">
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with over $210K in scholarships. He knows exactly how to bring out the strongest version of your story.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">M</span>
-          <span class="t-who"><strong>Medhansh Kumar</strong><span>Admitted to USC Marshall, Georgetown McDonough &amp; Rochester Simon · $210K+ in scholarships</span></span>
-        </figcaption>
-        <div class="t-logos"><img src="/logo-marshall.png" width="400" height="400" alt="USC Marshall" loading="lazy"><img src="/logo-mcdonough.png" width="385" height="302" alt="Georgetown McDonough" loading="lazy"><img src="/logo-simon.png" width="235" height="154" alt="Rochester Simon" loading="lazy"></div>
-      </figure>
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>I genuinely don't think I would have had the same cycle without Satyam in my corner. Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with offers from CMU Tepper &amp; UNC KF.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">R</span>
-          <span class="t-who"><strong>Riya</strong><span>Offers from Carnegie Mellon Tepper &amp; UNC Kenan-Flagler</span></span>
-        </figcaption>
-        <div class="t-logos"><img src="/logo-tepper.png" width="447" height="447" alt="Carnegie Mellon Tepper" loading="lazy"><img src="/logo-kenan-flagler.png" width="304" height="58" alt="UNC Kenan-Flagler" loading="lazy"></div>
-      </figure>
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach. Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to my #1 choice - Cornell Johnson.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">A</span>
-          <span class="t-who"><strong>Andrew</strong><span>Admitted to his #1 choice, Cornell Johnson</span></span>
-        </figcaption>
-        <div class="t-logos"><img src="/logo-cornell.png" width="480" height="114" alt="Cornell SC Johnson College of Business" loading="lazy"></div>
-      </figure>
-      <figure class="t-card">
-        <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-        <blockquote>Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote><button class="t-more" type="button" aria-expanded="false">Read more</button>
-        <figcaption>
-          <span class="t-av" aria-hidden="true">N</span>
-          <span class="t-who"><strong>Niharika Vissapragada</strong></span>
-        </figcaption>
-      </figure>
+    <p class="eyebrow">Our services</p>
+    <h2 style="margin-bottom:40px">Six ways <span class="hl">we help.</span></h2>
+    <div class="svc-grid">
+      <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><p class="svc-k">Profile review <span class="free-tag">Free</span></p><h3>Where you stand, honestly.</h3><p class="svc-d">Before you spend a rupee on applications, know your real odds.</p><ul><li>Strengths and gaps in your profile</li><li>A realistic range of schools</li><li>What would move the needle most</li></ul><a class="svc-cta" href="/profile-review.html">Get your free review →</a></div>
+      <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="7" r="1.6" fill="currentColor"/></svg></span><p class="svc-k">School selection</p><h3>Every school, priced.</h3><p class="svc-d">A balanced list, with the numbers no ranking gives you.</p><ul><li>Dream, target and safe schools</li><li>Total cost, likely salary and payback year</li><li>Visa and work-permit risk</li></ul><a class="svc-cta" href="/profile-review.html">Ask about your shortlist →</a></div>
+      <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M21 9v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></span><p class="svc-k">End-to-end MBA &amp; MiM applications</p><h3>One advisor, every application.</h3><p class="svc-d">One- and two-year MBAs and Master's in Management programs in the US, UK, Europe, Canada, Singapore and India.</p><ul><li>Shortlist and round strategy</li><li>Your story, essays, resume and LORs</li><li>Interviews, scholarships and offers</li></ul><a class="svc-cta" href="/profile-review.html">Start with a free review →</a></div>
+      <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l4-1 11-11-3-3L5 16zM14 6l3 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></span><p class="svc-k">Essays & resume</p><h3>Make every word count.</h3><p class="svc-d">For applicants who have started and want an expert eye.</p><ul><li>Story and structure feedback</li><li>School-specific tailoring</li><li>A resume built for admissions</li></ul><a class="svc-cta" href="/profile-review.html">Ask about essays →</a></div>
+      <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><p class="svc-k">Interview preparation</p><h3>Walk in ready.</h3><p class="svc-d">Practice until your answers are clear, specific and memorable.</p><ul><li>Mock interviews</li><li>School-specific questions</li><li>Detailed, honest feedback</li></ul><a class="svc-cta" href="/profile-review.html">Ask about interviews →</a></div>
+      <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14.8 9.2c-.5-.9-1.5-1.4-2.8-1.4-1.6 0-2.7.8-2.7 2s1 1.7 2.7 2.1 2.8.9 2.8 2.2-1.2 2.1-2.8 2.1c-1.4 0-2.5-.6-2.9-1.6M12 6.3v1.5m0 8.5v1.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span><p class="svc-k">Scholarships & offers</p><h3>Win the funding. Choose well.</h3><p class="svc-d">Because the admit is only half the outcome.</p><ul><li>Scholarship strategy</li><li>Comparing offers on real numbers</li><li>Waitlist plans if needed</li></ul><a class="svc-cta" href="/profile-review.html">Ask about scholarships →</a></div>
     </div>
   </div>
 </section>
+
 
 <section class="block globe" id="global">
   <div class="wrap">
@@ -1903,8 +2017,8 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
   <div class="wrap close-grid">
     <div>
       <p class="eyebrow" style="color:var(--teal)">Free profile review</p>
-      <h2>Find out where you stand, <span class="hl">and what your degree is really worth.</span></h2>
-      <p>A 1:1 call with Satyam on your profile, your realistic schools and the numbers behind each one. No sales pitch.</p>
+      <h2>Find out where you stand, <span class="hl">and where you can get in.</span></h2>
+      <p>A 1:1 call with Satyam on your profile, your realistic schools and what would strengthen your application. No sales pitch.</p>
     </div>
     <div class="close-actions">
       <a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/30min" target="_blank" rel="noopener">Book your free call</a>
@@ -1922,7 +2036,7 @@ h1,h2,h3{letter-spacing:-.005em!important;font-weight:700}
   <div class="wrap">
     <div class="foot-grid">
       <div class="foot-brand">
-        <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-light.png" alt="AdmitSage" width="178" height="44"></a>
+        <a class="brand" href="/" aria-label="AdmitSage home"><img class="brand-logo" src="/logo-h-dark.png" alt="AdmitSage" width="178" height="44"></a>
         <p>Founder-led MBA &amp; MiM admissions advisory. We price every option, then help you get in.</p>
         <div class="social foot-social"><a class="icon-btn" href= + LI +  target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href= + WA +  target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></div>
       </div>
