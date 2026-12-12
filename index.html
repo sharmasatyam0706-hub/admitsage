@@ -1372,6 +1372,25 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @keyframes dfDrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-90px,70px) scale(1.15)}100%{transform:translate(-200px,150px) scale(.95)}}
 @media (prefers-reduced-motion:reduce){.df-card::before,.df-card::after{animation:none}}
 
+/* v30: dual-colour headings (gold second colour) + centred headings and sub-headings */
+:root{--gold-h:#D4973A}
+.hl,h1 .hl,h2 .hl,.taglines li.hl,.accent-grad{color:var(--gold-h)!important;background:none!important;-webkit-text-fill-color:var(--gold-h)!important}
+main h1,main h2,section h1,section h2{text-align:center;margin-left:auto;margin-right:auto}
+section .eyebrow{display:flex;justify-content:center;text-align:center}
+section h2+p,section h1+p,.lead,.globe-lead,.join-lead,.vd-line,.me-role,.faq-side .muted,.cta p,.close-cta p{text-align:center;margin-left:auto;margin-right:auto}
+.taglines,.cover-top,.cover-foot{text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.cover-foot p{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.results-head{justify-content:center;text-align:center}
+.faq-side,.globe-copy,.close-grid>div:first-child,.join-grid>div:first-child,.pr-hero-grid>div:first-child{text-align:center}
+.faq-side .btn,.close-actions{margin-left:auto;margin-right:auto}
+h1,h2{text-wrap:balance}
+.results-head,.results-head>div{width:100%;text-align:center;justify-content:center}
+.cover-foot{display:flex;flex-direction:column;align-items:center;gap:22px}
+.close-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.close-grid>div:first-child{max-width:760px}
+.pr-steps,.pr-steps *{text-align:left}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -1401,7 +1420,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <div class="cover-top">
       <ul class="taglines">
         <li>Know what your degree is worth.</li>
-        <li>Get into a program that actually makes financial sense.</li>
+        <li class="hl">Get into a program that actually makes financial sense.</li>
       </ul>
     </div>
     <div class="cover-foot">
@@ -1418,7 +1437,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap">
     <div class="results-card">
       <div class="results-head">
-        <div><h2>Our students were admitted to</h2></div>
+        <div><h2>Our students were <span class="hl">admitted to</span></h2></div>
       </div>
       <div class="uni-row">
         <div class="uni" style="--c1:#C41230"><div class="uni-logo tile"><img src="/logo-tepper.png" width="447" height="447" alt="Carnegie Mellon Tepper School of Business" loading="lazy"></div></div>
@@ -1445,7 +1464,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <section class="block white" id="process">
   <div class="wrap">
     <p class="eyebrow">How we work</p>
-    <h2>Six steps, one advisor, from first call to final offer.</h2>
+    <h2>Six steps, one advisor, <span class="hl">from first call to final offer.</span></h2>
     <ol class="timeline">
       <li><span class="tl-n">01</span><div><h3>Free profile review</h3><p>A one-to-one call on your goals, profile, test score and budget, and the programs on your mind.</p></div></li>
       <li><span class="tl-n">02</span><div><h3>Every school priced</h3><p>Cost, loan, likely salary, visa risk and payback year for each program, so you choose with your eyes open.</p></div></li>
@@ -1461,7 +1480,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap">
     <div class="df-head">
       <p class="eyebrow">Why AdmitSage</p>
-      <h2>What makes AdmitSage <span class="accent-grad">different.</span></h2>
+      <h2>What makes AdmitSage <span class="hl">different.</span></h2>
     </div>
     <div class="df-grid">
       <article class="df-card"><span class="df-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><div><h3>Guidance from Someone Who Has Done It</h3><p>Our founder applied to business school entirely on his own and earned admission to several MBA programs at 23. Every piece of advice we give comes from a process he has navigated himself, recently, not from a generic playbook.</p></div></article>
@@ -1475,7 +1494,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <section class="block testimonials" id="testimonials">
   <div class="wrap">
     <p class="eyebrow">Client stories</p>
-    <h2>What our clients say</h2>
+    <h2>What our clients <span class="hl">say</span></h2>
     <div class="t-grid">
       <figure class="t-card">
         <svg class="t-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
@@ -1521,7 +1540,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <div class="globe-grid">
       <div class="globe-copy">
         <p class="eyebrow" style="color:var(--teal)">Global reach</p>
-        <h2>Wherever you are. <span class="accent-grad">Wherever you're headed.</span></h2>
+        <h2>Wherever you are. <span class="hl">Wherever you're headed.</span></h2>
         <p class="globe-lead">Everything we do is online, so where you live doesn't limit where you apply. We work with applicants across time zones on MBA and MiM programs in the US, UK, Europe, Canada, Singapore and India.</p>
       </div>
       <figure class="globe-map globe-3d">
@@ -1583,7 +1602,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap close-grid">
     <div>
       <p class="eyebrow" style="color:var(--teal)">Free profile review</p>
-      <h2>Find out where you stand, and what your degree is really worth.</h2>
+      <h2>Find out where you stand, <span class="hl">and what your degree is really worth.</span></h2>
       <p>A 1:1 call with Satyam on your profile, your realistic schools and the numbers behind each one. No sales pitch.</p>
     </div>
     <div class="close-actions">

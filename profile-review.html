@@ -1349,6 +1349,48 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @media (max-width:860px){.df-grid{grid-template-columns:1fr}.df-card{padding:28px 24px;gap:18px;border-radius:24px 48px 24px 24px}.df-ic{flex-basis:52px;height:52px;border-radius:16px}.df-head{margin-bottom:36px}}
 .page-index #process{background:#FFFFFF!important}
 
+/* v29: colour motion on "What makes AdmitSage different" cards */
+@property --df-a{syntax:'<angle>';initial-value:0deg;inherits:false}
+.df-card{isolation:isolate;overflow:hidden;--c1:#2EC4B6;--c2:#D9A85B}
+.df-card:nth-child(2){--c1:#D9A85B;--c2:#2EC4B6}
+.df-card:nth-child(3){--c1:#5B8BD0;--c2:#2EC4B6}
+.df-card:nth-child(4){--c1:#3FD8C8;--c2:#D9A85B}
+.df-card>*{position:relative;z-index:2}
+.df-card::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;padding:2.5px;pointer-events:none;
+  background:conic-gradient(from var(--df-a),transparent 0deg,transparent 170deg,var(--c1) 240deg,var(--c2) 310deg,transparent 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  animation:dfSpin 7s linear infinite}
+.df-card::after{content:"";position:absolute;z-index:1;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,var(--c1) 0%,transparent 65%);opacity:.13;filter:blur(10px);
+  animation:dfDrift 11s ease-in-out infinite alternate;transition:opacity .5s}
+.df-card:nth-child(2)::before,.df-card:nth-child(2)::after{animation-delay:-1.8s}
+.df-card:nth-child(3)::before,.df-card:nth-child(3)::after{animation-delay:-3.5s}
+.df-card:nth-child(4)::before,.df-card:nth-child(4)::after{animation-delay:-5.2s}
+.df-card:hover::after{opacity:.24}
+.df-card:hover::before{animation-duration:3s}
+@keyframes dfSpin{to{--df-a:360deg}}
+@keyframes dfDrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-90px,70px) scale(1.15)}100%{transform:translate(-200px,150px) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.df-card::before,.df-card::after{animation:none}}
+
+/* v30: dual-colour headings (gold second colour) + centred headings and sub-headings */
+:root{--gold-h:#D4973A}
+.hl,h1 .hl,h2 .hl,.taglines li.hl,.accent-grad{color:var(--gold-h)!important;background:none!important;-webkit-text-fill-color:var(--gold-h)!important}
+main h1,main h2,section h1,section h2{text-align:center;margin-left:auto;margin-right:auto}
+section .eyebrow{display:flex;justify-content:center;text-align:center}
+section h2+p,section h1+p,.lead,.globe-lead,.join-lead,.vd-line,.me-role,.faq-side .muted,.cta p,.close-cta p{text-align:center;margin-left:auto;margin-right:auto}
+.taglines,.cover-top,.cover-foot{text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.cover-foot p{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.results-head{justify-content:center;text-align:center}
+.faq-side,.globe-copy,.close-grid>div:first-child,.join-grid>div:first-child,.pr-hero-grid>div:first-child{text-align:center}
+.faq-side .btn,.close-actions{margin-left:auto;margin-right:auto}
+h1,h2{text-wrap:balance}
+.results-head,.results-head>div{width:100%;text-align:center;justify-content:center}
+.cover-foot{display:flex;flex-direction:column;align-items:center;gap:22px}
+.close-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.close-grid>div:first-child{max-width:760px}
+.pr-steps,.pr-steps *{text-align:left}
+
 </style>
 </head>
 <body id="top" class="page-profile-review">
@@ -1376,7 +1418,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap pr-hero-grid">
     <div>
       <p class="eyebrow">Free profile review</p>
-      <h1>Know where you stand. <span class="accent">Book your free call with Satyam.</span></h1>
+      <h1>Know where you stand. <span class="hl">Book your free call with Satyam.</span></h1>
       <p class="lead">Pick a 30-minute slot that suits you, then share a few details below. Satyam reads them before the call, so you spend it on real answers, not introductions.</p>
       <div class="hero-actions" style="margin-top:22px"><a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/30min" target="_blank" rel="noopener">Book your free call now</a><a class="link-under" href="#book">Share your details first</a></div>
       <ol class="pr-steps">
@@ -1402,7 +1444,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap join-grid">
     <div>
       <p class="eyebrow" style="color:var(--teal)">Book your call</p>
-      <h2 style="color:#fff">Your details, before we talk.</h2>
+      <h2 style="color:#fff">Your details, <span class="hl">before we talk.</span></h2>
       <p class="join-lead">The more you share, the more useful the call. Fields marked optional can be skipped.</p>
       <p class="join-small">When you tap the button, WhatsApp opens with your details written out, ready to send to Satyam.  Nothing you type is stored on this page.</p>
       <p class="join-small">Prefer to just talk? <a href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20I%27d%20like%20to%20book%20a%20free%20profile%20review%20call." target="_blank" rel="noopener">Message Satyam directly</a>.</p>

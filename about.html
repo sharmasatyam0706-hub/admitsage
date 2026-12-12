@@ -1349,6 +1349,48 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @media (max-width:860px){.df-grid{grid-template-columns:1fr}.df-card{padding:28px 24px;gap:18px;border-radius:24px 48px 24px 24px}.df-ic{flex-basis:52px;height:52px;border-radius:16px}.df-head{margin-bottom:36px}}
 .page-index #process{background:#FFFFFF!important}
 
+/* v29: colour motion on "What makes AdmitSage different" cards */
+@property --df-a{syntax:'<angle>';initial-value:0deg;inherits:false}
+.df-card{isolation:isolate;overflow:hidden;--c1:#2EC4B6;--c2:#D9A85B}
+.df-card:nth-child(2){--c1:#D9A85B;--c2:#2EC4B6}
+.df-card:nth-child(3){--c1:#5B8BD0;--c2:#2EC4B6}
+.df-card:nth-child(4){--c1:#3FD8C8;--c2:#D9A85B}
+.df-card>*{position:relative;z-index:2}
+.df-card::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;padding:2.5px;pointer-events:none;
+  background:conic-gradient(from var(--df-a),transparent 0deg,transparent 170deg,var(--c1) 240deg,var(--c2) 310deg,transparent 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  animation:dfSpin 7s linear infinite}
+.df-card::after{content:"";position:absolute;z-index:1;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,var(--c1) 0%,transparent 65%);opacity:.13;filter:blur(10px);
+  animation:dfDrift 11s ease-in-out infinite alternate;transition:opacity .5s}
+.df-card:nth-child(2)::before,.df-card:nth-child(2)::after{animation-delay:-1.8s}
+.df-card:nth-child(3)::before,.df-card:nth-child(3)::after{animation-delay:-3.5s}
+.df-card:nth-child(4)::before,.df-card:nth-child(4)::after{animation-delay:-5.2s}
+.df-card:hover::after{opacity:.24}
+.df-card:hover::before{animation-duration:3s}
+@keyframes dfSpin{to{--df-a:360deg}}
+@keyframes dfDrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-90px,70px) scale(1.15)}100%{transform:translate(-200px,150px) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.df-card::before,.df-card::after{animation:none}}
+
+/* v30: dual-colour headings (gold second colour) + centred headings and sub-headings */
+:root{--gold-h:#D4973A}
+.hl,h1 .hl,h2 .hl,.taglines li.hl,.accent-grad{color:var(--gold-h)!important;background:none!important;-webkit-text-fill-color:var(--gold-h)!important}
+main h1,main h2,section h1,section h2{text-align:center;margin-left:auto;margin-right:auto}
+section .eyebrow{display:flex;justify-content:center;text-align:center}
+section h2+p,section h1+p,.lead,.globe-lead,.join-lead,.vd-line,.me-role,.faq-side .muted,.cta p,.close-cta p{text-align:center;margin-left:auto;margin-right:auto}
+.taglines,.cover-top,.cover-foot{text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.cover-foot p{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.results-head{justify-content:center;text-align:center}
+.faq-side,.globe-copy,.close-grid>div:first-child,.join-grid>div:first-child,.pr-hero-grid>div:first-child{text-align:center}
+.faq-side .btn,.close-actions{margin-left:auto;margin-right:auto}
+h1,h2{text-wrap:balance}
+.results-head,.results-head>div{width:100%;text-align:center;justify-content:center}
+.cover-foot{display:flex;flex-direction:column;align-items:center;gap:22px}
+.close-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.close-grid>div:first-child{max-width:760px}
+.pr-steps,.pr-steps *{text-align:left}
+
 </style>
 </head>
 <body id="top" class="page-about">
@@ -1377,7 +1419,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
     <figure class="me-photo"><img src="/satyam.jpg" alt="Satyam Sharma, founder of AdmitSage" width="448" height="560"></figure>
     <div class="me-text">
       <p class="eyebrow" style="color:var(--teal)">About me</p>
-      <h1>Satyam Sharma</h1>
+      <h1>Satyam <span class="hl">Sharma</span></h1>
       <p class="me-role">Founder, AdmitSage · Incoming Georgetown McDonough MBA, Class of 2029</p>
       <p class="me-body">Satyam is a Senior Financial Analyst whose day-to-day work in corporate finance and valuation comes down to one question: is this investment actually worth it?</p>
       <p class="me-body">He applied to business school entirely on his own, without a consultant, and earned admission to several MBA programs at 23. Guided by a simple principle, "your degree is an investment, so treat it like one," he started AdmitSage to give every applicant the clarity he had to find for himself.</p>
@@ -1393,7 +1435,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <section class="block values-dark">
   <div class="wrap">
     <p class="eyebrow" style="color:var(--teal)">What we stand for</p>
-    <h2 class="vd-title">Three promises we make to <em>every applicant.</em></h2>
+    <h2 class="vd-title">Three promises we make to <span class="hl">every applicant.</span></h2>
     <p class="vd-line">The right school beats the highest-ranked one.</p>
     <div class="pv-grid">
       <div class="pv"><span class="pv-n">01</span><span class="pv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><h3>Your goals come first.</h3><p>We start with where you want to be in five years, then find the programs that get you there. Not the other way round.</p><p class="pv-proof">Every one of our Round 1 2026 applicants got into a top-3 choice.</p></div>
@@ -1422,7 +1464,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 <section class="cta">
   <div class="wrap">
-    <h2>I've been where you are. Let's get you where you want to be.</h2>
+    <h2>I've been where you are. <span class="hl">Let's get you where you want to be.</span></h2>
     <p>Start with a free profile review. You'll hear back from me, not a team.</p>
     <div class="hero-actions"><a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a><a class="link-under" href="/services.html">See our services</a></div>
   </div>

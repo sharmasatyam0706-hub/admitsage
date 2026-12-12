@@ -1349,6 +1349,48 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @media (max-width:860px){.df-grid{grid-template-columns:1fr}.df-card{padding:28px 24px;gap:18px;border-radius:24px 48px 24px 24px}.df-ic{flex-basis:52px;height:52px;border-radius:16px}.df-head{margin-bottom:36px}}
 .page-index #process{background:#FFFFFF!important}
 
+/* v29: colour motion on "What makes AdmitSage different" cards */
+@property --df-a{syntax:'<angle>';initial-value:0deg;inherits:false}
+.df-card{isolation:isolate;overflow:hidden;--c1:#2EC4B6;--c2:#D9A85B}
+.df-card:nth-child(2){--c1:#D9A85B;--c2:#2EC4B6}
+.df-card:nth-child(3){--c1:#5B8BD0;--c2:#2EC4B6}
+.df-card:nth-child(4){--c1:#3FD8C8;--c2:#D9A85B}
+.df-card>*{position:relative;z-index:2}
+.df-card::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;padding:2.5px;pointer-events:none;
+  background:conic-gradient(from var(--df-a),transparent 0deg,transparent 170deg,var(--c1) 240deg,var(--c2) 310deg,transparent 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  animation:dfSpin 7s linear infinite}
+.df-card::after{content:"";position:absolute;z-index:1;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,var(--c1) 0%,transparent 65%);opacity:.13;filter:blur(10px);
+  animation:dfDrift 11s ease-in-out infinite alternate;transition:opacity .5s}
+.df-card:nth-child(2)::before,.df-card:nth-child(2)::after{animation-delay:-1.8s}
+.df-card:nth-child(3)::before,.df-card:nth-child(3)::after{animation-delay:-3.5s}
+.df-card:nth-child(4)::before,.df-card:nth-child(4)::after{animation-delay:-5.2s}
+.df-card:hover::after{opacity:.24}
+.df-card:hover::before{animation-duration:3s}
+@keyframes dfSpin{to{--df-a:360deg}}
+@keyframes dfDrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-90px,70px) scale(1.15)}100%{transform:translate(-200px,150px) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.df-card::before,.df-card::after{animation:none}}
+
+/* v30: dual-colour headings (gold second colour) + centred headings and sub-headings */
+:root{--gold-h:#D4973A}
+.hl,h1 .hl,h2 .hl,.taglines li.hl,.accent-grad{color:var(--gold-h)!important;background:none!important;-webkit-text-fill-color:var(--gold-h)!important}
+main h1,main h2,section h1,section h2{text-align:center;margin-left:auto;margin-right:auto}
+section .eyebrow{display:flex;justify-content:center;text-align:center}
+section h2+p,section h1+p,.lead,.globe-lead,.join-lead,.vd-line,.me-role,.faq-side .muted,.cta p,.close-cta p{text-align:center;margin-left:auto;margin-right:auto}
+.taglines,.cover-top,.cover-foot{text-align:center;justify-content:center;margin-left:auto;margin-right:auto}
+.cover-foot p{margin-left:auto;margin-right:auto}
+.hero-actions{justify-content:center}
+.results-head{justify-content:center;text-align:center}
+.faq-side,.globe-copy,.close-grid>div:first-child,.join-grid>div:first-child,.pr-hero-grid>div:first-child{text-align:center}
+.faq-side .btn,.close-actions{margin-left:auto;margin-right:auto}
+h1,h2{text-wrap:balance}
+.results-head,.results-head>div{width:100%;text-align:center;justify-content:center}
+.cover-foot{display:flex;flex-direction:column;align-items:center;gap:22px}
+.close-grid{grid-template-columns:1fr!important;justify-items:center;text-align:center}
+.close-grid>div:first-child{max-width:760px}
+.pr-steps,.pr-steps *{text-align:left}
+
 </style>
 </head>
 <body id="top" class="page-services">
@@ -1375,7 +1417,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <section class="hero svc-hero">
   <div class="wrap">
     <p class="eyebrow">Services</p>
-    <h1>MBA &amp; MiM admissions, <span class="accent">from shortlist to signed offer.</span></h1>
+    <h1>MBA &amp; MiM admissions, <span class="hl">from shortlist to signed offer.</span></h1>
     <p class="lead">Start with a free profile review, get help with one part of your application, or work with us end to end. Every engagement begins with the same question: which program is actually worth it for you?</p>
     <div class="hero-actions"><a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a><a class="link-under" href="/about.html">Meet your advisor</a></div>
   </div>
@@ -1384,7 +1426,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 <section class="block svc-band">
   <div class="wrap">
     <p class="eyebrow">What we offer</p>
-    <h2 style="margin-bottom:40px">Six ways we help.</h2>
+    <h2 style="margin-bottom:40px">Six ways <span class="hl">we help.</span></h2>
     <div class="svc-grid">
       <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><p class="svc-k">Profile review <span class="free-tag">Free</span></p><h3>Where you stand, honestly.</h3><p class="svc-d">Before you spend a rupee on applications, know your real odds.</p><ul><li>Strengths and gaps in your profile</li><li>A realistic range of schools</li><li>What would move the needle most</li></ul><a class="svc-cta" href="/profile-review.html">Get your free review →</a></div>
       <div class="svc"><span class="svc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="7" r="1.6" fill="currentColor"/></svg></span><p class="svc-k">School selection</p><h3>Every school, priced.</h3><p class="svc-d">A balanced list, with the numbers no ranking gives you.</p><ul><li>Dream, target and safe schools</li><li>Total cost, likely salary and payback year</li><li>Visa and work-permit risk</li></ul><a class="svc-cta" href="/profile-review.html">Ask about your shortlist →</a></div>
@@ -1401,7 +1443,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
   <div class="wrap faq-grid">
     <div class="faq-side">
       <p class="eyebrow">FAQ</p>
-      <h2>Questions applicants ask us.</h2>
+      <h2>Questions <span class="hl">applicants ask us.</span></h2>
       <p class="muted">Something else on your mind? Ask Satyam directly.</p>
       <a class="btn btn-wa" href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20I%20have%20a%20question." target="_blank" rel="noopener">Ask on WhatsApp</a>
     </div>
@@ -1418,7 +1460,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 
 <section class="cta">
   <div class="wrap">
-    <h2>Not sure where to start?</h2>
+    <h2>Not sure <span class="hl">where to start?</span></h2>
     <p>Begin with a free profile review. You'll know where you stand and what to do next.</p>
     <div class="hero-actions"><a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/30min" target="_blank" rel="noopener">Book your free call</a><a class="link-under" href="/profile-review.html">Share your details first</a></div>
   </div>
