@@ -1349,6 +1349,29 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 @media (max-width:860px){.df-grid{grid-template-columns:1fr}.df-card{padding:28px 24px;gap:18px;border-radius:24px 48px 24px 24px}.df-ic{flex-basis:52px;height:52px;border-radius:16px}.df-head{margin-bottom:36px}}
 .page-index #process{background:#FFFFFF!important}
 
+/* v29: colour motion on "What makes AdmitSage different" cards */
+@property --df-a{syntax:'<angle>';initial-value:0deg;inherits:false}
+.df-card{isolation:isolate;overflow:hidden;--c1:#2EC4B6;--c2:#D9A85B}
+.df-card:nth-child(2){--c1:#D9A85B;--c2:#2EC4B6}
+.df-card:nth-child(3){--c1:#5B8BD0;--c2:#2EC4B6}
+.df-card:nth-child(4){--c1:#3FD8C8;--c2:#D9A85B}
+.df-card>*{position:relative;z-index:2}
+.df-card::before{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;padding:2.5px;pointer-events:none;
+  background:conic-gradient(from var(--df-a),transparent 0deg,transparent 170deg,var(--c1) 240deg,var(--c2) 310deg,transparent 360deg);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;
+  animation:dfSpin 7s linear infinite}
+.df-card::after{content:"";position:absolute;z-index:1;width:340px;height:340px;right:-120px;top:-140px;border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,var(--c1) 0%,transparent 65%);opacity:.13;filter:blur(10px);
+  animation:dfDrift 11s ease-in-out infinite alternate;transition:opacity .5s}
+.df-card:nth-child(2)::before,.df-card:nth-child(2)::after{animation-delay:-1.8s}
+.df-card:nth-child(3)::before,.df-card:nth-child(3)::after{animation-delay:-3.5s}
+.df-card:nth-child(4)::before,.df-card:nth-child(4)::after{animation-delay:-5.2s}
+.df-card:hover::after{opacity:.24}
+.df-card:hover::before{animation-duration:3s}
+@keyframes dfSpin{to{--df-a:360deg}}
+@keyframes dfDrift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-90px,70px) scale(1.15)}100%{transform:translate(-200px,150px) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.df-card::before,.df-card::after{animation:none}}
+
 </style>
 </head>
 <body id="top" class="page-index">
