@@ -1427,6 +1427,68 @@ h1,h2{text-wrap:balance}
 .results-card .uni-logo.tile img{max-height:150px;max-width:150px}
 @media (max-width:860px){.results-head h2{text-wrap:balance}.results-card .uni .uni-name{font-size:15px}}
 
+/* v33: "How we work" sticky timeline */
+.proc{background:linear-gradient(180deg,#fff 0%,#F6F8FB 100%)}
+.proc-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px;align-items:start}
+.proc-sticky{position:sticky;top:130px}
+.proc .eyebrow{justify-content:flex-start!important;text-align:left!important}
+.proc h2{text-align:left!important;margin:10px 0 0!important;font-size:clamp(32px,3.6vw,48px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.proc .proc-lead{text-align:left!important;margin:24px 0 30px!important;color:#4A5D60;font-size:17px;line-height:1.7;max-width:460px}
+.proc-checks{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+.proc-checks li{display:flex;align-items:center;gap:14px;font-size:16.5px;color:var(--navy);font-weight:500}
+.proc-checks li::before{content:"";flex:0 0 28px;height:28px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23C6A065' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat;box-shadow:0 8px 16px -8px rgba(1,32,72,.6)}
+.proc-steps{position:relative}
+.proc-steps ol{list-style:none;margin:0;padding:0}
+.proc-line{position:absolute;left:39px;width:2px;background:#E1E5EC;border-radius:2px;top:39px}
+.proc-line i{position:absolute;left:0;right:0;top:0;height:0;background:linear-gradient(180deg,var(--navy),var(--gold));border-radius:2px;box-shadow:0 0 12px rgba(198,160,101,.55)}
+.proc-step{position:relative;display:grid;grid-template-columns:80px 1fr;gap:30px;padding:0 0 52px;opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1)}
+.proc-step:last-child{padding-bottom:0}
+.proc-step.in{opacity:1;transform:none}
+.proc-n{position:relative;z-index:1;width:80px;height:80px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);font-weight:700;font-size:22px;color:var(--navy);background:#fff;border:2px solid #E1E5EC;box-shadow:0 0 0 9px #F2F4F8;transition:background .45s,color .45s,border-color .45s,box-shadow .45s,transform .45s cubic-bezier(.22,1,.36,1)}
+.proc-step.on .proc-n{background:var(--navy);color:var(--gold);border-color:var(--gold);box-shadow:0 0 0 9px rgba(198,160,101,.18),0 18px 34px -14px rgba(1,32,72,.65);transform:scale(1.04)}
+.proc-step:hover .proc-n{transform:scale(1.08)}
+.proc-body h3{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:20px 0 10px;font-size:clamp(20px,1.9vw,25px);line-height:1.25;letter-spacing:-.01em;color:var(--navy)}
+.proc-tag{display:inline-block;font-family:var(--body);font-weight:600;font-size:13px;letter-spacing:.01em;line-height:1;padding:7px 13px;border-radius:999px;background:#EEF1F6;color:var(--navy);transition:background .45s,color .45s}
+.proc-step.on .proc-tag{background:var(--navy);color:#fff}
+.proc-body p{margin:0;color:#4A5D60;font-size:16.5px;line-height:1.7;max-width:560px}
+@media (max-width:900px){.proc-grid{grid-template-columns:1fr;gap:48px}.proc-sticky{position:static}.proc-step{grid-template-columns:56px 1fr;gap:18px;padding-bottom:38px}.proc-n{width:56px;height:56px;font-size:17px;box-shadow:0 0 0 6px #F2F4F8}.proc-line{left:27px}.proc-body h3{margin-top:12px}}
+@media (prefers-reduced-motion:reduce){.proc-step{opacity:1;transform:none}}
+
+/* v34: homepage FAQ */
+.hfaq{background:#fff}
+.hfaq-grid{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:0;align-items:start}
+.hfaq-side{padding-right:56px;border-right:1px solid #E4E7EC;align-self:stretch;position:relative}
+.hfaq-side>*{position:sticky;top:130px}
+.hfaq-side{display:flex;flex-direction:column;align-items:flex-start}
+.hfaq h2{text-align:left!important;margin:0!important;font-size:clamp(36px,4.2vw,58px);line-height:1.04;letter-spacing:-.02em;color:var(--navy)}
+.hfaq .hfaq-sub{text-align:left!important;margin:22px 0 34px!important;font-size:17px;line-height:1.6;color:#4A5D60;max-width:340px}
+.hfaq-link{display:inline-flex;align-items:center;gap:12px;color:var(--navy);font-weight:600;font-size:17px;text-decoration:none;padding-bottom:8px;border-bottom:2px solid var(--navy);transition:gap .3s,color .3s,border-color .3s}
+.hfaq-dot{width:20px;height:20px;border-radius:50%;border:2px solid var(--gold);transition:background .3s}
+.hfaq-link:hover{gap:16px;color:var(--gold);border-color:var(--gold)}.hfaq-link:hover .hfaq-dot{background:var(--gold)}
+.hfaq-list{padding-left:64px;border-top:0}
+.hfaq-item{border-bottom:1px solid #E4E7EC}
+.hfaq-item:first-child{border-top:1px solid #E4E7EC}
+.hfaq-q{width:100%;display:grid;grid-template-columns:46px 1fr 28px;align-items:center;gap:14px;padding:30px 0;background:none;border:0;cursor:pointer;text-align:left;font:inherit;color:var(--navy)}
+.hfaq-n{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;font-weight:600;color:var(--gold);letter-spacing:.04em}
+.hfaq-t{font-family:var(--display);font-size:clamp(17px,1.5vw,21px);font-weight:500;line-height:1.35;transition:color .3s}
+.hfaq-q:hover .hfaq-t{color:#1C4A86}
+.hfaq-x{position:relative;width:20px;height:20px;justify-self:end;transition:transform .45s cubic-bezier(.22,1,.36,1)}
+.hfaq-x::before,.hfaq-x::after{content:"";position:absolute;left:50%;top:50%;width:18px;height:2px;background:var(--gold);transform:translate(-50%,-50%)}
+.hfaq-x::after{transform:translate(-50%,-50%) rotate(90deg)}
+.hfaq-item.open .hfaq-x{transform:rotate(45deg)}
+.hfaq-a{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.22,1,.36,1)}
+.hfaq-a>div{overflow:hidden}
+.hfaq-a p{margin:0;padding:0 40px 30px 60px;font-size:16.5px;line-height:1.7;color:#4A5D60;opacity:0;transform:translateY(-6px);transition:opacity .35s,transform .45s}
+.hfaq-item.open .hfaq-a{grid-template-rows:1fr}
+.hfaq-item.open .hfaq-a p{opacity:1;transform:none}
+.hfaq-item.open .hfaq-q{padding-bottom:16px}
+@media (max-width:900px){.hfaq-grid{grid-template-columns:1fr;gap:36px}.hfaq-side{padding-right:0;border-right:0}.hfaq-side>*{position:static}.hfaq-list{padding-left:0}.hfaq-q{grid-template-columns:36px 1fr 22px;padding:22px 0}.hfaq-a p{padding:0 8px 22px 50px}}
+.hfaq-side>*{position:static}
+.hfaq-side{position:sticky;top:130px;align-self:start;border-right:0;padding-top:8px}
+.hfaq-list{border-left:1px solid #E4E7EC;padding-left:64px}
+.hfaq .hfaq-sub{margin:26px 0 36px!important}
+@media (max-width:900px){.hfaq-side{position:static}.hfaq-list{border-left:0;padding-left:0}}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -1497,18 +1559,30 @@ h1,h2{text-wrap:balance}
 
 
 
-<section class="block white" id="process">
-  <div class="wrap">
-    <p class="eyebrow">How we work</p>
-    <h2>Six steps, one advisor, <span class="hl">from first call to final offer.</span></h2>
-    <ol class="timeline">
-      <li><span class="tl-n">01</span><div><h3>Free profile review</h3><p>A one-to-one call on your goals, profile, test score and budget, and the programs on your mind.</p></div></li>
-      <li><span class="tl-n">02</span><div><h3>Every school priced</h3><p>Cost, loan, likely salary, visa risk and payback year for each program, so you choose with your eyes open.</p></div></li>
-      <li><span class="tl-n">03</span><div><h3>A winning shortlist</h3><p>Dream, target and safe schools balanced for fit, admit odds and value, with a round plan and scholarship strategy.</p></div></li>
-      <li><span class="tl-n">04</span><div><h3>Essays that sound like you</h3><p>Your story, sharpened draft by draft. A resume built for admissions and recommenders briefed to match.</p></div></li>
-      <li><span class="tl-n">05</span><div><h3>Interview-ready</h3><p>Mock interviews and feedback until your answers are clear, specific and memorable.</p></div></li>
-      <li><span class="tl-n">06</span><div><h3>Offers and scholarships</h3><p>We help you compare offers on real numbers and make the strongest case for funding.</p></div></li>
-    </ol>
+<section class="block white proc" id="process">
+  <div class="wrap proc-grid">
+    <div class="proc-intro"><div class="proc-sticky">
+      <p class="eyebrow">How we work</p>
+      <h2>Six steps, one advisor, <span class="hl">from first call to final offer.</span></h2>
+      <p class="proc-lead">No black box. You know what happens at every stage, why it matters, and who you are working with: Satyam, from the first call to the final offer.</p>
+      <ul class="proc-checks">
+        <li>Free 30-minute profile review</li>
+        <li>One advisor, start to finish</li>
+        <li>Every school priced before you apply</li>
+        <li>No templates, no junior writers</li>
+      </ul>
+    </div></div>
+    <div class="proc-steps">
+      <div class="proc-line" aria-hidden="true"><i></i></div>
+      <ol>
+        <li class="proc-step"><span class="proc-n">01</span><div class="proc-body"><h3>Free profile review <span class="proc-tag">Day 1</span></h3><p>A one-to-one call on your goals, profile, test score and budget, and the programs on your mind.</p></div></li>
+        <li class="proc-step"><span class="proc-n">02</span><div class="proc-body"><h3>Every school priced <span class="proc-tag">Week 1</span></h3><p>Cost, loan, likely salary, visa risk and payback year for each program, so you choose with your eyes open.</p></div></li>
+        <li class="proc-step"><span class="proc-n">03</span><div class="proc-body"><h3>A winning shortlist <span class="proc-tag">Week 2</span></h3><p>Dream, target and safe schools balanced for fit, admit odds and value, with a round plan and scholarship strategy.</p></div></li>
+        <li class="proc-step"><span class="proc-n">04</span><div class="proc-body"><h3>Essays that sound like you <span class="proc-tag">Weeks 3&ndash;8</span></h3><p>Your story, sharpened draft by draft. A resume built for admissions and recommenders briefed to match.</p></div></li>
+        <li class="proc-step"><span class="proc-n">05</span><div class="proc-body"><h3>Interview-ready <span class="proc-tag">Before interviews</span></h3><p>Mock interviews and feedback until your answers are clear, specific and memorable.</p></div></li>
+        <li class="proc-step"><span class="proc-n">06</span><div class="proc-body"><h3>Offers and scholarships <span class="proc-tag">Decision time</span></h3><p>We help you compare offers on real numbers and make the strongest case for funding.</p></div></li>
+      </ol>
+    </div>
   </div>
 </section>
 
@@ -1633,6 +1707,25 @@ h1,h2{text-wrap:balance}
 
 
 
+
+<section class="block hfaq" id="faq">
+  <div class="wrap hfaq-grid">
+    <div class="hfaq-side">
+      <h2>Frequently asked <span class="hl">questions</span></h2>
+      <p class="hfaq-sub">Clear answers to the questions applicants ask us most.</p>
+      <a class="hfaq-link" href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20I%20have%20a%20question." target="_blank" rel="noopener"><span class="hfaq-dot" aria-hidden="true"></span>Ask Satyam directly</a>
+    </div>
+    <div class="hfaq-list">
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">01</span><span class="hfaq-t">What's included in the free profile review?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>A 30-minute one-to-one call with Satyam. You'll get an honest read of your strengths and gaps, a realistic range of schools for your profile, and what would make the biggest difference before you apply.</p></div></div></div>
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">02</span><span class="hfaq-t">MBA or Master's in Management: which is right for me?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>It mostly depends on your work experience and goals. MiM programs suit early-career applicants with little or no full-time experience; MBAs suit those with a few years behind them. We compare both on your profile, cost and likely payback.</p></div></div></div>
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">03</span><span class="hfaq-t">When should I start?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>Ideally four to six months before your first deadline. That leaves time for a considered shortlist, several essay drafts and interview practice. If your deadline is closer, get in touch anyway and we'll tell you honestly what's realistic.</p></div></div></div>
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">04</span><span class="hfaq-t">Can you guarantee an admit?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>No one honestly can. What we can promise is a balanced list, applications as strong as they can be, and straight answers about your odds at every stage.</p></div></div></div>
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">05</span><span class="hfaq-t">Will you write my essays?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>No. Admissions committees want your voice. We help you find your story, structure it and sharpen it draft by draft, but every word stays yours.</p></div></div></div>
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">06</span><span class="hfaq-t">Can I get help with just one part, like interviews?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>Yes. You can work with us end to end or only on the part you need: shortlist, essays and resume, interviews, or scholarships and offers.</p></div></div></div>
+        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">07</span><span class="hfaq-t">Do you work with applicants outside India?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>Yes. Everything we do is online, so we work with applicants across time zones on MBA and MiM programs in the US, UK, Europe, Canada, Singapore and India.</p></div></div></div>
+    </div>
+  </div>
+</section>
 
 <section class="close-cta" id="join">
   <div class="wrap close-grid">
@@ -1858,6 +1951,16 @@ h1,h2{text-wrap:balance}
 })();
 ;(function(){var m=document.querySelector('.mob-cta');if(!m)return;function u(){m.classList.toggle('show',window.scrollY>520)}window.addEventListener('scroll',u,{passive:true});u();})();
 ;document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.t-more');if(!b)return;var c=b.closest('.t-card');var o=c.classList.toggle('open');document.querySelectorAll('.t-card').forEach(function(x){if(x!==c&&x.querySelector('blockquote').textContent===c.querySelector('blockquote').textContent){x.classList.toggle('open',o)}});b.textContent=o?'Show less':'Read more';b.setAttribute('aria-expanded',o);});
+;(function(){var s=document.querySelector('.proc-steps');if(!s)return;var steps=[].slice.call(s.querySelectorAll('.proc-step')),wrap=s.querySelector('.proc-line'),line=wrap.querySelector('i');
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function c(st){var r=st.querySelector('.proc-n').getBoundingClientRect();return r.top+r.height/2}
+function layout(){var top=s.getBoundingClientRect().top,a=c(steps[0]),b=c(steps[steps.length-1]);wrap.style.top=(a-top)+'px';wrap.style.height=(b-a)+'px';}
+function u(){var vh=innerHeight,trig=vh*0.6;steps.forEach(function(st){if(st.getBoundingClientRect().top<vh*0.92)st.classList.add('in');st.classList.toggle('on',c(st)<trig)});
+var a=c(steps[0]),b=c(steps[steps.length-1]);line.style.height=(Math.max(0,Math.min(1,(trig-a)/(b-a)))*100)+'%';}
+layout();addEventListener('resize',function(){layout();u()});
+if(rm){steps.forEach(function(x){x.classList.add('in','on')});line.style.height='100%';return}
+addEventListener('scroll',u,{passive:true});setTimeout(function(){layout();u()},300);u();})();
+;document.addEventListener('click',function(e){var q=e.target.closest&&e.target.closest('.hfaq-q');if(!q)return;var it=q.parentElement,o=!it.classList.contains('open');it.parentElement.querySelectorAll('.hfaq-item.open').forEach(function(x){if(x!==it){x.classList.remove('open');x.querySelector('.hfaq-q').setAttribute('aria-expanded','false')}});it.classList.toggle('open',o);q.setAttribute('aria-expanded',o);});
 
 </script>
 </body>
