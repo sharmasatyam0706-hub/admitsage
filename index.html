@@ -1769,6 +1769,26 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
 .tw blockquote::before{display:none!important}
 @media (max-width:700px){.tw-phone{padding:16px 10px 40px;border-radius:18px;transform:none}}
 
+/* v42: testimonials slideshow, larger cards */
+.ts .t-marquee{margin:44px -8px 0;padding:14px 8px 26px}
+.ts .uni-track{gap:28px!important}
+.ts .uni-track>.ts-card{flex:0 0 min(560px,86vw)!important}
+.ts-card{display:flex!important;flex-direction:column;padding:38px 38px 32px!important;border-radius:26px!important;background:#fff!important;border:1px solid #E6E9EF!important;box-shadow:0 30px 60px -44px rgba(1,32,72,.45)!important;min-height:440px}
+.ts-card .t-mark{display:none}
+.ts-head{font-family:var(--display);font-weight:700;font-size:clamp(22px,1.9vw,26px)!important;line-height:1.3;color:var(--navy)!important;margin:0 0 16px!important}
+.ts-body{margin:0 0 26px;font-size:17px!important;line-height:1.7;color:#5A6577!important;flex:1;border-left:2px solid rgba(198,160,101,.55);padding-left:18px}
+.ts-body .t-hl{color:var(--navy)!important}
+.ts-shot{position:relative;display:block;width:100%;margin:2px 0 26px;padding:16px 14px 40px;border:0;border-radius:18px;cursor:zoom-in;background:#0B141A;box-shadow:0 22px 40px -24px rgba(1,32,72,.7);flex:1}
+.ts-shot img{display:block;width:100%;height:auto;border-radius:10px}
+.ts-zoom{position:absolute;left:0;right:0;bottom:12px;text-align:center;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.ts-shot:hover{transform:translateY(-2px)}
+.ts-card figcaption{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid #EEF1F5}
+.ts-who{display:flex;flex-direction:column}
+.ts-who strong{color:var(--navy)!important;font-size:18px}
+.ts .uni-arrow{width:52px;height:52px;font-size:30px}
+@media (max-width:700px){.ts-card{padding:28px 22px 24px!important;min-height:0}.ts .uni-track>.ts-card{flex-basis:86vw!important}.ts-head{font-size:21px!important}.ts-body{font-size:16px!important}}
+.ts-body{display:block!important;-webkit-line-clamp:unset!important;line-clamp:unset!important;overflow:visible!important;max-height:none!important}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -1841,51 +1861,34 @@ html body .cover ul.taglines li.hl span:not(.eyebrow):not(.inc-num):not(.x){colo
 
 
 
-<section class="block testimonials tw" id="testimonials">
+<section class="block testimonials ts" id="testimonials">
   <div class="wrap">
-    <div class="tw-headr">
-      <p class="eyebrow">Client stories</p>
-      <h2>What our clients <span class="hl">say</span></h2>
-    </div>
-    <div class="tw-proof">
-      <div class="tw-stat"><span class="tw-big">$770K+</span><span>in merit scholarships won by our clients</span></div>
-      <div class="tw-sep" aria-hidden="true"></div>
-      <div class="tw-stat"><span class="tw-schools">Tepper · Cornell · USC Marshall · Georgetown · UNC Kenan-Flagler</span><span>and more, admits across the US and Europe</span></div>
-    </div>
-
-    <figure class="tw-feature">
-      <button class="tw-phone" type="button" aria-label="View Niharika's WhatsApp message full size">
-        <span class="tw-notch" aria-hidden="true"></span>
-        <span class="tw-chat"><img src="/wa-niharika.webp" width="1151" height="318" alt="Niharika's message to Satyam on WhatsApp"></span>
-        <span class="tw-zoom" aria-hidden="true">Tap to enlarge</span>
-      </button>
-      <div class="tw-fcopy">
+    <p class="eyebrow">Client stories</p>
+    <h2>What our clients <span class="hl">say</span></h2>
+    <div class="t-grid ts-grid">
+      <figure class="t-card ts-card">
         <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
-        <p class="tw-fhead">“He also cross checked each application before I submitted it.”</p>
-        <blockquote class="sr-only">Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms.</blockquote>
-        <p class="tw-fnote">Niharika applied to LSE, NUS, HEC, INSEAD and BITSOM with AdmitSage. This is the message she sent after her applications, unedited.</p>
-        <figcaption><span class="tw-av" aria-hidden="true">N</span><span><strong>Niharika Vissapragada</strong><span class="tw-wa">Received on WhatsApp</span></span></figcaption>
-      </div>
-    </figure>
-
-    <div class="tw-wall">
-      <figure class="tw-card" style="--d:0">
-        <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
-        <p class="tw-head">“He knows exactly how to bring out the strongest version of your story.”</p>
-        <blockquote class="tw-body">With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with <strong class="t-hl">over $210K in scholarships</strong>.</blockquote>
-        <figcaption><span class="tw-av" aria-hidden="true">M</span><strong>Medhansh Arora</strong></figcaption>
+        <p class="ts-head">“He knows exactly how to bring out the strongest version of your story.”</p>
+        <blockquote class="ts-body">With Satyam’s guidance on my positioning, essays, and interview prep, I landed admits to USC, Georgetown, and Simon with <strong class="t-hl">over $210K in scholarships</strong>.</blockquote>
+        <figcaption><span class="tw-av" aria-hidden="true">M</span><span class="ts-who"><strong>Medhansh Arora</strong></span></figcaption>
       </figure>
-      <figure class="tw-card" style="--d:1">
+      <figure class="t-card ts-card">
         <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
-        <p class="tw-head">“I genuinely don’t think I would have had the same cycle without Satyam in my corner.”</p>
-        <blockquote class="tw-body">Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with <strong class="t-hl">offers from CMU Tepper &amp; UNC KF</strong>.</blockquote>
-        <figcaption><span class="tw-av" aria-hidden="true">R</span><strong>Riya Goel</strong></figcaption>
+        <p class="ts-head">“I genuinely don’t think I would have had the same cycle without Satyam in my corner.”</p>
+        <blockquote class="ts-body">Applying to business school can feel overwhelming fast, but Satyam kept me focused on what actually moved the needle. He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews. Ending the cycle with <strong class="t-hl">offers from CMU Tepper &amp; UNC KF</strong>.</blockquote>
+        <figcaption><span class="tw-av" aria-hidden="true">R</span><span class="ts-who"><strong>Riya Goel</strong></span></figcaption>
       </figure>
-      <figure class="tw-card" style="--d:2">
+      <figure class="t-card ts-card ts-proof">
         <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
-        <p class="tw-head">“Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.”</p>
-        <blockquote class="tw-body">Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to <strong class="t-hl">my #1 choice - Cornell Johnson</strong>.</blockquote>
-        <figcaption><span class="tw-av" aria-hidden="true">A</span><strong>Andrew</strong></figcaption>
+        <p class="ts-head">“He also cross checked each application before I submitted it.”</p>
+        <button class="ts-shot" type="button" aria-label="View Niharika's WhatsApp message full size"><img src="/wa-niharika.webp" width="1151" height="318" alt="Niharika's WhatsApp message: Satyam helped me with my applications to LSE, NUS, HEC, INSEAD and BITSOM, and my experience with him was great. Applications are the most stressful part of getting an admission, and that was always a stress for me, but he kept telling me to stay stress free and was available throughout. The first thing I wanted was someone who replies to doubts immediately, and he did, every time I asked. He also cross checked each application before I submitted it, which really helps first timers like me who tend to make mistakes while filling in the forms." loading="lazy"><span class="ts-zoom" aria-hidden="true">Tap to enlarge</span></button>
+        <figcaption><span class="tw-av" aria-hidden="true">N</span><span class="ts-who"><strong>Niharika Vissapragada</strong><span class="tw-wa">Received on WhatsApp</span></span></figcaption>
+      </figure>
+      <figure class="t-card ts-card">
+        <div class="tw-stars" aria-label="Rated 5 out of 5"><svg viewBox="0 0 120 20"><g fill="currentColor"><path transform="translate(0,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(24,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(48,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(72,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/><path transform="translate(96,0)" d="M10 1.5l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 15l-5.4 3 1.2-6L1.3 7.8l6.1-.7z"/></g></svg></div>
+        <p class="ts-head">“Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.”</p>
+        <blockquote class="ts-body">Rather than handing out cookie-cutter templates, he helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals. He helped me secure an admit to <strong class="t-hl">my #1 choice - Cornell Johnson</strong>.</blockquote>
+        <figcaption><span class="tw-av" aria-hidden="true">A</span><span class="ts-who"><strong>Andrew</strong></span></figcaption>
       </figure>
     </div>
   </div>
@@ -2353,8 +2356,8 @@ s+='<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="2.2"/>';}g.innerH
 function loop(){if(!run)return;draw();requestAnimationFrame(loop);}
 draw();if(!('IntersectionObserver' in window)){fm.classList.add('in');return}
 new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){fm.classList.add('in');if(!run&&!rm){run=true;loop();}}else{run=false;}})},{threshold:.15}).observe(fm.closest('footer')||fm.parentElement);})();
-;(function(){var b=document.querySelector('.tw-phone'),d=document.querySelector('.tw-lightbox');if(!b||!d)return;
-b.addEventListener('click',function(){if(d.showModal)d.showModal();else d.setAttribute('open','')});
+;(function(){var d=document.querySelector('.tw-lightbox');if(!d)return;
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('.ts-shot,.tw-phone')){if(d.showModal)d.showModal();else d.setAttribute('open','')}});
 d.addEventListener('click',function(e){if(e.target===d||e.target.closest('.tw-x')){if(d.close)d.close();else d.removeAttribute('open')}});
 var cs=[].slice.call(document.querySelectorAll('.tw-card,.tw-feature'));if(!('IntersectionObserver' in window)){cs.forEach(function(c){c.classList.add('show')});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}})},{threshold:.15});cs.forEach(function(c){io.observe(c)});})();
