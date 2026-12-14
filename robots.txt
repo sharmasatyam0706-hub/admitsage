@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /weekly-note.html
-Disallow: /mentors.html
+
 Sitemap: https://www.admitsage.co/sitemap.xml

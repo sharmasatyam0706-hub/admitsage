@@ -2204,6 +2204,185 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
 .bl-hero{padding-top:84px}.post-hero{padding-top:64px}
 @media (max-width:640px){.bl-hero{padding-top:56px}.post-hero{padding-top:44px}}
 
+/* ===== v47: breadcrumbs ===== */
+.crumbs{background:#F3F6FD;border-bottom:1px solid #E3E9F3}
+.crumbs ol{list-style:none;display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;padding:12px 0;font-size:14px}
+.crumbs li{display:flex;align-items:center;gap:8px;color:#5A6577;min-width:0}
+.crumbs li+li::before{content:"";width:6px;height:6px;border-right:1.5px solid #9AA6B8;border-top:1.5px solid #9AA6B8;transform:rotate(45deg);margin-right:4px}
+.crumbs a{color:#1E4C9A!important;text-decoration:none;font-weight:600}
+.crumbs a:hover{text-decoration:underline}
+.crumbs li[aria-current] span{color:#012048;max-width:46ch;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.post-cat{font:600 12.5px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#3D6FD1;margin:0 0 14px}
+.bl-hero,.post-hero,.ss-hero{padding-top:64px!important}
+@media (max-width:640px){.crumbs ol{font-size:13px;padding:10px 0}.crumbs li[aria-current] span{max-width:22ch}.bl-hero,.post-hero,.ss-hero{padding-top:44px!important}}
+
+/* ===== v47: Why us ===== */
+.why{background:#fff}
+.why-head{text-align:center;max-width:720px;margin:0 auto 40px}
+.why-head h2{margin:0 0 12px}
+.why-sub{font-size:17.5px!important;line-height:1.6;color:#4A5568;margin:0}
+.why-stats{display:grid;grid-template-columns:repeat(4,1fr);border-radius:26px;overflow:hidden;background:radial-gradient(60% 120% at 100% 0%,rgba(61,111,209,.35),transparent 60%),radial-gradient(50% 120% at 0% 100%,rgba(111,155,224,.22),transparent 60%),linear-gradient(140deg,#012048,#0A2A5A 60%,#12305E);box-shadow:0 40px 80px -50px rgba(1,32,72,.7);margin-bottom:28px}
+.ws{position:relative;padding:38px 30px 34px;text-align:left}
+.ws+.ws::before{content:"";position:absolute;left:0;top:28%;bottom:28%;width:1px;background:rgba(157,187,234,.28)}
+.ws b{display:flex;align-items:baseline;font:700 clamp(40px,4.6vw,62px)/1 var(--display);letter-spacing:-.02em;color:#fff!important}
+.ws b span{color:#fff!important}
+.ws .ws-pre,.ws .ws-suf{color:#9DBBEA!important}
+.ws .ws-pre{font-size:.7em;margin-right:2px}
+.ws .ws-suf{font-size:.62em;margin-left:2px}
+.ws small{display:block;margin-top:12px;font-size:15px;line-height:1.45;color:#B9CCEA!important;max-width:220px}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.wy{position:relative;padding:28px 24px 26px;border-radius:22px;background:#fff;border:1px solid #E3E9F3;box-shadow:0 24px 44px -38px rgba(1,32,72,.35);overflow:hidden;transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s,border-color .45s;opacity:0;transform:translateY(24px)}
+.wy.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1),box-shadow .45s,border-color .45s}
+.wy:hover{transform:translateY(-6px);border-color:#C9D7EE;box-shadow:0 34px 60px -36px rgba(1,32,72,.45)}
+.wy::after{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#1E4C9A,#6F9BE0);transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.22,1,.36,1)}
+.wy:hover::after{transform:none}
+.wy-n{position:absolute;right:20px;top:18px;font:700 34px/1 var(--display);color:#EEF3FB}
+.wy-ic{display:grid;place-items:center;width:48px;height:48px;border-radius:14px;background:#EEF3FB;margin-bottom:18px;transition:background .35s}
+.wy:hover .wy-ic{background:#1E4C9A}
+.wy-ic svg{width:22px;height:22px;fill:none;stroke:#1E4C9A;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:stroke .35s}
+.wy:hover .wy-ic svg{stroke:#fff}
+.wy h3{font-size:21px;line-height:1.25;margin:0 0 10px;color:#012048}
+.wy p{font-size:15.5px!important;line-height:1.6;color:#4A5568;margin:0}
+@media (max-width:1060px){.why-grid{grid-template-columns:1fr 1fr}.why-stats{grid-template-columns:1fr 1fr}.ws:nth-child(3)::before{display:none}.ws:nth-child(n+3){border-top:1px solid rgba(157,187,234,.2)}}
+@media (max-width:600px){.why-grid{grid-template-columns:1fr}.ws{padding:26px 20px}.ws small{font-size:13.5px}}
+
+/* ===== v47: Client outcomes stack ===== */
+.outcomes{background:linear-gradient(180deg,#fff,#F5F8FE)}
+.oc-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:44px}
+.oc-head h2{margin:0;text-align:left!important}
+.oc-head .eyebrow{justify-content:flex-start;text-align:left}
+.oc-head>p{font-size:17.5px!important;line-height:1.6;color:#4A5568;margin:0;text-align:left!important}
+.oc-stack{position:relative}
+.oc-card{position:sticky;top:calc(110px + var(--i) * 22px);display:grid;grid-template-columns:1.05fr .95fr;min-height:480px;margin-bottom:36px;border-radius:30px;background:#fff;border:1px solid #E3E9F3;overflow:hidden;box-shadow:0 -10px 40px -30px rgba(1,32,72,.35),0 40px 80px -60px rgba(1,32,72,.5);transform-origin:50% 0;will-change:transform}
+.oc-card:last-child{margin-bottom:0}
+.oc-text{display:flex;flex-direction:column;justify-content:center;padding:52px 56px}
+.oc-k{display:flex;align-items:center;gap:12px;font:600 12.5px/1 var(--body)!important;letter-spacing:.16em;text-transform:uppercase;color:#5A6577!important;margin:0 0 16px}
+.oc-k span{font-size:11.5px;letter-spacing:.12em;color:#fff!important;background:#012048;padding:6px 10px;border-radius:999px}
+.oc-text h3{font-size:clamp(36px,4vw,54px);line-height:1.05;margin:0 0 20px;color:#012048}
+.oc-logos{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:18px}
+.oc-logo{display:grid;place-items:center;height:58px;padding:8px 14px;border-radius:14px;background:#fff;border:1px solid #E3E9F3}
+.oc-logo img{max-height:42px;max-width:120px;object-fit:contain}
+.oc-logo.txt{font:700 13.5px/1.2 var(--display);color:#012048;max-width:170px;text-align:center}
+.oc-line{font-size:19px!important;color:#1E4C9A!important;font-weight:600;margin:0 0 14px}
+.oc-text blockquote{margin:0 0 24px;padding:0;border:0;background:none;font:400 19px/1.5 var(--display);color:#4A5568;max-width:460px}
+.oc-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#012048!important;text-decoration:none;border-bottom:1.5px solid #3D6FD1;padding-bottom:3px;align-self:flex-start}
+.oc-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.oc-link:hover svg{transform:translateX(4px)}
+.oc-photo,.ssd-photo{position:relative;overflow:hidden;background:radial-gradient(70% 70% at 70% 20%,rgba(111,155,224,.55),transparent 60%),linear-gradient(150deg,#0A2A5A,#012048 60%,#1E4C9A)}
+.oc-photo::before,.ssd-photo::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(157,187,234,.10) 1px,transparent 1px) 0 0/36px 36px,linear-gradient(90deg,rgba(157,187,234,.10) 1px,transparent 1px) 0 0/36px 36px}
+.oc-photo img,.ssd-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 1.2s cubic-bezier(.22,1,.36,1)}
+.oc-card.in .oc-photo img{transform:none}
+.oc-mono{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(120px,14vw,200px)/1 var(--display);color:rgba(207,224,250,.22)}
+.oc-foot{text-align:center;margin-top:40px}
+@media (max-width:900px){.oc-head{grid-template-columns:1fr;gap:14px;margin-bottom:28px}.oc-card{grid-template-columns:1fr;min-height:0;top:calc(80px + var(--i) * 14px);border-radius:24px}.oc-photo{order:-1;height:220px}.oc-text{padding:28px 24px 30px}.oc-text h3{font-size:34px}.oc-text blockquote{font-size:17px}}
+
+/* ===== v47: Success stories page ===== */
+.ss-hero{padding-bottom:20px;text-align:center;background:radial-gradient(60% 70% at 50% -10%,rgba(61,111,209,.22),transparent 70%),linear-gradient(180deg,#EEF3FB,#fff)}
+.ss-hero h1{font-size:clamp(38px,5.2vw,64px);line-height:1.08;margin:0 auto 16px;color:#012048}
+.ss-lead{font-size:18px!important;line-height:1.6;color:#4A5568;max-width:640px;margin:0 auto 36px}
+.ss-stats{grid-template-columns:repeat(3,1fr);max-width:980px;margin:0 auto}
+.page-success-stories .stories{background:#fff}
+.ss-list{background:linear-gradient(180deg,#fff,#F5F8FE)}
+.ss-list-head{text-align:center;margin-bottom:40px}
+.ss-list-head h2{margin:0}
+.ssd{display:grid;grid-template-columns:340px minmax(0,1fr);gap:0;margin:0 auto 28px;max-width:1120px;border-radius:28px;background:#fff;border:1px solid #E3E9F3;overflow:hidden;box-shadow:0 30px 60px -48px rgba(1,32,72,.45);scroll-margin-top:110px}
+.ssd-photo{min-height:100%}
+.ssd-main{padding:40px 44px}
+.ssd-main h2{text-align:left!important;margin:0 0 18px!important;font-size:clamp(30px,3.4vw,42px)}
+.ssd-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:22px 0;border-top:1px solid #E3E9F3;border-bottom:1px solid #E3E9F3;margin:6px 0 22px}
+.ssd-cols small{display:block;font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#7A8597;margin-bottom:10px}
+.ssd-cols p{margin:0;font-size:16.5px!important;line-height:1.55;color:#012048!important;font-weight:600;text-align:left!important}
+.ssd-cols ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ssd-cols li{position:relative;padding-left:22px;font-size:15.5px;color:#4A5568}
+.ssd-cols li::before{content:"";position:absolute;left:0;top:.45em;width:12px;height:7px;border-left:2px solid #3D6FD1;border-bottom:2px solid #3D6FD1;transform:rotate(-45deg)}
+.ssd-q{margin:0;padding:0;border:0!important;background:none!important}
+.ssd-h{font:400 clamp(20px,2vw,24px)/1.4 var(--display)!important;color:#012048!important;margin:0 0 12px!important;text-align:left!important}
+.ssd-q p:not(.ssd-h){font-size:16px!important;line-height:1.7;color:#4A5568;margin:0 0 12px;text-align:left!important}
+.ssd-q cite{font:600 14px/1 var(--body);font-style:normal;color:#3D6FD1}
+.ssd-wa{grid-template-columns:1fr}
+.ssd-intro{font-size:16.5px!important;color:#4A5568;margin:0 0 18px;text-align:left!important}
+.ssd-shot{max-width:760px}
+.ssd.rv{opacity:0;transform:translateY(30px)}
+.ssd.rv.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+@media (max-width:900px){.ssd{grid-template-columns:1fr}.ssd-photo{height:200px;min-height:0}.ssd-main{padding:26px 22px}.ssd-cols{grid-template-columns:1fr;gap:18px}.ss-stats{grid-template-columns:1fr}.ss-stats .ws+.ws::before{display:none}.ss-stats .ws+.ws{border-top:1px solid rgba(157,187,234,.2)}}
+@media (prefers-reduced-motion:reduce){.wy,.ssd.rv{opacity:1!important;transform:none!important}.oc-card{position:relative;top:auto}}
+
+/* ===== v48: editorial blog ===== */
+.bb-grid{grid-template-columns:1.05fr .95fr;gap:36px;align-items:stretch}
+.bf{position:relative;display:flex;flex-direction:column;padding:40px 40px 32px;border-radius:26px;text-decoration:none;color:#fff;overflow:hidden;min-height:440px;
+  background:radial-gradient(70% 80% at 100% 0%,rgba(111,155,224,.32),transparent 60%),linear-gradient(150deg,#012048,#0A2A5A 65%,#12305E);box-shadow:0 40px 80px -50px rgba(1,32,72,.7);transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s}
+.bf:hover{transform:translateY(-6px);box-shadow:0 50px 90px -50px rgba(1,32,72,.8)}
+.bf-q{position:absolute;right:26px;top:-34px;font:700 260px/1 var(--display);color:rgba(157,187,234,.12);pointer-events:none}
+.bf-cat{align-self:flex-start;font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#CFE0FA;border:1px solid rgba(157,187,234,.4);padding:8px 12px;border-radius:999px;margin-bottom:auto}
+.bf h3{font-size:clamp(28px,3vw,40px);line-height:1.15;color:#fff!important;margin:48px 0 14px;max-width:560px}
+.bf p{font-size:16.5px!important;line-height:1.6;color:#B9CCEA!important;margin:0 0 30px;max-width:520px}
+.bf-by{display:flex;align-items:center;gap:12px;padding-top:22px;border-top:1px solid rgba(157,187,234,.22)}
+.bf-av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#fff;color:#012048!important;font:700 17px/1 var(--display)}
+.bf-by b{display:block;font-size:15px;color:#fff!important}
+.bf-by small{display:block;font-size:13px;color:#9DBBEA!important}
+.bf-go{margin-left:auto;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1);transition:background .3s}
+.bf-go svg,.br-go svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.bf:hover .bf-go{background:#fff;color:#012048}
+.bf:hover .bf-go svg{transform:translateX(3px)}
+.br-list{display:flex;flex-direction:column;border-top:1px solid #DCE4F0}
+.br{display:grid;grid-template-columns:52px 1fr 40px;gap:18px;align-items:center;padding:24px 4px;border-bottom:1px solid #DCE4F0;text-decoration:none;color:inherit;transition:background .3s,padding .3s}
+.br:hover{background:linear-gradient(90deg,#F3F6FD,transparent);padding-left:14px}
+.br-n{font:700 30px/1 var(--display);color:#C9D7EE;transition:color .3s}
+.br:hover .br-n{color:#3D6FD1}
+.br-t small{display:block;font:600 12px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:#3D6FD1;margin-bottom:8px}
+.br-t b{display:block;font:700 clamp(19px,1.7vw,22px)/1.3 var(--display);color:#012048}
+.br-t em{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-style:normal;font-size:15px;line-height:1.55;color:#5A6577;margin-top:6px}
+.br-go{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;border:1px solid #D2DEF2;color:#012048;transition:all .3s}
+.br:hover .br-go{background:#012048;border-color:#012048;color:#fff}
+.br:hover .br-go svg{transform:translateX(3px)}
+.js .bf.rv,.js .br.rv{opacity:0;transform:translateY(22px)}
+.js .bf.rv.in,.js .br.rv.in{opacity:1;transform:none;transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1),background .3s,padding .3s,box-shadow .45s}
+.bf.hide,.br.hide{display:none}
+.bf-wide{min-height:380px;margin-bottom:40px}
+.bf-wide h3{font-size:clamp(30px,3.6vw,48px);max-width:820px}
+.bf-wide p{max-width:680px}
+.br-page{max-width:980px;margin:0 auto}
+.post-hero{padding-bottom:20px}
+@media (max-width:980px){.bb-grid{grid-template-columns:1fr}.bf{min-height:0;padding:30px 26px 24px}.bf h3{margin-top:36px}}
+@media (max-width:600px){.br{grid-template-columns:36px 1fr;gap:12px}.br-go{display:none}.br-n{font-size:22px}.bf-q{font-size:180px;top:-20px}}
+
+/* ===== v48: human services ===== */
+.sv3{background:#fff}
+.s3-grid{display:grid;grid-template-columns:380px minmax(0,1fr);gap:72px;align-items:start}
+.s3-side{position:sticky;top:120px}
+.s3-side .eyebrow{justify-content:flex-start;text-align:left}
+.s3-side h2{text-align:left!important;margin:0 0 28px!important}
+.s3-me{margin:0;border-radius:24px;overflow:hidden;background:#F3F6FD;border:1px solid #E3E9F3}
+.s3-me img{display:block;width:100%;height:300px;object-fit:cover;object-position:center 22%}
+.s3-me figcaption{padding:22px 24px 24px}
+.s3-me p{font:400 18px/1.5 var(--display)!important;color:#012048!important;margin:0 0 14px!important;text-align:left!important}
+.s3-me b{display:block;font-size:15px;color:#012048}
+.s3-me small{display:block;font-size:13.5px;color:#5A6577}
+.s3-list{border-top:1px solid #DCE4F0}
+.s3{display:grid;grid-template-columns:64px 1fr 48px;gap:20px;align-items:start;padding:30px 8px;border-bottom:1px solid #DCE4F0;text-decoration:none;color:inherit;transition:background .35s,padding .35s}
+.s3:hover{background:linear-gradient(90deg,#F3F6FD,rgba(243,246,253,0));padding-left:18px}
+.s3-n{font:700 32px/1 var(--display);color:#C9D7EE;padding-top:2px;transition:color .3s}
+.s3:hover .s3-n{color:#3D6FD1}
+.s3-t{display:flex;align-items:center;gap:10px;font:700 clamp(22px,2.1vw,27px)/1.25 var(--display);color:#012048;margin-bottom:10px}
+.s3-t i{font:700 11px/1 var(--body);font-style:normal;letter-spacing:.1em;text-transform:uppercase;color:#fff;background:#1E4C9A;padding:6px 9px;border-radius:999px}
+.s3-d{display:block;font-size:16.5px;line-height:1.65;color:#4A5568;max-width:640px}
+.s3-w{display:block;margin-top:12px;font-size:14px;color:#3D6FD1;font-weight:600}
+.s3-go{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;border:1px solid #D2DEF2;color:#012048;margin-top:2px;transition:all .3s}
+.s3-go svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.s3:hover .s3-go{background:#012048;border-color:#012048;color:#fff}
+.s3:hover .s3-go svg{transform:translateX(3px)}
+.js .s3{opacity:0;transform:translateY(18px)}
+.js .s3.in{opacity:1;transform:none;transition:opacity .7s ease,transform .7s cubic-bezier(.22,1,.36,1),background .35s,padding .35s}
+@media (max-width:980px){.s3-grid{grid-template-columns:1fr;gap:32px}.s3-side{position:static}.s3-me{display:grid;grid-template-columns:140px 1fr}.s3-me img{height:100%;min-height:180px}}
+@media (max-width:600px){.s3{grid-template-columns:40px 1fr;gap:12px;padding:24px 2px}.s3-go{display:none}.s3-n{font-size:24px}.s3-me{grid-template-columns:1fr}.s3-me img{height:260px}}
+@media (prefers-reduced-motion:reduce){.js .s3{opacity:1;transform:none}}
+.oc-k-solo{gap:0}
+.ssd-adm{font-size:17px!important;font-weight:600;color:#1E4C9A!important;margin:0 0 22px!important;text-align:left!important}
+.ssd-note{padding:20px 22px;border-radius:16px;background:#F3F6FD;border:1px solid #E3E9F3;margin-bottom:24px}
+.ssd-note small,.ssd-q>small{display:block;font:600 12px/1 var(--body);letter-spacing:.14em;text-transform:uppercase;color:#7A8597;margin-bottom:10px}
+.ssd-note p{margin:0;font-size:16.5px!important;line-height:1.65;color:#2C3A52!important;text-align:left!important}
+.ss-list-head h2,.why-head h2,.st-head h2{margin-left:auto!important;margin-right:auto!important}
+
 </style>
 </head>
 <body id="top" class="page-index">
@@ -2222,12 +2401,14 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
     <nav class="nav" id="main-nav" aria-label="Main">
       <a href="/about.html">About</a>
       <a href="/services.html">Services</a>
+      <a href="/success-stories.html">Success stories</a>
       <a href="/blog.html">Blog</a>
       <span class="social"><a class="icon-btn" href="https://www.linkedin.com/company/admit-sage/" target="_blank" rel="noopener" aria-label="AdmitSage on LinkedIn"><svg viewBox="0 0 32 32"><use href="#b-li"/></svg></a><a class="icon-btn" href="https://wa.me/919999443175" target="_blank" rel="noopener" aria-label="WhatsApp Satyam"><svg viewBox="0 0 32 32"><use href="#b-wa"/></svg></a></span>
     </nav>
   </div>
 </header>
 <main id="main">
+
 <section class="cover cv2" aria-label="Introduction">
   <div class="wrap">
     <p class="eyebrow" style="color:var(--teal)">MBA &amp; MiM admissions advisory</p>
@@ -2405,87 +2586,80 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
   </div>
 </section>
 
-<section class="block differ" id="different">
+<section class="block why" id="why">
   <div class="wrap">
-    <div class="df-head">
+    <div class="why-head">
       <p class="eyebrow">Why AdmitSage</p>
-      <h2>What makes AdmitSage <span class="hl">different.</span></h2>
+      <h2>Why applicants <span class="hl">choose us.</span></h2>
+      <p class="why-sub">Founder-led, one-to-one and built around your story. Here's what that has meant for the people we've worked with.</p>
     </div>
-    <div class="df-grid">
-      <article class="df-card"><span class="df-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4.5 20c1.2-3.6 4-5.4 7.5-5.4s6.3 1.8 7.5 5.4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><div><h3>Guidance from Someone Who Has Done It</h3><p>Our founder earned admission to several MBA programs at 23. Every piece of advice we give comes from a process he has navigated himself, recently, not from a generic playbook.</p></div></article>
-      <article class="df-card"><span class="df-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M6 16l4-5 3 3 5-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="18" cy="7" r="1.6" fill="currentColor"/></svg></span><div><h3>Your Story, Not a Template</h3><p>We start with who you are and where you want to go, then shape every essay, resume line and interview answer around it. Admissions committees read thousands of applications. Yours will sound like you.</p></div></article>
-      <article class="df-card"><span class="df-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M15.5 8.5l-2 5-5 2 2-5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span><div><h3>Personal, End-to-End Support</h3><p>From shortlisting and profile positioning to essays, resume, recommendations, interviews and offers, we manage your entire application journey. Every call, review and mock interview is with Satyam himself, with no hand-offs to junior writers.</p></div></article>
-      <article class="df-card"><span class="df-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg></span><div><h3>Results That Speak for Themselves</h3><p>Every MBA applicant we have advised has been admitted to a top-30 US MBA program, including Carnegie Mellon Tepper, Cornell Johnson, USC Marshall, Georgetown McDonough and UNC Kenan-Flagler. Scholarship strategy is part of the plan from day one.</p></div></article>
+    <div class="why-stats" role="list">
+      <div class="ws" role="listitem"><b><span class="ws-pre">$</span><span class="ws-num" data-to="770">770</span><span class="ws-suf">K+</span></b><small>in scholarships won by our clients</small></div>
+      <div class="ws" role="listitem"><b><span class="ws-num" data-to="100">100</span><span class="ws-suf">%</span></b><small>of Round 1 applicants admitted to a top-3 choice</small></div>
+      <div class="ws" role="listitem"><b><span class="ws-pre">Top-</span><span class="ws-num" data-to="30">30</span></b><small>US MBA admit for every MBA client we've advised</small></div>
+      <div class="ws" role="listitem"><b><span class="ws-num" data-to="12">12</span><span class="ws-suf">+</span></b><small>leading business schools that said yes</small></div>
+    </div>
+    <div class="why-grid">
+      <article class="wy"><span class="wy-n">01</span><span class="wy-ic"><svg viewBox="0 0 24 24"><path d="M4 20c4-1 4-7 8-8s4-7 8-8"/><circle cx="4" cy="20" r="1.6"/><circle cx="20" cy="4" r="1.6"/></svg></span><h3>Guidance from someone <span class="hl">who has done it</span></h3><p>Our founder earned admission to several MBA programs at 23. Every piece of advice comes from a process he has been through himself, recently, not from a generic playbook.</p></article>
+      <article class="wy"><span class="wy-n">02</span><span class="wy-ic"><svg viewBox="0 0 24 24"><path d="M4 20l4-1L19 8l-3-3L5 16z M14 7l3 3"/></svg></span><h3>Your story, <span class="hl">not a template</span></h3><p>We start with who you are and where you want to go, then shape every essay, resume line and interview answer around it. Admissions committees read thousands of applications. Yours will sound like you.</p></article>
+      <article class="wy"><span class="wy-n">03</span><span class="wy-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-3.8 3.1-6.5 7-6.5s7 2.7 7 6.5"/></svg></span><h3>One advisor, <span class="hl">start to finish</span></h3><p>Shortlist, positioning, essays, resume, recommendations, interviews and offers. Every call, review and mock interview is with Satyam himself, with no hand-offs to junior writers.</p></article>
+      <article class="wy"><span class="wy-n">04</span><span class="wy-ic"><svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0zM8 6H5a3 3 0 0 0 3 3M16 6h3a3 3 0 0 1-3 3M12 12v4M8 20h8M9.5 16h5"/></svg></span><h3>Results that <span class="hl">speak for themselves</span></h3><p>Admits to Carnegie Mellon Tepper, Cornell Johnson, USC Marshall, Georgetown McDonough, UNC Kenan-Flagler, Imperial and Warwick, with scholarship strategy part of the plan from day one.</p></article>
     </div>
   </div>
 </section>
 
-<section class="block sv2" id="services">
+<section class="block sv3" id="services">
   <div class="wrap">
-    <div class="sv2-head">
-      <div><p class="eyebrow">Our services</p><h2>Everything you need, <span class="hl">from first call to final offer.</span></h2></div>
-      <div class="sv2-intro"><p>Work with us end to end, or bring us in for the part you need most. Either way, it's one advisor and one plan built around your story.</p><a class="sv2-link" href="/services.html">Explore all services <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-    </div>
-    <div class="sv2-grid">
-      <article class="sv2-card sv2-feat">
-        <div class="sv2-top"><span class="sv2-n">01</span><span class="sv2-k">End-to-end MBA &amp; MiM applications</span></div>
-        <h3>One advisor, every application.</h3>
-        <p class="sv2-d">From your shortlist to your final decision, with the same person beside you at every step.</p>
-        <div class="sv2-vis vis-journey" aria-hidden="true">
-          <ol>
-            <li><span class="vj-dot"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Shortlist &amp; round strategy</b><small>Week 1–2</small></li>
-            <li><span class="vj-dot"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Your story &amp; positioning</b><small>Week 2–3</small></li>
-            <li><span class="vj-dot"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Essays, resume &amp; LORs</b><small>Draft by draft</small></li>
-            <li><span class="vj-dot"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Interview preparation</b><small>After invites</small></li>
-            <li><span class="vj-dot"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><b>Offers &amp; scholarships</b><small>Decision time</small></li>
-          </ol>
-          <span class="vj-line"><i></i></span>
-        </div>
-        <div class="sv2-regions"><span>US</span><span>UK</span><span>Europe</span><span>Canada</span><span>Singapore</span><span>India</span></div>
-        <a class="sv2-cta" href="/profile-review.html">Start with a free review <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-      <article class="sv2-card sv2-pr">
-        <div class="sv2-top"><span class="sv2-n">02</span><span class="sv2-k">Profile review</span><span class="sv2-free">Free</span></div>
-        <h3>Where you stand, honestly.</h3>
-        <p class="sv2-d">Before you start, know your real odds and what would move the needle most.</p>
-        <div class="sv2-vis vis-gauge" aria-hidden="true">
-          <svg viewBox="0 0 120 120"><circle class="g-bg" cx="60" cy="60" r="48"/><circle class="g-fg" cx="60" cy="60" r="48"/></svg>
-          <div class="g-rows"><div><b>Strengths</b><i style="--w:86%"></i></div><div><b>Gaps</b><i style="--w:42%"></i></div><div><b>School fit</b><i style="--w:70%"></i></div></div>
-        </div>
-        <a class="sv2-cta" href="/profile-review.html">Get your free review <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-      <article class="sv2-card sv2-ss">
-        <div class="sv2-top"><span class="sv2-n">03</span><span class="sv2-k">School selection</span></div>
-        <h3>The right schools for you.</h3>
-        <p class="sv2-d">A balanced list built on fit and realistic odds, not just rankings.</p>
-        <div class="sv2-vis vis-tiers" aria-hidden="true">
-          <div class="t-row"><b>Reach</b><span><i></i><i></i></span></div>
-          <div class="t-row"><b>Target</b><span><i></i><i></i><i></i></span></div>
-          <div class="t-row"><b>Safer</b><span><i></i><i></i></span></div>
-        </div>
-        <a class="sv2-cta" href="/profile-review.html">Ask about your shortlist <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-      <article class="sv2-card sv2-es">
-        <div class="sv2-top"><span class="sv2-n">04</span><span class="sv2-k">Essays &amp; resume</span></div>
-        <h3>Make every word count.</h3>
-        <p class="sv2-d">Story, structure and school-specific tailoring, in your own voice.</p>
-        <div class="sv2-vis vis-doc" aria-hidden="true"><div class="d-head"><i></i><i></i><i></i><b>essay_draft_v3</b></div><span style="--w:92%"></span><span style="--w:78%"></span><span class="hl-line" style="--w:86%"></span><span style="--w:64%"></span><span style="--w:40%"></span></div>
-        <a class="sv2-cta" href="/profile-review.html">Ask about essays <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-      <article class="sv2-card sv2-iv">
-        <div class="sv2-top"><span class="sv2-n">05</span><span class="sv2-k">Interview preparation</span></div>
-        <h3>Walk in ready.</h3>
-        <p class="sv2-d">Mock interviews and honest feedback until your answers are clear and memorable.</p>
-        <div class="sv2-vis vis-chat" aria-hidden="true"><div class="c-q">Why this school, and why now?</div><div class="c-a">Because my goal is…</div><div class="c-q">Tell me about a time you led a team.</div><div class="c-type"><i></i><i></i><i></i></div></div>
-        <a class="sv2-cta" href="/profile-review.html">Ask about interviews <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
-      <article class="sv2-card sv2-of">
-        <div class="sv2-top"><span class="sv2-n">06</span><span class="sv2-k">Scholarships &amp; offers</span></div>
-        <h3>Make the final call right.</h3>
-        <p class="sv2-d">Scholarship essays, offer decisions and waitlist plans if you need them.</p>
-        <div class="sv2-vis vis-offers" aria-hidden="true"><div class="o-card"><b>Offer of admission</b><span></span><span></span></div><div class="o-card"><b>Offer of admission</b><span></span><span></span></div><div class="o-card"><b>Offer of admission</b><span></span><span></span><em><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></em></div></div>
-        <a class="sv2-cta" href="/profile-review.html">Ask about scholarships <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </article>
+    <div class="s3-grid">
+      <div class="s3-side">
+        <p class="eyebrow">Our services</p>
+        <h2>How I can <span class="hl">help you.</span></h2>
+        <figure class="s3-me">
+          <img src="/satyam.jpg" alt="Satyam Sharma, founder of AdmitSage" width="448" height="560" loading="lazy">
+          <figcaption>
+            <p>“Every applicant works with me directly, from the first call to the final decision. Some want help with everything, others just need a second pair of eyes on their essays. Both are completely fine.”</p>
+            <b>Satyam Sharma</b><small>Founder, AdmitSage</small>
+          </figcaption>
+        </figure>
+      </div>
+      <div class="s3-list">
+        <a class="s3" href="/profile-review.html">
+          <span class="s3-n">01</span>
+          <span class="s3-b"><span class="s3-t">Free profile review <i>Free</i></span><span class="s3-d">A 30-minute call where I go through your profile and tell you honestly where you stand, which schools are realistic, and what would make the biggest difference before you apply.</span><span class="s3-w">Good for: Anyone starting to think about applying</span></span>
+          <span class="s3-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="sr-only">Book your free call</span>
+        </a>
+        <a class="s3" href="/profile-review.html">
+          <span class="s3-n">02</span>
+          <span class="s3-b"><span class="s3-t">School selection</span><span class="s3-d">We build your list together: a few ambitious picks, a few solid targets, and one or two you would still be genuinely happy at. Nothing chosen just because it sits high on a ranking.</span><span class="s3-w">Good for: Applicants unsure where to apply</span></span>
+          <span class="s3-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="sr-only">Ask about your shortlist</span>
+        </a>
+        <a class="s3" href="/profile-review.html">
+          <span class="s3-n">03</span>
+          <span class="s3-b"><span class="s3-t">End-to-end MBA &amp; MiM applications</span><span class="s3-d">I stay with you for the whole cycle: your story, essays, resume, recommenders, interviews and the final decision. One person who knows your application inside out, start to finish.</span><span class="s3-w">Good for: Applicants who want a partner for the full process</span></span>
+          <span class="s3-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="sr-only">Start with a free review</span>
+        </a>
+        <a class="s3" href="/profile-review.html">
+          <span class="s3-n">04</span>
+          <span class="s3-b"><span class="s3-t">Essays &amp; resume</span><span class="s3-d">Already writing? Send me your drafts. I will tell you what is working, what isn't, and help each essay say what you actually mean. The words always stay yours.</span><span class="s3-w">Good for: Applicants who have started and want a second pair of eyes</span></span>
+          <span class="s3-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="sr-only">Ask about essays</span>
+        </a>
+        <a class="s3" href="/profile-review.html">
+          <span class="s3-n">05</span>
+          <span class="s3-b"><span class="s3-t">Interview preparation</span><span class="s3-d">Mock interviews built around the school you are interviewing with, followed by straight feedback. We keep going until your answers feel natural rather than rehearsed.</span><span class="s3-w">Good for: Anyone with an interview invite</span></span>
+          <span class="s3-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="sr-only">Ask about interviews</span>
+        </a>
+        <a class="s3" href="/profile-review.html">
+          <span class="s3-n">06</span>
+          <span class="s3-b"><span class="s3-t">Scholarships &amp; offers</span><span class="s3-d">Scholarship essays, choosing between offers, and a plan if you are waitlisted. Getting in is only half the decision, and the second half matters just as much.</span><span class="s3-w">Good for: Applicants with offers or deadlines coming up</span></span>
+          <span class="s3-go" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="sr-only">Ask about scholarships</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
@@ -2554,57 +2728,59 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
 
 
 
-<section class="block stories" id="stories">
+<section class="block outcomes" id="stories">
   <div class="wrap">
-    <div class="st-head">
-      <p class="eyebrow">MBA &amp; MiM success stories</p>
-      <h2>Real applicants. <span class="hl">Real admits.</span></h2>
-      <p class="st-sub">A few of the applicants we've worked with, the schools that said yes, and what we built together.</p>
+    <div class="oc-head">
+      <div><p class="eyebrow">Client outcomes</p><h2>Outcomes from applicants <span class="hl">like you.</span></h2></div>
+      <p>Different profiles, different goals, applying to MBA and MiM programs across the US, UK and Europe. One advisor beside each of them.</p>
     </div>
-    <div class="st-board">
-      <div class="st-rail" role="tablist" aria-label="Success stories"><button class="st-tab on" type="button" role="tab" aria-selected="true" aria-controls="st-medhansh" id="stt-medhansh"><span class="st-av">M</span><span class="st-tt"><b>Medhansh Arora</b><small>MBA · 3 admits</small></span><span class="st-prog"><i></i></span></button><button class="st-tab" type="button" role="tab" aria-selected="false" aria-controls="st-riya" id="stt-riya"><span class="st-av">R</span><span class="st-tt"><b>Riya Goel</b><small>MBA · 2 admits</small></span><span class="st-prog"><i></i></span></button><button class="st-tab" type="button" role="tab" aria-selected="false" aria-controls="st-andrew" id="stt-andrew"><span class="st-av">A</span><span class="st-tt"><b>Andrew</b><small>MBA · #1 choice</small></span><span class="st-prog"><i></i></span></button><button class="st-tab" type="button" role="tab" aria-selected="false" aria-controls="st-tanishka" id="stt-tanishka"><span class="st-av">T</span><span class="st-tt"><b>Tanishka Goyal</b><small>MiM · 3 admits</small></span><span class="st-prog"><i></i></span></button></div>
-      <div class="st-stage">
-        <span class="st-orb" aria-hidden="true"></span>
-        <div class="st-nav"><span class="st-count"><b>01</b> / 04</span><button type="button" class="st-prev" aria-label="Previous story"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><button type="button" class="st-next" aria-label="Next story"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button></div>
-        <div class="st-panel on" id="st-medhansh" role="tabpanel" aria-labelledby="stt-medhansh">
-        <div class="st-row1"><span class="st-tag">MBA</span><span class="st-adm">Admitted to</span></div>
-        <div class="st-schools"><span class="st-school"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"></span><span class="st-school"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"></span><span class="st-school"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"></span></div>
-        <p class="sr-only">Admitted to USC Marshall, Georgetown McDonough and Rochester Simon.</p>
-        <div class="st-mid">
-          <div class="st-metric"><b><span class="st-pre">$</span><span class="st-num" data-to="210">210</span><span class="st-suf">K+</span></b><small>in scholarships</small></div>
-          <div class="st-work"><small>What we worked on</small><div><span>Positioning</span><span>Essays</span><span>Interview prep</span></div></div>
+    <div class="oc-stack">
+      <article class="oc-card" style="--i:0">
+        <div class="oc-text">
+          <p class="oc-k oc-k-solo"><span>MBA</span></p>
+          <h3>Medhansh Arora</h3>
+          <div class="oc-logos"><span class="oc-logo"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"></span><span class="oc-logo"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"></span><span class="oc-logo"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"></span></div>
+          <p class="oc-line">with $210K+ in scholarships</p>
+          <blockquote>“He knows exactly how to bring out the strongest version of your story.”</blockquote>
+          <a class="oc-link" href="/success-stories.html#medhansh">Read the story <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <blockquote class="st-quote"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z"/></svg><p>He knows exactly how to bring out the strongest version of your story.</p><cite>Medhansh Arora</cite></blockquote>
-      </div><div class="st-panel" id="st-riya" role="tabpanel" aria-labelledby="stt-riya" hidden>
-        <div class="st-row1"><span class="st-tag">MBA</span><span class="st-adm">Admitted to</span></div>
-        <div class="st-schools"><span class="st-school"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"></span><span class="st-school"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"></span></div>
-        <p class="sr-only">Admitted to Carnegie Mellon Tepper and UNC Kenan-Flagler.</p>
-        <div class="st-mid">
-          <div class="st-metric"><b><span class="st-pre"></span><span class="st-num" data-to="2">2</span><span class="st-suf"></span></b><small>MBA offers</small></div>
-          <div class="st-work"><small>What we worked on</small><div><span>Application focus</span><span>Essay polishing</span><span>Interview prep</span></div></div>
+        <div class="oc-photo" data-client="medhansh"><span class="oc-mono" aria-hidden="true">M</span></div>
+      </article>
+      <article class="oc-card" style="--i:1">
+        <div class="oc-text">
+          <p class="oc-k oc-k-solo"><span>MBA</span></p>
+          <h3>Riya Goel</h3>
+          <div class="oc-logos"><span class="oc-logo"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"></span><span class="oc-logo"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"></span></div>
+          <p class="oc-line">two MBA offers in one cycle</p>
+          <blockquote>“Satyam kept me focused on what actually moved the needle.”</blockquote>
+          <a class="oc-link" href="/success-stories.html#riya">Read the story <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <blockquote class="st-quote"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z"/></svg><p>I genuinely don’t think I would have had the same cycle without Satyam in my corner.</p><cite>Riya Goel</cite></blockquote>
-      </div><div class="st-panel" id="st-andrew" role="tabpanel" aria-labelledby="stt-andrew" hidden>
-        <div class="st-row1"><span class="st-tag">MBA</span><span class="st-adm">Admitted to</span></div>
-        <div class="st-schools"><span class="st-school"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"></span></div>
-        <p class="sr-only">Admitted to Cornell Johnson.</p>
-        <div class="st-mid">
-          <div class="st-metric"><b><span class="st-pre">#</span><span class="st-num" data-to="1">1</span><span class="st-suf"></span></b><small>choice school</small></div>
-          <div class="st-work"><small>What we worked on</small><div><span>Narrative</span><span>Career trajectory</span><span>Post-MBA goals</span></div></div>
+        <div class="oc-photo" data-client="riya"><span class="oc-mono" aria-hidden="true">R</span></div>
+      </article>
+      <article class="oc-card" style="--i:2">
+        <div class="oc-text">
+          <p class="oc-k oc-k-solo"><span>MBA</span></p>
+          <h3>Andrew</h3>
+          <div class="oc-logos"><span class="oc-logo"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"></span></div>
+          <p class="oc-line">admitted to his #1 choice</p>
+          <blockquote>“He helped me map out a clear narrative around my strengths, career trajectory, and post-MBA goals.”</blockquote>
+          <a class="oc-link" href="/success-stories.html#andrew">Read the story <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <blockquote class="st-quote"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z"/></svg><p>Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.</p><cite>Andrew</cite></blockquote>
-      </div><div class="st-panel" id="st-tanishka" role="tabpanel" aria-labelledby="stt-tanishka" hidden>
-        <div class="st-row1"><span class="st-tag">MiM</span><span class="st-adm">Admitted to</span></div>
-        <div class="st-schools"><span class="st-school txt"><b>Imperial College Business School</b></span><span class="st-school"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"></span><span class="st-school txt"><b>Bayes Business School</b></span></div>
-        <p class="sr-only">Admitted to Imperial College Business School, Warwick Business School and Bayes Business School.</p>
-        <div class="st-mid">
-          <div class="st-metric"><b><span class="st-pre"></span><span class="st-num" data-to="3">3</span><span class="st-suf"></span></b><small>MiM admits</small></div>
-          <div class="st-work"><small>What we worked on</small><div><span>Profile review</span><span>Essay rework</span><span>UK school fit</span></div></div>
+        <div class="oc-photo" data-client="andrew"><span class="oc-mono" aria-hidden="true">A</span></div>
+      </article>
+      <article class="oc-card" style="--i:3">
+        <div class="oc-text">
+          <p class="oc-k oc-k-solo"><span>MiM</span></p>
+          <h3>Tanishka Goyal</h3>
+          <div class="oc-logos"><span class="oc-logo txt">Imperial College Business School</span><span class="oc-logo"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"></span><span class="oc-logo txt">Bayes Business School</span></div>
+          <p class="oc-line">three UK MiM admits</p>
+          <blockquote>“He genuinely helped me figure out how to tell my story.”</blockquote>
+          <a class="oc-link" href="/success-stories.html#tanishka">Read the story <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
-        <blockquote class="st-quote"><svg viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z"/></svg><p>He genuinely helped me figure out how to tell my story.</p><cite>Tanishka Goyal</cite></blockquote>
-      </div>
-      </div>
+        <div class="oc-photo" data-client="tanishka"><span class="oc-mono" aria-hidden="true">T</span></div>
+      </article>
     </div>
+    <div class="oc-foot"><a class="btn btn-outline" href="/success-stories.html">See all success stories</a></div>
   </div>
 </section>
 
@@ -2622,8 +2798,7 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
         <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">04</span><span class="hfaq-t">Can you guarantee an admit?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>No one honestly can. What we can promise is a balanced list, applications as strong as they can be, and straight answers about your odds at every stage.</p></div></div></div>
         <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">05</span><span class="hfaq-t">Will you write my essays?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>No. Admissions committees want your voice. We help you find your story, structure it and sharpen it draft by draft, but every word stays yours.</p></div></div></div>
         <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">06</span><span class="hfaq-t">Can I get help with just one part, like interviews?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>Yes. You can work with us end to end or only on the part you need: shortlist, essays and resume, interviews, or scholarships and offers.</p></div></div></div>
-        <div class="hfaq-item"><button class="hfaq-q" type="button" aria-expanded="false"><span class="hfaq-n">07</span><span class="hfaq-t">Do you work with applicants outside India?</span><span class="hfaq-x" aria-hidden="true"></span></button><div class="hfaq-a"><div><p>Yes. Everything we do is online, so we work with applicants across time zones on MBA and MiM programs in the US, UK, Europe, Canada, Singapore and India.</p></div></div></div>
-    </div>
+        </div>
   </div>
 </section>
 
@@ -2643,44 +2818,25 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
 <section class="block blog-band" id="blog">
   <div class="wrap">
     <div class="bb-head">
-      <div><p class="eyebrow">From the blog</p><h2>Admissions advice, <span class="hl">straight from the advisor.</span></h2></div>
+      <div><p class="eyebrow">From the blog</p><h2>Admissions advice, <span class="hl">straight from Satyam.</span></h2></div>
       <a class="bb-all" href="/blog.html">View all articles <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
     <div class="bb-grid">
-      <a class="bc bc-feat" href="/blog/why-strong-candidates-get-rejected.html" data-cat="Strategy">
-    <div class="bc-cover big" data-cat="Strategy" aria-hidden="true">
-      <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice"><defs><pattern id="gwhy-st" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="rgba(157,187,234,.12)"/></pattern></defs><rect width="600" height="300" fill="url(#gwhy-st)"/><g class="bc-art"><circle cx="300" cy="150" r="118"/><circle cx="300" cy="150" r="82"/><circle cx="300" cy="150" r="46"/><circle class="f" cx="300" cy="150" r="10"/><path d="M300 10v60M300 230v60M160 150h60M380 150h60"/></g></svg>
-      <span class="bc-cat">Strategy</span>
-    </div>
-    <div class="bc-body">
-      <div class="bc-meta"><span>14 Dec 2026</span><i></i><span>3 min read</span></div>
-      <h3>Why strong MBA candidates get rejected, and how to avoid it</h3>
-      <p>Great scores and a solid job don&#x27;t guarantee an admit. Here is what actually separates the applications that get in from the ones that don&#x27;t.</p>
-      <span class="bc-more">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-    </div>
+      <a class="bf" href="/blog/why-strong-candidates-get-rejected.html" data-cat="Strategy">
+    <span class="bf-q" aria-hidden="true">“</span>
+    <span class="bf-cat">Strategy</span>
+    <h3>Why Strong MBA Applicants Get Rejected (and What to Fix Before You Apply)</h3>
+    <p>Good GMAT, good job, good grades, and still rejected? Here&#x27;s why strong MBA applicants get dinged, and the five things I ask every applicant to fix first.</p>
+    <span class="bf-by"><span class="bf-av">S</span><span><b>Satyam Sharma</b><small>14 Dec 2026 · 4 min read</small></span><span class="bf-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
   </a>
-      <div class="bb-side"><a class="bc" href="/blog/build-your-mba-school-list.html" data-cat="School selection">
-    <div class="bc-cover" data-cat="School selection" aria-hidden="true">
-      <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice"><defs><pattern id="gbuild-" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="rgba(157,187,234,.12)"/></pattern></defs><rect width="600" height="300" fill="url(#gbuild-)"/><g class="bc-art"><rect x="170" y="58" width="260" height="40" rx="12"/><rect x="200" y="112" width="200" height="40" rx="12"/><rect x="230" y="166" width="140" height="40" rx="12"/><circle class="f" cx="196" cy="78" r="7"/><circle class="f" cx="226" cy="132" r="7"/><circle class="f" cx="256" cy="186" r="7"/></g></svg>
-      <span class="bc-cat">School selection</span>
-    </div>
-    <div class="bc-body">
-      <div class="bc-meta"><span>14 Dec 2026</span><i></i><span>3 min read</span></div>
-      <h3>How to build an MBA school list that actually fits you</h3>
-      <p>Rankings are a starting point, not a strategy. A step-by-step way to choose schools you can get into and genuinely want to attend.</p>
-      <span class="bc-more">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-    </div>
-  </a><a class="bc" href="/blog/mba-vs-mim.html" data-cat="MiM">
-    <div class="bc-cover" data-cat="MiM" aria-hidden="true">
-      <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice"><defs><pattern id="gmba-vs" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="rgba(157,187,234,.12)"/></pattern></defs><rect width="600" height="300" fill="url(#gmba-vs)"/><g class="bc-art"><circle cx="250" cy="150" r="92"/><circle cx="350" cy="150" r="92"/><path class="f2" d="M300 76a92 92 0 0 1 0 148a92 92 0 0 1 0-148z"/></g></svg>
-      <span class="bc-cat">MiM</span>
-    </div>
-    <div class="bc-body">
-      <div class="bc-meta"><span>14 Dec 2026</span><i></i><span>3 min read</span></div>
-      <h3>MBA or Master&#x27;s in Management? How to choose the right one</h3>
-      <p>Two degrees that sound similar but serve very different stages of a career. How to tell which one is right for you.</p>
-      <span class="bc-more">Read article <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-    </div>
+      <div class="br-list"><a class="br" href="/blog/build-your-mba-school-list.html" data-cat="School selection">
+    <span class="br-n">02</span>
+    <span class="br-t"><small>School selection · 4 min read</small><b>How to Build Your MBA School List (Without Relying on Rankings)</b><em>How many MBA programs should you apply to, and which ones? A practical, step-by-step way to build a school list that fits your goals and your profile.</em></span>
+    <span class="br-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+  </a><a class="br" href="/blog/mba-vs-mim.html" data-cat="MiM">
+    <span class="br-n">03</span>
+    <span class="br-t"><small>MiM · 3 min read</small><b>MBA vs MiM: Which Degree Is Right for You? An Honest Guide</b><em>MBA or Master&#x27;s in Management? The real differences in experience, classmates and career outcomes, and how to decide which one fits you right now.</em></span>
+    <span class="br-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
   </a></div>
     </div>
   </div>
@@ -2702,7 +2858,7 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
         <a href="/">Home</a>
         <a href="/about.html">About</a>
         <a href="/services.html">Services</a>
-        <a href="/#stories">Success stories</a>
+        <a href="/success-stories.html">Success stories</a>
         <a href="/blog.html">Blog</a>
         <a href="/#faq">FAQ</a>
       </div>
@@ -3014,9 +3170,9 @@ if('IntersectionObserver' in window)new IntersectionObserver(function(es){inview
 requestAnimationFrame(loop);})();
 
 /* v46: blog */
-;(function(){var cards=[].slice.call(document.querySelectorAll('.bc'));
+;(function(){var cards=[].slice.call(document.querySelectorAll('.bc,.bf,.br'));
 if(cards.length&&'IntersectionObserver' in window){cards.forEach(function(c){c.classList.add('rv')});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var d=[].indexOf.call(e.target.parentNode.children,e.target)%3;setTimeout(function(){e.target.classList.add('in')},d*100);io.unobserve(e.target)}})},{threshold:.15});cards.forEach(function(c){io.observe(c)})}
-var chips=document.querySelector('.bl-chips');if(chips){var all=[].slice.call(document.querySelectorAll('.bl-list .bc')),empty=document.querySelector('.bl-empty');
+var chips=document.querySelector('.bl-chips');if(chips){var all=[].slice.call(document.querySelectorAll('.bl-list .bf,.bl-list .br')),empty=document.querySelector('.bl-empty');
  chips.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(chips.children,function(x){x.classList.toggle('on',x===b)});var f=b.dataset.f,n=0;
   all.forEach(function(c){var ok=f==='all'||c.dataset.cat===f;c.classList.toggle('hide',!ok);if(ok){n++;c.classList.add('in')}});if(empty)empty.hidden=n>0;})}
 var bar=document.querySelector('.rd-bar i'),body=document.querySelector('.post-body');
@@ -3024,6 +3180,23 @@ if(bar&&body){var toc=[].slice.call(document.querySelectorAll('.post-toc a')),hs
  var on=function(){var r=body.getBoundingClientRect(),h=r.height-innerHeight*.6;bar.style.width=Math.max(0,Math.min(100,(-r.top+innerHeight*.2)/h*100))+'%';
   var a=-1;hs.forEach(function(h,i){if(h&&h.getBoundingClientRect().top<160)a=i});toc.forEach(function(t,i){t.classList.toggle('on',i===a)})};
  addEventListener('scroll',on,{passive:true});on();}
+})();
+/* v47: counters, why cards, stacking outcomes, story cards */
+;(function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+var nums=[].slice.call(document.querySelectorAll('.ws-num'));
+function run(n){var to=+n.dataset.to;if(rm){n.textContent=to;return}var s=null,D=1800;n.textContent='0';
+ (function f(ts){if(s===null)s=ts;var k=Math.min(1,(ts-s)/D),e=1-Math.pow(1-k,4);n.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(f)})(performance.now()), requestAnimationFrame(function f2(ts){})}
+function cnt(n){var to=+n.dataset.to,s=performance.now(),D=1800;n.textContent='0';(function f(t){var k=Math.min(1,(t-s)/D),e=1-Math.pow(1-k,4);n.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(f)})(s)}
+if(nums.length){if('IntersectionObserver' in window&&!rm){nums.forEach(function(n){n.textContent='0'});var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){[].forEach.call(e.target.querySelectorAll('.ws-num'),function(n,i){setTimeout(function(){cnt(n)},i*150)});io.unobserve(e.target)}})},{threshold:.4});[].forEach.call(document.querySelectorAll('.why-stats'),function(w){io.observe(w)})}}
+function revealAll(sel,cls){var els=[].slice.call(document.querySelectorAll(sel));if(!els.length)return;if(cls)els.forEach(function(e){e.classList.add(cls)});
+ if(!('IntersectionObserver' in window)||rm){els.forEach(function(e){e.classList.add('in')});return}
+ var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var d=[].indexOf.call(e.target.parentNode.children,e.target)%4;setTimeout(function(){e.target.classList.add('in')},d*110);o.unobserve(e.target)}})},{threshold:.15});els.forEach(function(e){o.observe(e)})}
+revealAll('.wy');revealAll('.s3');revealAll('.ssd','rv');revealAll('.oc-card');
+// stacking scale
+var cards=[].slice.call(document.querySelectorAll('.oc-card'));if(cards.length&&!rm){var tick=false;
+ function upd(){tick=false;for(var i=0;i<cards.length-1;i++){var c=cards[i],n=cards[i+1],cr=c.getBoundingClientRect(),nr=n.getBoundingClientRect();
+  var p=Math.max(0,Math.min(1,(cr.bottom-nr.top)/cr.height));c.style.transform='scale('+(1-p*.06).toFixed(4)+')';c.style.filter='brightness('+(1-p*.08).toFixed(3)+')';}}
+ addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});upd();}
 })();
 
 </script>
