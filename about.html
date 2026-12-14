@@ -9,13 +9,13 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/icon-as-192.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon-as.png">
 <meta name="theme-color" content="#011A3C">
-<title>About · AdmitSage</title>
-<meta name="description" content="Meet Satyam Sharma, who got into several MBA programs at 23 and founded AdmitSage to help applicants choose the right school and get in.">
+<title>About AdmitSage · Founder Satyam Sharma, Georgetown McDonough MBA Dean's Fellow</title>
+<meta name="description" content="Meet Satyam Sharma, founder of AdmitSage and incoming Georgetown McDonough MBA Dean's Fellow. Our clients have been admitted to Tepper, Cornell, USC Marshall, Imperial and more.">
 <link rel="canonical" href="https://www.admitsage.co/about.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="AdmitSage">
-<meta property="og:title" content="About · AdmitSage">
-<meta property="og:description" content="Meet Satyam Sharma, who got into several MBA programs at 23 and founded AdmitSage to help applicants choose the right school and get in.">
+<meta property="og:title" content="About AdmitSage · Founder Satyam Sharma, Georgetown McDonough MBA Dean's Fellow">
+<meta property="og:description" content="Meet Satyam Sharma, founder of AdmitSage and incoming Georgetown McDonough MBA Dean's Fellow. Our clients have been admitted to Tepper, Cornell, USC Marshall, Imperial and more.">
 <meta property="og:url" content="https://www.admitsage.co/about.html">
 <meta property="og:image" content="https://www.admitsage.co/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -2474,6 +2474,89 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
 @media (min-width:1440px){.hd .hd-row{max-width:1240px}.hd .hd-row{gap:22px}.hd-links>li>a{padding:28px 9px}}
 @media (min-width:1800px){.hd .hd-row{max-width:1320px}}
 
+/* ===== v51: About page ===== */
+.ab-hero{padding:56px 0 72px;background:radial-gradient(60% 70% at 80% 0%,rgba(61,111,209,.2),transparent 70%),linear-gradient(180deg,#EEF3FB,#fff)}
+.ab-hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+.ab-hero-text .eyebrow{justify-content:flex-start;text-align:left}
+.ab-hero h1{font-size:clamp(38px,4.8vw,62px);line-height:1.08;margin:0 0 20px!important;text-align:left!important;color:#012048}
+.ab-lead{font-size:19px!important;line-height:1.65;color:#4A5568;margin:0 0 30px!important;text-align:left!important;max-width:600px}
+.ab-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:22px}
+.ab-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#012048!important;text-decoration:none;border-bottom:1.5px solid #3D6FD1;padding-bottom:3px}
+.ab-link svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.ab-link:hover svg{transform:translateX(4px)}
+.ab-proof{list-style:none;margin:40px 0 0;padding:24px 0 0;border-top:1px solid #DCE4F0;display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ab-proof b{display:block;font:700 clamp(20px,2vw,26px)/1.15 var(--display);color:#012048}
+.ab-proof span{display:block;margin-top:6px;font-size:14px;line-height:1.4;color:#5A6577}
+.ab-photo{position:relative;margin:0;border-radius:28px;overflow:visible}
+.ab-photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:28px;box-shadow:0 50px 90px -50px rgba(1,32,72,.6)}
+.ab-photo figcaption{position:absolute;left:20px;bottom:20px;padding:14px 18px;border-radius:16px;background:rgba(255,255,255,.94);backdrop-filter:blur(6px)}
+.ab-photo figcaption b{display:block;font:700 18px/1.2 var(--display);color:#012048}
+.ab-photo figcaption span{display:block;font-size:13.5px;color:#5A6577}
+.ab-badge{position:absolute;right:-18px;top:30px;display:flex;align-items:center;gap:9px;padding:11px 16px;border-radius:999px;background:#012048;color:#fff;font:600 13.5px/1 var(--body);box-shadow:0 20px 40px -20px rgba(1,32,72,.7);animation:abFloat 5s ease-in-out infinite}
+.ab-badge i{width:8px;height:8px;border-radius:50%;background:#C6A065;box-shadow:0 0 0 4px rgba(198,160,101,.25)}
+@keyframes abFloat{50%{transform:translateY(-8px)}}
+.ab-li{position:absolute;right:20px;bottom:20px;width:46px;height:46px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 10px 24px -14px rgba(1,32,72,.6)}
+.ab-li svg{width:28px;height:28px}
+/* story */
+.ab-story{background:#fff}
+.ab-story-grid{display:grid;grid-template-columns:380px minmax(0,1fr);gap:72px;align-items:start}
+.ab-story-side{position:sticky;top:120px}
+.ab-story-side .eyebrow{justify-content:flex-start;text-align:left}
+.ab-story-side h2{text-align:left!important;margin:0 0 28px!important}
+.ab-pull{margin:0 0 22px;padding:26px 26px 26px 28px;border:0!important;border-radius:20px;background:linear-gradient(160deg,#EEF3FB,#F8FAFE);font:400 22px/1.45 var(--display);color:#012048;position:relative}
+.ab-pull::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:#1E4C9A}
+.ab-sign{font:600 16px/1.3 var(--body)!important;color:#012048!important;margin:0!important;text-align:left!important}
+.ab-sign small{display:block;font-weight:400;font-size:14px;color:#5A6577}
+.ab-chapters{list-style:none;margin:0;padding:0;position:relative}
+.ab-chapters::before{content:"";position:absolute;left:27px;top:20px;bottom:20px;width:2px;background:#E3E9F3}
+.ab-ch{position:relative;display:grid;grid-template-columns:56px 1fr;gap:26px;padding:0 0 44px;opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.ab-ch.in{opacity:1;transform:none}
+.ab-ch:last-child{padding-bottom:0}
+.ab-ch-n{position:relative;z-index:1;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#fff;border:2px solid #C9D7EE;font:700 18px/1 var(--display);color:#1E4C9A;transition:background .5s,color .5s,border-color .5s}
+.ab-ch.in .ab-ch-n{background:#1E4C9A;color:#fff;border-color:#1E4C9A}
+.ab-ch h3{font-size:clamp(22px,2.1vw,27px);margin:10px 0 10px;color:#012048}
+.ab-ch p{font-size:17px!important;line-height:1.75;color:#4A5568;margin:0;text-align:left!important}
+/* admits */
+.adm{background:linear-gradient(180deg,#F5F8FE,#fff)}
+.adm-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.adm-text .eyebrow{justify-content:flex-start;text-align:left}
+.adm-text h2{text-align:left!important;margin:0 0 18px!important}
+.adm-text>p{font-size:17.5px!important;line-height:1.7;color:#4A5568;text-align:left!important;margin:0 0 24px}
+.adm-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px}
+.adm-stats div{padding:18px 20px;border-radius:18px;background:#012048}
+.adm-stats b{display:block;font:700 34px/1 var(--display);color:#fff}
+.adm-stats span{display:block;margin-top:8px;font-size:14px;line-height:1.45;color:#B9CCEA}
+.adm-ask{font-size:16.5px!important;color:#012048!important;font-weight:600;margin:0 0 20px!important;text-align:left!important}
+.adm-ask em{font-style:italic;color:#1E4C9A}
+.adm-logos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.adm-logo{display:grid;place-items:center;height:104px;padding:16px 20px;border-radius:18px;background:#fff;border:1px solid #E3E9F3;box-shadow:0 18px 34px -30px rgba(1,32,72,.5);opacity:0;transform:translateY(16px) scale(.96);transition:opacity .6s ease calc(var(--d)*60ms),transform .6s cubic-bezier(.22,1,.36,1) calc(var(--d)*60ms),box-shadow .3s,border-color .3s}
+.adm-logos.in .adm-logo{opacity:1;transform:none}
+.adm-logo:hover{border-color:#C9D7EE;box-shadow:0 26px 40px -28px rgba(1,32,72,.6);transform:translateY(-4px)!important;transition-delay:0s}
+.adm-logo img{max-width:100%;max-height:64px;object-fit:contain}
+/* voices */
+.ab-voices{background:#fff}
+.ab-q-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.ab-q{margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:22px;padding:30px 28px;border-radius:22px;border:1px solid #E3E9F3;background:linear-gradient(170deg,#F8FAFE,#fff)}
+.ab-q blockquote{margin:0;padding:0;border:0!important;background:none!important;font:400 20px/1.5 var(--display);color:#012048}
+.ab-q figcaption{display:flex;align-items:center;gap:12px}
+.ab-q .st-av{width:42px;height:42px;font-size:16px}
+.ab-q b{display:block;font-size:15px;color:#012048}
+.ab-q small{display:block;font-size:13.5px;color:#5A6577}
+/* cta */
+.ab-cta{padding:0 0 96px}
+.ab-cta-in{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:52px 56px;border-radius:30px;color:#fff;background:radial-gradient(60% 120% at 100% 0%,rgba(61,111,209,.45),transparent 60%),linear-gradient(140deg,#012048,#0A2A5A 60%,#12305E);box-shadow:0 50px 90px -60px rgba(1,32,72,.8)}
+.ab-cta-in .eyebrow{justify-content:flex-start;color:#9DBBEA!important;text-align:left}
+.ab-cta-in h2{color:#fff!important;text-align:left!important;margin:0 0 12px!important}
+.ab-cta-in p{color:#CFE0FA!important;margin:0 0 26px!important;text-align:left!important}
+.ab-cta-in .btn{background:#fff!important;color:#012048!important}
+.ab-cta-list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.ab-cta-list li{display:flex;align-items:flex-start;gap:14px;padding:16px 18px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(157,187,234,.22);font-size:16px;line-height:1.45;color:#E3ECFB}
+.ab-cta-list span{flex:none;width:26px;height:26px;border-radius:50%;background:#3D6FD1;display:grid;place-items:center}
+.ab-cta-list svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:1000px){.ab-hero-grid,.adm-grid,.ab-cta-in{grid-template-columns:1fr;gap:40px}.ab-photo{max-width:440px}.ab-badge{right:12px}.ab-story-grid{grid-template-columns:1fr;gap:36px}.ab-story-side{position:static}.ab-q-grid{grid-template-columns:1fr}}
+@media (max-width:600px){.ab-hero{padding:36px 0 52px}.ab-proof{grid-template-columns:1fr;gap:14px}.ab-proof li{display:flex;align-items:baseline;gap:10px}.ab-proof span{margin:0}.adm-logos{grid-template-columns:repeat(2,1fr);gap:10px}.adm-logo{height:84px;padding:12px}.adm-logo img{max-height:50px}.adm-stats{grid-template-columns:1fr}.ab-cta-in{padding:32px 24px}.ab-chapters::before{left:21px}.ab-ch{grid-template-columns:44px 1fr;gap:16px}.ab-ch-n{width:44px;height:44px;font-size:15px}}
+@media (prefers-reduced-motion:reduce){.ab-ch,.adm-logo{opacity:1!important;transform:none!important}.ab-badge{animation:none}}
+
 </style>
 </head>
 <body id="top" class="page-about">
@@ -2498,23 +2581,64 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
 <main id="main">
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="/">Home</a></li><li aria-current="page"><span>About</span></li></ol></div></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.admitsage.co/"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://www.admitsage.co/about.html"}]}</script>
-<section class="me">
-  <div class="wrap me-grid">
-    <figure class="me-photo"><img src="/satyam.jpg" alt="Satyam Sharma, founder of AdmitSage" width="448" height="560"></figure>
-    <div class="me-text">
-      <p class="eyebrow" style="color:var(--teal)">About me</p>
-      <h1>Satyam <span class="hl">Sharma</span></h1>
-      <p class="me-role">Founder, AdmitSage · Incoming Georgetown McDonough MBA, Class of 2029</p>
-      <p class="me-body">Satyam earned admits to several top MBA programs at 23. Along the way he saw what most applicants find out too late: strong candidates rarely get rejected for their scores. They get rejected because their application doesn't show who they are, or answer what each school is really asking.</p>
-      <p class="me-body">He started AdmitSage to give every applicant the guidance he had to work out for himself. He helps applicants get clear on their career goals, build a school list that fits their profile, and turn their experience into a story admissions committees remember, across essays, resume, recommendations and interviews.</p>
-      <p class="me-body">Every applicant works one-to-one with Satyam, from the first call to the final school choice. At AdmitSage, you leave with an offer from a program built for where you are going next.</p>
-      <div class="hero-actions"><a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a><a class="logo-btn me-li" href="https://www.linkedin.com/in/satyamsharma75/" target="_blank" rel="noopener" aria-label="Satyam Sharma on LinkedIn"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#b-li"/></svg></a></div>
+<section class="ab-hero">
+  <div class="wrap ab-hero-grid">
+    <div class="ab-hero-text">
+      <p class="eyebrow">About AdmitSage</p>
+      <h1>Built by someone who has been <span class="hl">where you are.</span></h1>
+      <p class="ab-lead">AdmitSage is a founder-led MBA and MiM admissions advisory. Every applicant works one-to-one with Satyam Sharma, from the first call to the final decision. No hand-offs, no junior writers, no templates.</p>
+      <div class="ab-ctas"><a class="btn btn-wa" href="/profile-review.html">Book a free consultation</a><a class="ab-link" href="#story">Read Satyam's story <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      <ul class="ab-proof">
+        <li><b>Georgetown McDonough</b><span>Incoming MBA ’29, Dean’s Fellow</span></li>
+        <li><b>$770K+</b><span>in scholarships won by clients</span></li>
+        <li><b>100%</b><span>of Round 1 clients into a top-3 choice</span></li>
+      </ul>
     </div>
+    <figure class="ab-photo">
+      <img src="/satyam.jpg" alt="Satyam Sharma, founder of AdmitSage" width="448" height="560">
+      <figcaption><b>Satyam Sharma</b><span>Founder, AdmitSage</span></figcaption>
+      <span class="ab-badge"><i></i>Dean’s Fellow · Georgetown McDonough</span>
+      <a class="ab-li" href="https://www.linkedin.com/in/satyamsharma75/" target="_blank" rel="noopener" aria-label="Satyam Sharma on LinkedIn"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#b-li"/></svg></a>
+    </figure>
   </div>
 </section>
 
+<section class="block ab-story" id="story">
+  <div class="wrap ab-story-grid">
+    <div class="ab-story-side">
+      <p class="eyebrow">The founder story</p>
+      <h2>Why I started <span class="hl">AdmitSage.</span></h2>
+      <blockquote class="ab-pull">“Strong candidates rarely get rejected for their scores. They get rejected because their application doesn’t show who they are.”</blockquote>
+      <p class="ab-sign">Satyam Sharma<small>Founder</small></p>
+    </div>
+    <ol class="ab-chapters">
+      <li class="ab-ch"><span class="ab-ch-n">01</span><div><h3>Applying at 23</h3><p>I went through the MBA application process myself at 23. I spent months on my school list, rewrote my essays more times than I can count, and learned the hard way what admissions committees actually respond to. It ended with several MBA admits.</p></div></li>
+      <li class="ab-ch"><span class="ab-ch-n">02</span><div><h3>Georgetown McDonough, as a Dean’s Fellow</h3><p>One of those admits was to Georgetown McDonough’s full-time MBA, where I was named a Dean’s Fellow. I join the Class of 2029 in August 2027, so the process I guide you through is one I have been through very recently, not years ago.</p></div></li>
+      <li class="ab-ch"><span class="ab-ch-n">03</span><div><h3>Learning in global classrooms</h3><p>Along the way I was selected as a delegate for Harvard’s HPAIR conference at the University of Tokyo, and studied at the LSE Summer School in London. Working alongside people from dozens of countries taught me how differently strong stories can be told, and how much the telling matters.</p></div></li>
+      <li class="ab-ch"><span class="ab-ch-n">04</span><div><h3>40+ conversations, one pattern</h3><p>Over the past months I have spoken with more than 40 applicants. Most had good profiles. Very few could clearly explain why they wanted the degree, or what made their story different. That gap, not their scores, was what stood between them and an admit.</p></div></li>
+      <li class="ab-ch"><span class="ab-ch-n">05</span><div><h3>Starting AdmitSage</h3><p>So in October 2026 I started AdmitSage, to give applicants the honest, one-to-one guidance I had to work out for myself. I stay with every applicant from the first call to the final decision.</p></div></li>
+    </ol>
+  </div>
+</section>
 
-
+<section class="block adm" id="admits">
+  <div class="wrap">
+    <div class="adm-grid">
+      <div class="adm-text">
+        <p class="eyebrow">Where our clients got in</p>
+        <h2>Where our clients <span class="hl">have been admitted.</span></h2>
+        <p>Our clients have earned admits to leading MBA and MiM programs across the US, UK and Europe, from Carnegie Mellon Tepper, Cornell Johnson and USC Marshall to Imperial, Warwick and Bayes.</p>
+        <div class="adm-stats">
+          <div><b>100%</b><span>of our Round 1 applicants were admitted to a top-3 choice</span></div>
+          <div><b>$770K+</b><span>in scholarships won by our clients</span></div>
+        </div>
+        <p class="adm-ask">Want to know where <em>you</em> could get in? Satyam will tell you honestly on a free 30-minute call.</p>
+        <div class="ab-ctas"><a class="btn btn-wa" href="/profile-review.html">Find out where you can get in</a><a class="ab-link" href="/success-stories.html">Read success stories <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+      </div>
+      <ul class="adm-logos" aria-label="Schools our clients have been admitted to"><li class="adm-logo" style="--d:0"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"></li><li class="adm-logo" style="--d:1"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"></li><li class="adm-logo" style="--d:2"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"></li><li class="adm-logo" style="--d:3"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"></li><li class="adm-logo" style="--d:4"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"></li><li class="adm-logo" style="--d:5"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"></li><li class="adm-logo" style="--d:6"><img src="/logo-owen.png" alt="Vanderbilt Owen" loading="lazy"></li><li class="adm-logo" style="--d:7"><img src="/logo-kelley.png" alt="Indiana Kelley" loading="lazy"></li><li class="adm-logo" style="--d:8"><img src="/logo-lbs.png" alt="London Business School" loading="lazy"></li><li class="adm-logo" style="--d:9"><img src="/logo-insead-v2.png" alt="INSEAD" loading="lazy"></li><li class="adm-logo" style="--d:10"><img src="/logo-hec.png" alt="HEC Paris" loading="lazy"></li><li class="adm-logo" style="--d:11"><img src="/logo-lse.png" alt="LSE" loading="lazy"></li><li class="adm-logo" style="--d:12"><img src="/logo-imperial.png" alt="Imperial Business School" loading="lazy"></li><li class="adm-logo" style="--d:13"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"></li><li class="adm-logo" style="--d:14"><img src="/logo-bayes.png" alt="Bayes Business School" loading="lazy"></li></ul>
+    </div>
+  </div>
+</section>
 
 <section class="block values-dark">
   <div class="wrap">
@@ -2529,29 +2653,32 @@ body.page-index:not(.menu-open) .site-header.overlay:not(.scrolled){background:t
   </div>
 </section>
 
-<section class="quotes" id="quotes" aria-roledescription="carousel" aria-label="In Satyam's words">
+<section class="block ab-voices">
   <div class="wrap">
-    <p class="eyebrow" style="color:var(--teal)">In Satyam's words</p>
-    <div class="q-stage">
-      <svg class="q-mark" viewBox="0 0 64 48" aria-hidden="true"><path d="M0 48V28C0 12 8 2 24 0l3 6C17 9 13 15 13 24h11v24H0zm37 0V28C37 12 45 2 61 0l3 6c-10 3-14 9-14 18h11v24H37z" fill="currentColor"/></svg>
-      <figure class="q on"><blockquote>Applicants get plenty of generic advice. What they rarely get is someone who helps them see what makes their own story worth admitting.</blockquote></figure>
-      <figure class="q"><blockquote>Most strong candidates aren't rejected for their scores. They're rejected because their application doesn't show who they are.</blockquote></figure>
-      <figure class="q"><blockquote>I read every essay question the way an admissions committee will: what are they really asking, and what does your story say in reply?</blockquote></figure>
-      <figure class="q"><blockquote>Every applicant I worked with in Round 1 was admitted to one of their top 3 choices.</blockquote></figure>
-    </div>
-    <div class="q-foot">
-      <div class="q-dots" role="group" aria-label="Choose quote"><button aria-label="Quote 1" class="on"></button><button aria-label="Quote 2"></button><button aria-label="Quote 3"></button><button aria-label="Quote 4"></button></div>
+    <div class="bb-head"><div><p class="eyebrow">Client voices</p><h2>What working with Satyam <span class="hl">feels like.</span></h2></div><a class="bb-all" href="/testimonials.html">All testimonials <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    <div class="ab-q-grid">
+      <figure class="ab-q"><blockquote>“Satyam approaches MBA admissions with the precision of a strategist and the patience of a coach.”</blockquote><figcaption><span class="st-av">A</span><span><b>Andrew</b><small>Admitted to Cornell Johnson</small></span></figcaption></figure>
+      <figure class="ab-q"><blockquote>“He was honest when an idea needed work, encouraging when I doubted myself, and meticulous when polishing essays and prepping for interviews.”</blockquote><figcaption><span class="st-av">R</span><span><b>Riya Goel</b><small>Offers from CMU Tepper &amp; UNC Kenan-Flagler</small></span></figcaption></figure>
+      <figure class="ab-q"><blockquote>“He genuinely helped me figure out how to tell my story.”</blockquote><figcaption><span class="st-av">T</span><span><b>Tanishka Goyal</b><small>MiM admits from Imperial, Warwick &amp; Bayes</small></span></figcaption></figure>
     </div>
   </div>
 </section>
 
-
-<section class="cta">
-  <div class="wrap">
-    <h2>I've been where you are. <span class="hl">Let's get you where you want to be.</span></h2>
-    <p>Start with a free profile review. You'll hear back from me, not a team.</p>
-    <div class="hero-actions"><a class="btn btn-wa" href="/profile-review.html">Get a free profile review</a><a class="link-under" href="/services.html">See our services</a></div>
-  </div>
+<section class="ab-cta">
+  <div class="wrap"><div class="ab-cta-in">
+    <div>
+      <p class="eyebrow">Free consultation</p>
+      <h2>Talk to Satyam <span class="hl">before you apply.</span></h2>
+      <p>A 30-minute one-to-one call. No sales pitch, no obligation.</p>
+      <a class="btn btn-wa" href="/profile-review.html">Book your free consultation</a>
+    </div>
+    <ul class="ab-cta-list">
+      <li><span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>An honest read of your profile, strengths and gaps</li>
+      <li><span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>A realistic range of MBA or MiM schools for you</li>
+      <li><span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>The one or two changes that would make the biggest difference</li>
+      <li><span><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Clear next steps, whether or not you work with us</li>
+    </ul>
+  </div></div>
 </section>
 
 </main>
@@ -2918,6 +3045,10 @@ var cards=[].slice.call(document.querySelectorAll('.oc-card'));if(cards.length&&
 document.addEventListener('click',function(e){if(!e.target.closest('.has-dd'))[].forEach.call(hd.querySelectorAll('.has-dd.open'),function(x){x.classList.remove('open')})});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'){[].forEach.call(hd.querySelectorAll('.has-dd.open'),function(x){x.classList.remove('open')});document.body.classList.remove('menu-open')}});
 })();
+/* v51: about page reveals */
+;(function(){var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;var els=[].slice.call(document.querySelectorAll('.ab-ch,.adm-logos'));if(!els.length)return;
+if(rm||!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.25});els.forEach(function(e){io.observe(e)})})();
 
 </script>
 </body>
