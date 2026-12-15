@@ -4264,6 +4264,73 @@ html body .cover .taglines{max-width:min(1120px,86vw)!important;margin-left:auto
 @media (max-width:900px){html body .cover .taglines li{font-size:clamp(30px,6.4vw,44px)!important}}
 html body .results-card .uni-row{-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%);mask-image:linear-gradient(90deg,transparent 0,#000 9%,#000 91%,transparent 100%)}
 
+/* ===== v62: blog index, sidebar + card grid ===== */
+.gb-hero{padding:32px 0 0;background:#fff}
+.gb-banner{position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:space-between;gap:40px;padding:64px 56px;border-radius:28px;background:#EEF3FB}
+.gb-banner-text{position:relative;z-index:1;max-width:620px}
+.gb-banner h1{margin:0 0 16px!important;text-align:left!important;font-size:clamp(48px,6vw,84px)!important;line-height:1!important;color:#012048}
+.gb-banner p{margin:0!important;font-size:18.5px!important;line-height:1.6;color:#2A3A55;text-align:left!important}
+.gb-author{position:relative;z-index:1;display:flex;align-items:center;gap:14px;max-width:340px;padding:14px 18px 14px 14px;border-radius:18px;background:#fff;box-shadow:0 24px 50px -36px rgba(1,32,72,.55)}
+.gb-author img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center 18%;flex:none}
+.gb-author span{font-size:13.5px;line-height:1.45;color:#5A6577}
+.gb-author b{display:block;font:600 15.5px/1.3 var(--body);color:#012048;margin-bottom:2px}
+.gb-orbit{position:absolute;right:-90px;top:-150px;width:520px;height:520px;fill:none;stroke:rgba(30,76,154,.14);stroke-width:1;animation:spinSlow 90s linear infinite}
+.gb{padding:48px 0 96px;background:#fff}
+.gb-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:40px;align-items:start}
+.gb-side{position:sticky;top:96px;display:grid;gap:18px}
+.gb-box{padding:22px;border-radius:22px;border:1px solid #E3E9F2;background:#fff;box-shadow:0 24px 50px -44px rgba(1,32,72,.45)}
+.gb-search{display:flex;align-items:center;gap:10px;padding:0 14px;min-height:48px;border-radius:14px;background:#F4F7FC;border:1.5px solid transparent;transition:border-color .25s,background .25s}
+.gb-search:focus-within{border-color:#3D6FD1;background:#fff}
+.gb-search svg{width:18px;height:18px;fill:none;stroke:#5A6577;stroke-width:2;flex:none}
+.gb-search input{flex:1;min-width:0;border:0;outline:0;background:none;font:400 15.5px/1 var(--body);color:#012048;padding:12px 0}
+.gb-h{margin:22px 0 10px!important;font:600 14px/1 var(--body)!important;color:#012048!important;text-align:left!important}
+.gb-cats{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.gb-cats button{display:flex;width:100%;align-items:center;justify-content:space-between;min-height:46px;padding:0 14px;border-radius:12px;border:1px solid #E3E9F2;background:#fff;font:500 15px/1.2 var(--body);color:#2A3A55;cursor:pointer;transition:background .25s,border-color .25s,color .25s,transform .25s}
+.gb-cats button:hover{border-color:#9DBBEA;color:#012048;transform:translateX(2px)}
+.gb-cats button span{font-size:12.5px;min-width:26px;text-align:center;padding:3px 7px;border-radius:999px;background:#EEF3FB;color:#1E4C9A;transition:background .25s,color .25s}
+.gb-cats button.on{background:#012048;border-color:#012048;color:#fff}
+.gb-cats button.on span{background:rgba(255,255,255,.14);color:#D9B77E}
+.gb-ask{padding:22px;border-radius:22px;background:#012048;color:#fff;display:grid;gap:8px}
+.gb-ask img{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:center 18%;border:2px solid rgba(255,255,255,.25);margin-bottom:6px}
+.gb-ask b{font:400 22px/1.2 var(--display);letter-spacing:-.01em}
+.gb-ask p{margin:0 0 8px!important;font-size:14.5px!important;line-height:1.5;color:#B9CBEA!important;text-align:left!important}
+html body .gb-ask .btn{display:flex!important;justify-content:center;background:#fff!important;color:#012048!important}
+.gb-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.gc{display:flex;flex-direction:column;text-decoration:none;color:inherit;border-radius:22px;border:1px solid #E6EBF2;background:#fff;overflow:hidden;transition:transform .5s cubic-bezier(.19,1,.22,1),box-shadow .5s,border-color .5s}
+.gc:hover{transform:translateY(-6px);border-color:#C9D7EE;box-shadow:0 34px 60px -40px rgba(1,32,72,.5)}
+.gc.hide{display:none!important}
+.gc-img{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#EEF3FB}
+.gc-img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 1.1s cubic-bezier(.19,1,.22,1)}
+.gc:hover .gc-img img{transform:scale(1.05)}
+.gc-img em{position:absolute;left:12px;top:12px;font:600 12px/1 var(--body);font-style:normal;color:#012048;background:rgba(255,255,255,.94);padding:7px 10px;border-radius:999px}
+.gc-body{display:flex;flex-direction:column;gap:10px;padding:20px 22px 22px;flex:1}
+.gc-meta{display:flex;align-items:center;gap:8px;font-size:13px;color:#5A6577}
+.gc-meta svg{width:15px;height:15px;fill:none;stroke:#3D6FD1;stroke-width:2;flex:none}
+.gc-meta i{width:3px;height:3px;border-radius:50%;background:#C3CEDF;margin:0 2px}
+.gc-t{font:400 21px/1.28 var(--display);letter-spacing:-.01em;color:#012048;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gc-x{font-size:14.5px;line-height:1.6;color:#4A5568;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.gc-more{margin-top:auto;padding-top:8px;align-self:flex-start;font:600 14.5px/1 var(--body);color:#1E4C9A;background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat;padding-bottom:4px;transition:background-size .45s cubic-bezier(.19,1,.22,1)}
+.gc:hover .gc-more{background-size:100% 1.5px}
+.js .gc.mo{opacity:0;transform:translateY(24px)}
+.js .gc.mo.in{opacity:1;transform:none;transition:opacity .8s ease calc(var(--d,0)*90ms),transform .8s cubic-bezier(.19,1,.22,1) calc(var(--d,0)*90ms),box-shadow .5s,border-color .5s}
+.js .gc.mo.in:hover{transform:translateY(-6px);transition:transform .5s cubic-bezier(.19,1,.22,1),box-shadow .5s,border-color .5s}
+.gb-q{display:flex;align-items:center;gap:24px;margin-top:40px;padding:26px 28px;border-radius:22px;border:1px dashed #C9D7EE}
+.gb-q b{display:block;font:400 22px/1.25 var(--display);color:#012048;margin-bottom:4px}
+.gb-q p{margin:0!important;font-size:15px!important;color:#5A6577;text-align:left!important}
+html body .gb-q-btn{margin-left:auto;flex:none;background:#fff!important;color:#012048!important;border:1px solid #012048!important;box-shadow:none!important}
+@media (max-width:1180px){.gb-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){
+  .gb-grid{grid-template-columns:1fr;gap:28px}
+  .gb-side{position:static;grid-template-columns:1fr}
+  .gb-ask{display:none}
+  .gb-cats{display:flex;flex-wrap:nowrap;overflow-x:auto;margin:0 -22px;padding:0 22px 2px;scrollbar-width:none}
+  .gb-cats li{flex:none}.gb-cats button{width:auto;gap:10px}
+  .gb-banner{flex-direction:column;align-items:flex-start;padding:40px 24px}
+}
+@media (max-width:640px){.gb-cards{grid-template-columns:1fr}.gb-q{flex-direction:column;align-items:flex-start}html body .gb-q-btn{margin-left:0}.gb-orbit{display:none}}
+.gb-grid>*,.gb-box,.gb-side{min-width:0}
+@media (max-width:900px){.gb-cats{margin:0 -22px!important}}
+
 </style>
 </head>
 <body id="top" class="page-blog">
@@ -4288,66 +4355,88 @@ html body .results-card .uni-row{-webkit-mask-image:linear-gradient(90deg,transp
 <main id="main">
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="/">Home</a></li><li aria-current="page"><span>Blog</span></li></ol></div></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.admitsage.co/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.admitsage.co/blog.html"}]}</script>
-<section class="bk-hero">
-  <div class="wrap bk-hero-grid">
-    <div class="bk-hero-text">
-      <h1>Notes on <span class="hl">getting in.</span></h1>
-      <p class="bk-lead">I write these from real conversations with applicants: the questions I hear every week, the mistakes I see most often, and what actually helps.</p>
-      <label class="bk-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="bl-q" placeholder="Search articles" aria-label="Search articles"><kbd>/</kbd></label>
-    </div>
-    <aside class="bk-me">
-      <img src="/satyam.jpg" alt="Satyam Sharma" width="448" height="560">
-      <div><b>Hi, I’m Satyam.</b><p>Founder of AdmitSage and an incoming Georgetown McDonough MBA Dean’s Fellow. Every article here is written by me, not a content team.</p>
-      <a href="https://www.linkedin.com/in/satyam-sharma10/" target="_blank" rel="noopener">Say hello on LinkedIn <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-    </aside>
+<section class="gb-hero"><div class="wrap"><div class="gb-banner">
+  <div class="gb-banner-text">
+    <h1>Our <span class="hl">blog</span></h1>
+    <p>Honest, practical advice on MBA and Master’s applications, written by Satyam from real conversations with applicants.</p>
   </div>
-</section>
-<section class="bk-list">
-  <div class="wrap">
-    <div class="bk-bar"><div class="bk-chips bl2-chips" role="group" aria-label="Filter articles"><button class="on" data-f="all">All articles <span>3</span></button><button data-f="School selection">School selection <span>1</span></button><button data-f="Strategy">Strategy <span>1</span></button><button data-f="MiM">MiM <span>1</span></button></div></div>
-    <div class="bk-grid bl2"><a class="bk bx bk-feat" href="/blog/build-your-mba-school-list.html" data-cat="School selection" data-q="how to build your mba school list (without relying on rankings) how many mba programs should you apply to, and which ones? a practical, step-by-step way to build a school list that fits your goals and your profile. school selection" style="--d:0">
-    <span class="bk-img"><img src="/blog/covers/build-your-mba-school-list.jpg" alt="" loading="lazy" width="1200" height="675"></span>
-    <span class="bk-body">
-      <span class="bk-meta"><b>School selection</b><span>4 min read</span></span>
-      <span class="bk-t">How to Build Your MBA School List (Without Relying on Rankings)</span>
-      <span class="bk-x">How many MBA programs should you apply to, and which ones? A practical, step-by-step way to build a school list that fits your goals and your profile.</span>
-      <span class="bk-by"><img src="/satyam.jpg" alt="" loading="lazy"><span><b>Satyam Sharma</b><small>14 Dec 2026</small></span><span class="bk-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-    </span>
-  </a><a class="bk bx" href="/blog/why-strong-candidates-get-rejected.html" data-cat="Strategy" data-q="why strong mba applicants get rejected (and what to fix before you apply) good gmat, good job, good grades, and still rejected? here&#x27;s why strong mba applicants get dinged, and the five things i ask every applicant to fix first. strategy" style="--d:0">
-    <span class="bk-img"><img src="/blog/covers/why-strong-candidates-get-rejected.jpg" alt="" loading="lazy" width="1200" height="675"></span>
-    <span class="bk-body">
-      <span class="bk-meta"><b>Strategy</b><span>4 min read</span></span>
-      <span class="bk-t">Why Strong MBA Applicants Get Rejected (and What to Fix Before You Apply)</span>
-      <span class="bk-x">Good GMAT, good job, good grades, and still rejected? Here&#x27;s why strong MBA applicants get dinged, and the five things I ask every applicant to fix first.</span>
-      <span class="bk-by"><img src="/satyam.jpg" alt="" loading="lazy"><span><b>Satyam Sharma</b><small>14 Dec 2026</small></span><span class="bk-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-    </span>
-  </a><a class="bk bx" href="/blog/mba-vs-mim.html" data-cat="MiM" data-q="mba vs mim: which degree is right for you? an honest guide mba or master&#x27;s in management? the real differences in experience, classmates and career outcomes, and how to decide which one fits you right now. mim" style="--d:1">
-    <span class="bk-img"><img src="/blog/covers/mba-vs-mim.jpg" alt="" loading="lazy" width="1200" height="675"></span>
-    <span class="bk-body">
-      <span class="bk-meta"><b>MiM</b><span>3 min read</span></span>
-      <span class="bk-t">MBA vs MiM: Which Degree Is Right for You? An Honest Guide</span>
-      <span class="bk-x">MBA or Master&#x27;s in Management? The real differences in experience, classmates and career outcomes, and how to decide which one fits you right now.</span>
-      <span class="bk-by"><img src="/satyam.jpg" alt="" loading="lazy"><span><b>Satyam Sharma</b><small>14 Dec 2026</small></span><span class="bk-go"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
-    </span>
-  </a></div>
-    <p class="bl-empty" hidden>Nothing matches that yet. <a href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20could%20you%20write%20about%3A%20" target="_blank" rel="noopener">Ask me to write about it</a>.</p>
-    <div class="bk-ask">
-      <div class="bk-ask-ic"><svg viewBox="0 0 24 24"><path d="M4 5h16v10H9l-5 4z"/></svg></div>
-      <div><b>Got a question I haven’t answered here?</b><p>Send it over. If it’s useful for other applicants too, I’ll write about it, and I’ll reply to you either way.</p></div>
-      <a class="btn btn-wa" href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20could%20you%20write%20about%3A%20" target="_blank" rel="noopener">Ask Satyam on WhatsApp</a>
-    </div>
-  </div>
-</section>
-<section class="pg-banner"><div class="wrap"><div class="pg-banner-in">
-  <div><h2>Want advice on your own application?</h2><p>Start with a free profile evaluation. You’ll hear back from me, not a team.</p></div>
-  <a class="btn btn-wa" href="/profile-review.html">Get my free evaluation</a>
+  <div class="gb-author"><img src="/satyam.jpg" alt="Satyam Sharma" width="448" height="560"><span><b>Satyam Sharma</b>Founder of AdmitSage and Georgetown McDonough Dean’s Fellow</span></div>
+  <svg class="gb-orbit" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="150"/><circle cx="200" cy="200" r="198"/></svg>
 </div></div></section>
+<section class="gb"><div class="wrap gb-grid">
+  <aside class="gb-side">
+    <div class="gb-box">
+      <label class="gb-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="search" id="bl-q" placeholder="Search articles" aria-label="Search articles"></label>
+      <p class="gb-h">Topics</p>
+      <ul class="gb-cats"><li><button type="button" class="on" data-f="all">All articles<span>6</span></button></li><li><button type="button" data-f="Essays">Essays<span>1</span></button></li><li><button type="button" data-f="Interviews">Interviews<span>1</span></button></li><li><button type="button" data-f="Strategy">Strategy<span>1</span></button></li><li><button type="button" data-f="School selection">School selection<span>1</span></button></li><li><button type="button" data-f="MiM">MiM<span>1</span></button></li><li><button type="button" data-f="Founder notes">Founder notes<span>1</span></button></li></ul>
+    </div>
+    <div class="gb-ask">
+      <img src="/satyam.jpg" alt="" width="448" height="560">
+      <b>Not sure where you stand?</b>
+      <p>Get an honest read of your profile from Satyam, free.</p>
+      <a class="btn btn-wa" href="/profile-review.html">Get a free evaluation</a>
+    </div>
+  </aside>
+  <div class="gb-main">
+    <div class="gb-cards"><a class="gc bx" href="/blog/business-school-interview-prep.html" data-cat="Interviews" data-q="how to prepare for your business school interview (without sounding rehearsed) an interview invite means the school already likes your application. here&#x27;s how i prepare applicants to sound clear and natural, not scripted, when it counts. interviews" style="--d:0">
+  <span class="gc-img"><img src="/blog/covers/business-school-interview-prep.jpg" alt="" loading="lazy" width="1200" height="675"><em>Interviews</em></span>
+  <span class="gc-body">
+    <span class="gc-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 min read<i></i>15 Dec 2026</span>
+    <span class="gc-t">How to Prepare for Your Business School Interview (Without Sounding Rehearsed)</span>
+    <span class="gc-x">An interview invite means the school already likes your application. Here&#x27;s how I prepare applicants to sound clear and natural, not scripted, when it counts.</span>
+    <span class="gc-more">Read article</span>
+  </span>
+</a><a class="gc bx" href="/blog/why-mba-why-now.html" data-cat="Essays" data-q="why an mba, and why now? how to answer the question every school asks every business school asks some version of it, in essays and in interviews. here&#x27;s how i help applicants build an answer that is specific, believable and hard to argue with. essays" style="--d:1">
+  <span class="gc-img"><img src="/blog/covers/why-mba-why-now.jpg" alt="" loading="lazy" width="1200" height="675"><em>Essays</em></span>
+  <span class="gc-body">
+    <span class="gc-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 min read<i></i>15 Dec 2026</span>
+    <span class="gc-t">Why an MBA, and Why Now? How to Answer the Question Every School Asks</span>
+    <span class="gc-x">Every business school asks some version of it, in essays and in interviews. Here&#x27;s how I help applicants build an answer that is specific, believable and hard to argue with.</span>
+    <span class="gc-more">Read article</span>
+  </span>
+</a><a class="gc bx" href="/blog/applying-at-23.html" data-cat="Founder notes" data-q="what i learned applying to business school at 23 i applied to mba programs at 23, earlier than most. here&#x27;s what i got wrong at first, what finally worked, and why it shapes how i advise every applicant now. founder notes" style="--d:2">
+  <span class="gc-img"><img src="/blog/covers/applying-at-23.jpg" alt="" loading="lazy" width="1200" height="675"><em>Founder notes</em></span>
+  <span class="gc-body">
+    <span class="gc-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 min read<i></i>15 Dec 2026</span>
+    <span class="gc-t">What I Learned Applying to Business School at 23</span>
+    <span class="gc-x">I applied to MBA programs at 23, earlier than most. Here&#x27;s what I got wrong at first, what finally worked, and why it shapes how I advise every applicant now.</span>
+    <span class="gc-more">Read article</span>
+  </span>
+</a><a class="gc bx" href="/blog/build-your-mba-school-list.html" data-cat="School selection" data-q="how to build your mba school list (without relying on rankings) how many mba programs should you apply to, and which ones? a practical, step-by-step way to build a school list that fits your goals and your profile. school selection" style="--d:0">
+  <span class="gc-img"><img src="/blog/covers/build-your-mba-school-list.jpg" alt="" loading="lazy" width="1200" height="675"><em>School selection</em></span>
+  <span class="gc-body">
+    <span class="gc-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 min read<i></i>14 Dec 2026</span>
+    <span class="gc-t">How to Build Your MBA School List (Without Relying on Rankings)</span>
+    <span class="gc-x">How many MBA programs should you apply to, and which ones? A practical, step-by-step way to build a school list that fits your goals and your profile.</span>
+    <span class="gc-more">Read article</span>
+  </span>
+</a><a class="gc bx" href="/blog/why-strong-candidates-get-rejected.html" data-cat="Strategy" data-q="why strong mba applicants get rejected (and what to fix before you apply) good gmat, good job, good grades, and still rejected? here&#x27;s why strong mba applicants get dinged, and the five things i ask every applicant to fix first. strategy" style="--d:1">
+  <span class="gc-img"><img src="/blog/covers/why-strong-candidates-get-rejected.jpg" alt="" loading="lazy" width="1200" height="675"><em>Strategy</em></span>
+  <span class="gc-body">
+    <span class="gc-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>4 min read<i></i>14 Dec 2026</span>
+    <span class="gc-t">Why Strong MBA Applicants Get Rejected (and What to Fix Before You Apply)</span>
+    <span class="gc-x">Good GMAT, good job, good grades, and still rejected? Here&#x27;s why strong MBA applicants get dinged, and the five things I ask every applicant to fix first.</span>
+    <span class="gc-more">Read article</span>
+  </span>
+</a><a class="gc bx" href="/blog/mba-vs-mim.html" data-cat="MiM" data-q="mba vs mim: which degree is right for you? an honest guide mba or master&#x27;s in management? the real differences in experience, classmates and career outcomes, and how to decide which one fits you right now. mim" style="--d:2">
+  <span class="gc-img"><img src="/blog/covers/mba-vs-mim.jpg" alt="" loading="lazy" width="1200" height="675"><em>MiM</em></span>
+  <span class="gc-body">
+    <span class="gc-meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3 min read<i></i>14 Dec 2026</span>
+    <span class="gc-t">MBA vs MiM: Which Degree Is Right for You? An Honest Guide</span>
+    <span class="gc-x">MBA or Master&#x27;s in Management? The real differences in experience, classmates and career outcomes, and how to decide which one fits you right now.</span>
+    <span class="gc-more">Read article</span>
+  </span>
+</a></div>
+    <p class="bl-empty" hidden>Nothing matches that yet. <a href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20could%20you%20write%20about%3A%20" target="_blank" rel="noopener">Ask Satyam to write about it</a>.</p>
+    <div class="gb-q"><div><b>Got a question we haven’t answered?</b><p>Send it over. If it’s useful for other applicants, Satyam will write about it, and he’ll reply to you either way.</p></div><a class="btn gb-q-btn" href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20could%20you%20write%20about%3A%20" target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+  </div>
+</div></section>
 <script>
-(function(){var q=document.getElementById('bl-q'),items=[].slice.call(document.querySelectorAll('.bk-grid .bx')),empty=document.querySelector('.bl-empty'),f='all';
-var btns=[].slice.call(document.querySelectorAll('.bk-chips button'));
-function run(){var t=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(el){var ok=(f==='all'||el.dataset.cat===f)&&(!t||el.dataset.q.indexOf(t)>-1);el.classList.toggle('hide',!ok);if(ok)n++});empty.hidden=n>0;}
-btns.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;btns.forEach(function(x){x.classList.toggle('on',x===b)});run();})});
-q.addEventListener('input',run);document.addEventListener('keydown',function(e){if(e.key==='/'&&document.activeElement!==q&&!/input|textarea/i.test(document.activeElement.tagName)){e.preventDefault();q.focus()}});})();
+(function(){var q=document.getElementById('bl-q'),items=[].slice.call(document.querySelectorAll('.gb-cards .bx')),empty=document.querySelector('.bl-empty'),f='all';
+var btns=[].slice.call(document.querySelectorAll('.gb-cats button'));
+function run(){var t=(q.value||'').trim().toLowerCase(),n=0;items.forEach(function(el){var ok=(f==='all'||el.dataset.cat===f)&&(!t||el.dataset.q.indexOf(t)>-1);el.classList.toggle('hide',!ok);if(ok){n++;el.classList.add('in')}});empty.hidden=n>0;}
+btns.forEach(function(b){b.addEventListener('click',function(){f=b.dataset.f;btns.forEach(function(x){x.classList.toggle('on',x===b)});run();var g=document.querySelector('.gb-main');if(g&&g.getBoundingClientRect().top<0)g.scrollIntoView({behavior:'smooth'});})});
+q.addEventListener('input',run);})();
 </script>
 </main>
 <footer class="site-footer sf" id="sf">
@@ -4751,7 +4840,7 @@ var nums=[].slice.call(document.querySelectorAll('.sx-stats .ws-num'));if(nums.l
 ;(function(){var hd=document.querySelector('.hd');if(!hd)return;var t=false;function u(){t=false;hd.classList.toggle('scrolled',scrollY>40)}addEventListener('scroll',function(){if(!t){t=true;requestAnimationFrame(u)}},{passive:true});u()})();
 
 /* v55: generic reveal + step progress */
-;(function(){var sel='.bk,.bk-ask,.bp-author,.ug-how-list li,.ug-parents,.ug-r,.ug-tabs,.ug-trs,.px-who-c,.px-w,.px-head,.px-pr,.px-q,.px-faq-side,.px-stories .sx-card,.pg-who-i,.pg-w,.pg-s,.pg-head,.pg-steps-side,.pg-promise li,.pg-banner-in,.cx-steps li:not(.cx-steps-line),.cx-next-head,.cx-q,.cx-logos,.cx-faq-list details,.cx-faq-grid>div:first-child,.sp-prog,.sp-progs-head,.bl2-feat,.bl2-box,.bl2-promo,.pg-stories .bb-head,.res-free-in,.bl-cta-in,.privacy-body,.page-privacy .block .wrap>*';
+;(function(){var sel='.gc,.gb-q,.bk,.bk-ask,.bp-author,.ug-how-list li,.ug-parents,.ug-r,.ug-tabs,.ug-trs,.px-who-c,.px-w,.px-head,.px-pr,.px-q,.px-faq-side,.px-stories .sx-card,.pg-who-i,.pg-w,.pg-s,.pg-head,.pg-steps-side,.pg-promise li,.pg-banner-in,.cx-steps li:not(.cx-steps-line),.cx-next-head,.cx-q,.cx-logos,.cx-faq-list details,.cx-faq-grid>div:first-child,.sp-prog,.sp-progs-head,.bl2-feat,.bl2-box,.bl2-promo,.pg-stories .bb-head,.res-free-in,.bl-cta-in,.privacy-body,.page-privacy .block .wrap>*';
 var els=[].slice.call(document.querySelectorAll(sel));if(!els.length)return;
 if(!('IntersectionObserver' in window)){return}
 els.forEach(function(e){var p=e.parentNode,i=[].indexOf.call(p.children,e);if(!e.style.getPropertyValue('--d'))e.style.setProperty('--d',i%4);e.classList.add('mo')});
