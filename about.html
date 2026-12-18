@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&family=Cardo:wght@700&display=swap">
-<link rel="stylesheet" href="/assets/site.1303c71547.css">
+<link rel="stylesheet" href="/assets/site.d719351249.css">
 </head>
 <body id="top" class="page-about">
 <a class="skip" href="#main">Skip to content</a>
@@ -64,9 +64,9 @@
     </figure>
   </div>
   <div class="wrap"><ul class="al-facts">
-    <li><b>$770K+</b><span>in merit scholarships received by our clients</span></li>
-    <li><b>100%</b><span>of Round 1 2026 applicants admitted to a top-3 choice</span></li>
-    <li><b>1:1</b><span>every call, edit and mock interview is with me</span></li>
+    <li><b data-to="770" data-pre="$" data-suf="K+">$770K+</b><span>in merit scholarships received by our clients</span></li>
+    <li><b data-to="100" data-suf="%">100%</b><span>of Round 1 2026 applicants admitted to a top-3 choice</span></li>
+    <li><b class="al-one">1:1</b><span>every call, edit and mock interview is with me</span></li>
   </ul></div>
 </section>
 
@@ -109,7 +109,7 @@
 </section>
 <script>
 (function(){function io(sel,cls,th){var el=document.querySelectorAll(sel);if(!el.length)return;if(!('IntersectionObserver' in window)){[].forEach.call(el,function(e){e.classList.add(cls)});return}var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add(cls);o.unobserve(e.target)}})},{threshold:th||.25});[].forEach.call(el,function(e){o.observe(e)})}
-io('.al-logos','in',.2);io('.pd-stage','in',.25);io('.al-facts','in',.4);io('.st2-quote','in',.4);io('.st2-ch','in',.3);
+io('.al-logos','in',.2);io('.pd-stage','in',.25);io('.al-facts','in',.4);(function(){var f=document.querySelector('.al-facts');if(!f||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion:reduce)').matches)return;var bs=[].slice.call(f.querySelectorAll('b[data-to]'));bs.forEach(function(b){b.textContent=(b.dataset.pre||'')+'0'+(b.dataset.suf||'')});var o=new IntersectionObserver(function(es){if(!es[0].isIntersecting)return;o.disconnect();bs.forEach(function(b,i){var to=+b.dataset.to,t0=null,d=1600,dl=i*150;function st(t){if(t0===null)t0=t+dl;var k=Math.min(Math.max((t-t0)/d,0),1),e=1-Math.pow(1-k,4);b.textContent=(b.dataset.pre||'')+Math.round(to*e)+(b.dataset.suf||'');if(k<1)requestAnimationFrame(st)}requestAnimationFrame(st)})},{threshold:.4});o.observe(f)})();io('.st2-quote','in',.4);io('.st2-ch','in',.3);
 var chs=[].slice.call(document.querySelectorAll('.st2-ch')),nav=[].slice.call(document.querySelectorAll('.st2-nav li')),num=document.querySelector('.st2-num'),ttl=document.querySelector('.st2-title'),bar=document.querySelector('.st2-prog i'),cur=-1;if(chs.length){var tk=false;function upd(){tk=false;var mid=innerHeight*.45,k=0;chs.forEach(function(c,i){if(c.getBoundingClientRect().top<mid)k=i});if(k!==cur){cur=k;nav.forEach(function(n,i){n.classList.toggle('on',i===k);n.classList.toggle('done',i<k)});num.textContent=('0'+(k+1)).slice(-2);ttl.textContent=nav[k].lastChild.textContent;bar.style.transform='scaleX('+((k+1)/chs.length)+')'}}addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();nav.forEach(function(n,i){n.addEventListener('click',function(){chs[i].scrollIntoView({behavior:'smooth',block:'center'})})})}
 })();
 </script>
