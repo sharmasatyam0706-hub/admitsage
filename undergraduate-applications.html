@@ -384,6 +384,12 @@ main section.ugz-hero::before{content:"";position:absolute;left:0;right:0;top:0;
 .ugz-tiles li.lit{background:#F4F9F9;box-shadow:0 20px 44px -24px rgba(0,81,90,.35)}
 .ugz-tiles li.lit::after{width:calc(100% - 48px);background:linear-gradient(90deg,#008792,#5FD3C8);transition:width 2.6s linear}
 .ugz-tiles li.lit small{background:#008792;color:#fff}
+.ugz-tiles li::before{display:none!important}
+.ugz-tiles li:hover{background:#F4F9F9;box-shadow:0 20px 44px -24px rgba(0,81,90,.35)}
+.ugz-tiles li:hover::after{width:calc(100% - 48px);margin-left:0;left:24px;background:linear-gradient(90deg,#008792,#5FD3C8)}
+.ugz-tiles li:hover small{color:#fff!important;background:#008792!important}
+.ugz-tiles li:hover b{color:#00515A!important}
+.ugz-tiles li:hover .ugz-td{color:#5b6b75!important}
 /* countries */
 main section.ugz-ct .ct2-panel{background:#fff}
 /* roadmap */
