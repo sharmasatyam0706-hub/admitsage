@@ -51,18 +51,6 @@
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><ol><li><a href="/">Home</a></li><li aria-current="page"><span>Free profile evaluation</span></li></ol></div></nav>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.admitsage.co/"}, {"@type": "ListItem", "position": 2, "name": "Free profile evaluation", "item": "https://www.admitsage.co/profile-review.html"}]}</script>
 <style>
-.ev{background:#fff!important}
-.ev .px-bg{display:none}
-.ev h1{font-size:clamp(34px,4.4vw,56px)!important}
-.ev-grid{grid-template-columns:minmax(0,1fr) 380px!important;gap:48px!important}
-.ev-cred{background:linear-gradient(135deg,#006B73,#00515A 55%,#003F45);color:#fff;border-radius:20px;padding:26px 24px 10px}
-.ev-cred-k{font:600 15px/1.35 Poppins,sans-serif!important;color:#fff!important;margin:0 0 6px!important;text-align:left!important}
-.ev-cred-p{font-size:14px;line-height:1.55;color:#CFEDEA!important;margin:0 0 18px!important;text-align:left!important}
-.ev-stats{margin:0;display:grid}
-.ev-stats div{padding:14px 0;border-top:1px solid rgba(255,255,255,.14)}
-.ev-stats dt{font:600 26px/1.1 Poppins,sans-serif;color:#fff;letter-spacing:-.01em}
-.ev-stats dd{margin:4px 0 0;font-size:13.5px;line-height:1.45;color:#CFEDEA}
-.ev-get{border-color:#E3F1F2!important}
 .pr-logos{border-top:1px solid #eef6f7;padding:40px 0!important}
 .pr-logos .px-marq-tr{gap:56px}
 .pr-logos .px-marq-tr img{height:46px;max-width:140px}
@@ -111,14 +99,136 @@ html body#top main > section.pr-tx,html body#top main > section.pr-end,html body
 .qs-head h2{text-align:center!important}
 @media (max-width:980px){.ev-grid{grid-template-columns:1fr!important}.ev-side{grid-template-columns:1fr 1fr!important}.pr-steps{grid-template-columns:1fr}}
 @media (max-width:640px){.ev-side{grid-template-columns:1fr!important}.pr-how,.pr-tx{padding:56px 0}.pr-end-in{flex-direction:column;align-items:flex-start;padding:26px 22px}.pr-logos .px-marq-tr{gap:40px}.pr-logos .px-marq-tr img{height:36px}}
+html body#top main > section.prx-hero,html body#top main > section.prx-main,html body#top main > section.prx-rep,html body#top main > section.prx-faq,html body#top main > section.pr-tx,html body#top main > section.pr-end,html body#top main > section.pr-logos{background:#fff!important}
+html body#top main > section.pr-how{background:#F4F9F9!important}
+main section.prx-hero{position:relative;padding:72px 0 8px!important;text-align:center;overflow:hidden}
+main section.prx-hero::before{content:"";position:absolute;inset:0 0 auto;height:420px;background:linear-gradient(180deg,#E3F1F2,rgba(255,255,255,0));z-index:-1}
+.prx-k{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:#00515A;background:#fff;border:1px solid #CFE7E8;padding:7px 14px;border-radius:999px;margin:0 0 20px}
+.prx-k i{width:7px;height:7px;border-radius:50%;background:#1AB6A8;box-shadow:0 0 0 0 rgba(26,182,168,.5);animation:prxp 2s infinite}
+@keyframes prxp{70%{box-shadow:0 0 0 7px rgba(26,182,168,0)}100%{box-shadow:0 0 0 0 rgba(26,182,168,0)}}
+.prx-hero h1{font-size:clamp(36px,5vw,62px)!important;line-height:1.07;letter-spacing:-.03em;margin:0 auto 18px!important;max-width:860px!important;text-align:center!important}
+.prx-hero h1 em{font-style:normal;color:#008792}
+.prx-lead{max-width:640px;margin:0 auto;color:#3f5560;font-size:17.5px;line-height:1.7;text-align:center}
+.prx-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:10px 22px;margin:26px 0 0;padding:0;list-style:none}
+.prx-chips li{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#24364a;font-weight:500}
+.prx-chips svg,.prx-get svg{width:18px;height:18px;padding:3px;border-radius:50%;background:#E3F1F2;color:#008792;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;box-sizing:border-box;flex:none}
+main section.prx-main{padding:48px 0 88px!important}
+.prx-grid{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:48px;align-items:start}
+.prx-side{display:grid;gap:18px;position:sticky;top:110px}
+.prx-box{background:#fff;border:1px solid #E3F1F2;border-radius:20px;padding:26px}
+.prx-box-k{font-size:13px!important;font-weight:600;color:#008792!important;margin:0 0 16px!important;text-align:left!important}
+.prx-get{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.prx-get li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5;color:#24364a}
+.prx-get svg{margin-top:2px}
+.prx-res{background:linear-gradient(135deg,#006B73,#00515A 55%,#003F45);border:0;color:#fff;position:relative;overflow:hidden}
+.prx-res::after{content:"";position:absolute;right:-90px;top:-110px;width:260px;height:260px;border-radius:50%;background:radial-gradient(closest-side,rgba(95,211,200,.28),transparent)}
+.prx-res .prx-box-k{color:#9DEBE3!important}
+.prx-rings{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;position:relative;z-index:1}
+.prx-ring{text-align:center}
+.prx-ring svg{width:84px;height:84px;display:block;margin:0 auto 10px;transform:rotate(-90deg)}
+.prx-ring circle{fill:none;stroke-width:7}
+.prx-ring .bg{stroke:rgba(255,255,255,.14)}
+.prx-ring .fg{stroke:#5FD3C8;stroke-linecap:round;stroke-dasharray:226;stroke-dashoffset:226;transition:stroke-dashoffset 1.6s cubic-bezier(.22,1,.36,1)}
+.prx-res.in .prx-ring .fg{stroke-dashoffset:var(--o)}
+.prx-ring div{position:relative;margin-top:-94px;height:84px;display:grid;place-items:center;margin-bottom:10px}
+.prx-ring b{font-size:16px;font-weight:600;color:#fff;letter-spacing:-.01em}
+.prx-ring span{display:block;font-size:12px;line-height:1.4;color:#CFEDEA}
+.prx-by{display:flex;gap:14px;align-items:center}
+.prx-by-m{display:grid!important;place-items:center;line-height:1;font-size:15px;width:46px;height:46px;border-radius:50%;background:#E3F1F2;color:#008792;font-weight:600;flex:none}
+.prx-by b{display:block;font-size:15px;color:#0E1F31}
+.prx-by span{display:block;font-size:13px;color:#5b6b75;line-height:1.45}
+.prx-q{margin:16px 0 0;padding:16px 0 0;border-top:1px solid #EEF5F5;font-size:14.5px;line-height:1.6;color:#2a5255}
+.prx-form .ev-card{box-shadow:0 34px 80px -40px rgba(0,81,90,.35)!important;border-color:#DCE9EA!important}
+.prx-form-h{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 14px}
+.prx-form-h b{font-size:17px;color:#0E1F31}
+.prx-form-h span{font-size:13px;color:#5b6b75}
+.prx-form .ev-fine{text-align:center!important;margin-top:14px!important}
+main section.pr-logos{border-top:1px solid #EEF5F5;border-bottom:1px solid #EEF5F5}
+main section.prx-rep{padding:96px 0!important}
+.prx-rep-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.prx-rep h2{font-size:clamp(28px,3.2vw,40px);letter-spacing:-.02em;margin:0 0 14px;text-align:left}
+.prx-rep-p{color:#5b6b75;font-size:16.5px;line-height:1.7;margin:0 0 26px;text-align:left}
+.prx-dims{list-style:none;margin:0;padding:0;border-top:1px solid #E6EFF0}
+.prx-dims li{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:18px 0;border-bottom:1px solid #E6EFF0}
+.prx-dims li>span{font-size:13px;font-weight:600;color:#008792;padding-top:3px}
+.prx-dims b{display:block;font-size:17px;color:#0E1F31;margin-bottom:4px}
+.prx-dims p{margin:0;font-size:14.5px;line-height:1.6;color:#5b6b75}
+.prx-sheet{position:relative;background:#fff;border:1px solid #DCE9EA;border-radius:22px;padding:28px;box-shadow:0 40px 90px -50px rgba(0,81,90,.45)}
+.prx-sheet::before{content:"";position:absolute;inset:14px -14px -14px 14px;z-index:-1;border-radius:22px;background:#E3F1F2}
+.prx-sh-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-bottom:16px;border-bottom:1px solid #EEF5F5;margin-bottom:18px}
+.prx-sh-top b{font-size:15px;color:#0E1F31}
+.prx-sh-top small{font-size:11.5px;font-weight:600;color:#00515A;background:#E3F1F2;padding:5px 10px;border-radius:999px}
+.prx-bar{margin:0 0 16px}
+.prx-bar div{display:flex;justify-content:space-between;font-size:14px;color:#24364a;margin-bottom:7px}
+.prx-bar em{font-style:normal;font-size:12.5px;font-weight:600;color:#008792}
+.prx-bar em.w{color:#B26A00}
+.prx-bar span{display:block;height:8px;border-radius:8px;background:#EEF5F5;overflow:hidden}
+.prx-bar span i{display:block;height:100%;width:0;border-radius:8px;background:linear-gradient(90deg,#008792,#5FD3C8);transition:width 1.4s cubic-bezier(.22,1,.36,1)}
+.prx-sheet.in .prx-bar span i{width:var(--w)}
+.prx-tiers{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0 18px}
+.prx-tiers div{border:1px solid #E6EFF0;border-radius:12px;padding:12px;text-align:center}
+.prx-tiers b{display:block;font-size:20px;color:#0E1F31}
+.prx-tiers span{font-size:12px;color:#5b6b75}
+.prx-note{display:flex;gap:10px;align-items:flex-start;background:#F4F9F9;border-radius:12px;padding:14px;font-size:13.5px;line-height:1.55;color:#2a5255}
+.prx-note b{color:#0E1F31}
+.prx-cap{margin:14px 0 0;font-size:12px;color:#8a9aa3;text-align:center}
+main section.prx-faq{padding:88px 0!important;border-top:1px solid #EEF5F5}
+.prx-hd{text-align:center;max-width:680px;margin:0 auto 40px}
+.prx-hd h2{font-size:clamp(28px,3.2vw,40px);letter-spacing:-.02em;margin:0 0 10px;text-align:center}
+.prx-hd p{color:#5b6b75;margin:0;text-align:center}
+.prq-list{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.prq{padding:0!important;border:1px solid #E3F1F2!important;border-radius:16px;background:#fff;transition:background .3s,border-color .3s}
+.prq[open]{background:#F4F9F9;border-color:#CFE7E8!important}
+.prq summary{font-size:inherit;list-style:none;display:grid;grid-template-columns:auto 1fr 32px;gap:16px;align-items:center;padding:20px 22px;cursor:pointer}
+.prq summary::-webkit-details-marker{display:none}
+.prq summary::before,.prq summary::after{content:none!important;display:none!important}
+.prq-n{font-size:13px;font-weight:600;color:#008792}
+.prq-t{font-size:16.5px;font-weight:600;color:#0E1F31;line-height:1.4}
+.prq i{position:relative;width:32px;height:32px;border-radius:50%;background:#E3F1F2;transition:background .3s,transform .35s}
+.prq i::before,.prq i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:2px;margin:-1px 0 0 -6px;background:#008792;border-radius:2px;transition:transform .35s}
+.prq i::after{transform:rotate(90deg)}
+.prq[open] i{background:#008792;transform:rotate(180deg)}
+.prq[open] i::before,.prq[open] i::after{background:#fff}
+.prq[open] i::after{transform:rotate(0)}
+.prq p{margin:0;padding:0 70px 22px 58px;font-size:15.5px;line-height:1.7;color:#3f5560}
+@media (prefers-reduced-motion:reduce){.prx-ring .fg,.prx-bar span i{transition:none}.prx-k i{animation:none}}
+@media (max-width:980px){.prx-grid,.prx-rep-g{grid-template-columns:1fr;gap:32px}.prx-side{position:static;order:2}.prx-form{order:1}}
+@media (max-width:600px){main section.prx-hero{padding:44px 0 4px!important}.prx-box,.prx-sheet{padding:20px}.prx-ring svg{width:72px;height:72px}.prx-ring div{margin-top:-82px;height:72px}.prx-ring b{font-size:16px}.prq summary{gap:12px;padding:16px}.prq p{padding:0 16px 18px}main section.prx-rep,main section.prx-faq{padding:64px 0!important}.prx-sheet::before{inset:10px -8px -10px 8px}}
+.pe-wa{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px 0 12px;border-radius:999px;background:#fff;border:1.5px solid #CFE7E8;color:#0E1F31!important;font-weight:600;text-decoration:none;transition:transform .25s,border-color .25s}
+.pe-wa:hover{transform:translateY(-2px);border-color:#25D366}
+.pe-wa span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#25D366}
+.pe-wa svg{width:16px;height:16px;fill:#fff}
+.pe-wa svg *{fill:#fff!important}
 </style>
-<section class="ev"><div class="px-bg ev-bg" aria-hidden="true"><i class="o1"></i><i class="o2"></i></div>
-  <div class="wrap ev-grid">
-    <div class="ev-main">
-      <p class="eyebrow">Free profile evaluation</p>
-      <h1>Find out where you <span class="hl">can get in.</span></h1>
-      <p class="ev-lead">Answer a few quick questions. Satyam reviews every profile personally and gets back to you with an honest read, then you can book a free 15-minute call.</p>
 
+<section class="prx-hero"><div class="wrap">
+  <p class="prx-k"><i></i>Free · 1:1 · Reviewed by Satyam</p>
+  <h1>Get your free 1:1 <em>profile evaluation.</em></h1>
+  <p class="prx-lead">Tell us about your background and goals. Satyam reads every profile himself and gets back to you with an honest read of where you stand, where to apply and what to fix first.</p>
+  <ul class="prx-chips"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free, no obligation</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Takes about two minutes</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>MBA, Master’s and undergraduate</li></ul>
+</div></section>
+
+<section class="ev prx-main"><div class="wrap prx-grid">
+  <aside class="prx-side">
+    <div class="prx-box">
+      <p class="prx-box-k">What you get</p>
+      <ul class="prx-get"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>An honest read of your strengths and gaps</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A realistic range of schools for your profile</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The one or two changes that would help most</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Clear next steps, whether or not we work together</li></ul>
+    </div>
+    <div class="prx-box prx-res" data-rv>
+      <p class="prx-box-k">Round 1 2026 results</p>
+      <div class="prx-rings">
+        <div class="prx-ring"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" style="--o:0"/></svg><div><b>$770K+</b></div><span>in merit scholarships received by our clients</span></div>
+        <div class="prx-ring"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" style="--o:0"/></svg><div><b>100%</b></div><span>of applicants admitted to a top-3 choice</span></div>
+        <div class="prx-ring"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" style="--o:0"/></svg><div><b>1:1</b></div><span>every call and edit is with Satyam</span></div>
+      </div>
+    </div>
+    <div class="prx-box">
+      <div class="prx-by"><span class="prx-by-m" aria-hidden="true">SS</span><div><b>Reviewed by Satyam Sharma</b><span>Founder, AdmitSage · Georgetown McDonough MBA ’29, Dean’s Fellow</span></div></div>
+      <p class="prx-q">“He called out the weak spots in my application right away, helped me present my real estate work properly, and stayed hands on through every draft.” <b>Harsh Agarwal</b>, HEC Paris and ESSEC</p>
+    </div>
+  </aside>
+  <div class="prx-form">
+    <div class="prx-form-h"><b>Your profile</b><span>5 short steps</span></div>
       <div class="ev-card" id="ev">
         <div class="ev-progress" aria-hidden="true"><i></i></div>
         <ol class="ev-dots" aria-hidden="true"><li class="on"><span>1</span><em>Path</em></li><li><span>2</span><em>Goals</em></li><li><span>3</span><em>Academics</em></li><li><span>4</span><em>Experience</em></li><li><span>5</span><em>Contact</em></li></ol>
@@ -194,34 +304,31 @@ html body#top main > section.pr-tx,html body#top main > section.pr-end,html body
           </div>
         </form>
       </div>
-      <p class="ev-fine">Free, no obligation, takes about two minutes. Your answers are sent straight to Satyam on WhatsApp and are not stored on this website.</p>
-    </div>
-
-    <aside class="ev-side">
-      <div class="ev-cred">
-        <p class="ev-cred-k">Reviewed personally by Satyam Sharma</p>
-        <p class="ev-cred-p">Every profile is read by Satyam himself, not a sales team or an algorithm.</p>
-        <dl class="ev-stats">
-          <div><dt>$770K+</dt><dd>in merit scholarships received by our clients in R1 2026</dd></div>
-          <div><dt>100%</dt><dd>of Round 1 2026 applicants admitted to a top-3 choice</dd></div>
-          <div><dt>1:1</dt><dd>every call, edit and mock interview is with Satyam</dd></div>
-        </dl>
-      </div>
-      <div class="ev-get">
-        <p class="ev-get-k">What you’ll get</p>
-        <ul>
-          <li>An honest read of your strengths and gaps</li>
-          <li>A realistic range of schools for your profile</li>
-          <li>The one or two changes that would help most</li>
-          <li>Clear next steps, whether or not we work together</li>
-        </ul>
-      </div>
-    </aside>
+    <p class="ev-fine">Your answers are sent straight to Satyam on WhatsApp and are not stored on this website.</p>
   </div>
-</section>
-
+</div></section>
 
 <section class="px-marq pr-logos"><div class="wrap"><p>Our clients have been admitted to</p></div><div class="px-marq-in"><div class="px-marq-tr"><img src="/logo-lbs.png" alt="London Business School" loading="lazy"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"><img src="/logo-hec.png" alt="HEC Paris" loading="lazy"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"><img src="/logo-imperial-v2.png" alt="Imperial Business School" loading="lazy"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"><img src="/logo-essec.png" alt="ESSEC" loading="lazy"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"><img src="/logo-nus.png" alt="National University of Singapore" loading="lazy"><img src="/logo-ie.png" alt="IE Business School" loading="lazy"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"><img src="/logo-insead-v2.png" alt="INSEAD" loading="lazy"><img src="/logo-lbs.png" alt="London Business School" loading="lazy"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"><img src="/logo-hec.png" alt="HEC Paris" loading="lazy"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"><img src="/logo-imperial-v2.png" alt="Imperial Business School" loading="lazy"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"><img src="/logo-essec.png" alt="ESSEC" loading="lazy"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"><img src="/logo-nus.png" alt="National University of Singapore" loading="lazy"><img src="/logo-ie.png" alt="IE Business School" loading="lazy"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"><img src="/logo-insead-v2.png" alt="INSEAD" loading="lazy"></div></div></section>
+
+<section class="prx-rep"><div class="wrap prx-rep-g">
+  <div>
+    <h2>What your evaluation covers</h2>
+    <p class="prx-rep-p">The same four areas admissions committees read. You get a clear view of each, not a generic score.</p>
+    <ol class="prx-dims"><li style="--d:0"><span>01</span><div><b>Academics</b><p>Grades, coursework and test scores, read against the programmes you are aiming for.</p></div></li><li style="--d:1"><span>02</span><div><b>Experience</b><p>The depth and direction of your work, internships and projects.</p></div></li><li style="--d:2"><span>03</span><div><b>Story and goals</b><p>Whether your goals are clear, credible and connected to your past.</p></div></li><li style="--d:3"><span>04</span><div><b>School fit</b><p>Which schools are ambitious, realistic and safe for your profile.</p></div></li></ol>
+  </div>
+  <div>
+    <div class="prx-sheet" data-rv>
+      <div class="prx-sh-top"><b>Profile evaluation</b><small>Sample · illustrative</small></div>
+      <div class="prx-bar"><div>Academics<em>Strong</em></div><span><i style="--w:82%"></i></span></div>
+      <div class="prx-bar"><div>Experience<em>Solid</em></div><span><i style="--w:70%"></i></span></div>
+      <div class="prx-bar"><div>Story and goals<em class="w">Needs focus</em></div><span><i style="--w:46%"></i></span></div>
+      <div class="prx-bar"><div>Test readiness<em>On track</em></div><span><i style="--w:64%"></i></span></div>
+      <div class="prx-tiers"><div><b>3</b><span>Ambitious</span></div><div><b>4</b><span>Realistic</span></div><div><b>2</b><span>Safe</span></div></div>
+      <div class="prx-note"><span>→</span><span><b>First thing to fix:</b> connect your work so far to one clear post-programme goal.</span></div>
+    </div>
+    <p class="prx-cap">An example of the read you get. Yours is written for your profile.</p>
+  </div>
+</div></section>
 
 <section class="pr-how"><div class="wrap">
   <div class="pr-head"><h2>What happens after you send it</h2><p>Three simple steps. No obligation at any point.</p></div>
@@ -240,11 +347,19 @@ html body#top main > section.pr-tx,html body#top main > section.pr-end,html body
   <p class="pr-more"><a class="sv-link" href="/testimonials.html">Read all testimonials <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
 </div></section>
 
-<section class="pr-end"><div class="wrap pr-end-in">
-  <div><h2>Rather talk first?</h2><p>Skip the form and book a free 15-minute call with Satyam directly.</p></div>
-  <div class="pr-end-btns"><a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/15min" target="_blank" rel="noopener">Book a free call</a><a class="sv-link" href="https://wa.me/919999443175" target="_blank" rel="noopener">Message on WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<section class="prx-faq"><div class="wrap">
+  <div class="prx-hd"><h2>Questions about the evaluation</h2><p>Anything else? <a class="sv-link" href="https://wa.me/919999443175?text=Hi%20Satyam%2C%20I%20have%20a%20question%20about%20the%20profile%20evaluation." target="_blank" rel="noopener">Ask Satyam on WhatsApp</a></p></div>
+  <div class="prq-list"><details class="prq" open><summary><span class="prq-n">01</span><span class="prq-t">Is the profile evaluation really free?</span><i aria-hidden="true"></i></summary><p>Yes. The evaluation and the 15-minute call that follows are free, with no obligation to work with us afterwards.</p></details><details class="prq"><summary><span class="prq-n">02</span><span class="prq-t">Who reviews my profile?</span><i aria-hidden="true"></i></summary><p>Satyam Sharma reviews every profile himself. There is no sales team and no automated score.</p></details><details class="prq"><summary><span class="prq-n">03</span><span class="prq-t">What do I need to share?</span><i aria-hidden="true"></i></summary><p>Your target path, academics, test scores if you have them, work experience and goals. It takes about two minutes, and anything you are unsure of can be left out.</p></details><details class="prq"><summary><span class="prq-n">04</span><span class="prq-t">Is my information stored?</span><i aria-hidden="true"></i></summary><p>No. Your answers are sent straight to Satyam on WhatsApp when you press send. Nothing is stored on this website.</p></details><details class="prq"><summary><span class="prq-n">05</span><span class="prq-t">What happens after I send it?</span><i aria-hidden="true"></i></summary><p>Satyam reads your profile and replies personally on WhatsApp. You can then book a free 15-minute call to go through it together.</p></details></div>
 </div></section>
 
+<section class="pr-end"><div class="wrap pr-end-in">
+  <div><h2>Rather talk first?</h2><p>Skip the form and book a free 15-minute call with Satyam directly.</p></div>
+  <div class="pr-end-btns"><a class="btn btn-wa" href="https://calendly.com/sharma-satyam0706/15min" target="_blank" rel="noopener">Book a free call</a><a class="pe-wa" href="https://wa.me/919999443175" target="_blank" rel="noopener"><span aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-wa"/></svg></span>Chat on WhatsApp</a></div>
+</div></section>
+
+<script>
+(function(){var r=matchMedia('(prefers-reduced-motion:reduce)').matches;var els=document.querySelectorAll('.prx-res,.prx-sheet');if(!('IntersectionObserver' in window)||r){[].forEach.call(els,function(e){e.classList.add('in')});return}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.3});[].forEach.call(els,function(e){io.observe(e)})})();
+</script>
 <script>
 (function(){
   var f=document.getElementById('ev-form');if(!f)return;
