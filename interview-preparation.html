@@ -64,12 +64,20 @@
 
 <section class="v3 v3-work"><div class="wrap">
   <div class="v3-head" data-rv><h2>What we work on</h2><p>Every part of the application, one-to-one. Use us end to end or only where you want a second pair of eyes.</p></div>
-  <ul class="g3" data-rv><li style="--d:0"><span class="g3-n">01</span><h3>Mock interviews</h3><p>Realistic practice sessions in each school’s format, with feedback after every round.</p></li><li style="--d:1"><span class="g3-n">02</span><h3>Your story bank</h3><p>A set of clear, specific examples you can adapt to any behavioral question.</p></li><li style="--d:2"><span class="g3-n">03</span><h3>Why this school</h3><p>A personal, specific answer to why this program, and why now.</p></li><li style="--d:3"><span class="g3-n">04</span><h3>Goals and fit</h3><p>Short- and long-term goals that hold up to follow-up questions.</p></li><li style="--d:4"><span class="g3-n">05</span><h3>Team-based and group formats</h3><p>Practice for group discussions where how you work with others matters.</p></li><li style="--d:5"><span class="g3-n">06</span><h3>Video interviews</h3><p>Practice for recorded questions with timers, and how to come across well on camera.</p></li><li style="--d:6"><span class="g3-n">07</span><h3>Questions for the interviewer</h3><p>Thoughtful questions that show you have done your homework.</p></li><li style="--d:7"><span class="g3-n">08</span><h3>After the interview</h3><p>Thank-you notes and next steps while you wait for a decision.</p></li></ul>
+  <ul class="g3" data-rv><li style="--d:0"><span class="g3-n">01</span><h3>Mock interviews</h3><p>Realistic practice sessions in each school’s format, with feedback after every round.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:1"><span class="g3-n">02</span><h3>Your story bank</h3><p>A set of clear, specific examples you can adapt to any behavioral question.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:2"><span class="g3-n">03</span><h3>Why this school</h3><p>A personal, specific answer to why this program, and why now.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:3"><span class="g3-n">04</span><h3>Goals and fit</h3><p>Short- and long-term goals that hold up to follow-up questions.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:4"><span class="g3-n">05</span><h3>Team-based and group formats</h3><p>Practice for group discussions where how you work with others matters.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:5"><span class="g3-n">06</span><h3>Video interviews</h3><p>Practice for recorded questions with timers, and how to come across well on camera.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:6"><span class="g3-n">07</span><h3>Questions for the interviewer</h3><p>Thoughtful questions that show you have done your homework.</p><i class="g3-bar" aria-hidden="true"></i></li><li style="--d:7"><span class="g3-n">08</span><h3>After the interview</h3><p>Thank-you notes and next steps while you wait for a decision.</p><i class="g3-bar" aria-hidden="true"></i></li></ul>
 </div></section>
+<script>
+(function(){var g=document.querySelector('.g3');if(!g)return;var li=[].slice.call(g.children),i=-1,t,on=false,r=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function step(){if(i>=0)li[i].classList.remove('lit');i=(i+1)%li.length;void li[i].offsetWidth;li[i].classList.add('lit')}
+function play(){clearInterval(t);if(r){li.forEach(function(x){x.classList.add('lit')});return}step();t=setInterval(step,2800)}
+g.addEventListener('mouseenter',function(){clearInterval(t);if(i>=0)li[i].classList.remove('lit')});g.addEventListener('mouseleave',function(){if(on)play()});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){on=e.isIntersecting;if(on)play();else clearInterval(t)})},{threshold:.25}).observe(g)}else play();})();
+</script>
+
 
 <section class="ugz ugz-who"><div class="wrap">
   <div class="ugz-hd" data-rv><h2>Most applicants start from one of these places</h2><p>Pick the one that sounds most like you. If none fit, a free evaluation will tell you where you stand.</p></div>
-  <ul class="pw" data-rv><li style="--d:0"><span class="pw-ic"><svg class="ugz-ic" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M3.4 6.8l8.6 6 8.6-6z"/><path d="M4.8 5.2h14.4a1.4 1.4 0 0 1 1.4 1.4v10.8a1.4 1.4 0 0 1-1.4 1.4H4.8a1.4 1.4 0 0 1-1.4-1.4V6.6a1.4 1.4 0 0 1 1.4-1.4z M3.6 6.6l8.4 6 8.4-6"/><path class="w" d="M16.4 15.2l1.4 1.4 2.8-2.8"/></svg></span><small>Profile 01</small><h3>Just got an invite</h3><p>You have an interview coming up and want to prepare properly in the time you have.</p><a href="/profile-review.html?path=MBA">This is me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--d:1"><span class="pw-ic"><svg class="ugz-ic" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M13 9.6h6.6a1.4 1.4 0 0 1 1.4 1.4v5.2a1.4 1.4 0 0 1-1.4 1.4h-1.2v2.6l-3-2.6H13a1.4 1.4 0 0 1-1.4-1.4V11a1.4 1.4 0 0 1 1.4-1.4z"/><path d="M4.4 3.6h9.2A1.4 1.4 0 0 1 15 5v5.4a1.4 1.4 0 0 1-1.4 1.4H8.2L5 14.4v-2.6h-.6A1.4 1.4 0 0 1 3 10.4V5a1.4 1.4 0 0 1 1.4-1.4z M13 9.6h6.6a1.4 1.4 0 0 1 1.4 1.4v5.2a1.4 1.4 0 0 1-1.4 1.4h-1.2v2.6l-3-2.6H13a1.4 1.4 0 0 1-1.4-1.4V11a1.4 1.4 0 0 1 1.4-1.4z M6.4 7.6h5.2"/></svg></span><small>Profile 02</small><h3>Nervous about interviews</h3><p>You know your story but worry about rambling, freezing or sounding rehearsed.</p><a href="/profile-review.html?path=MBA">This is me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--d:2"><span class="pw-ic"><svg class="ugz-ic" viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M3.4 6.6h11.2a1.4 1.4 0 0 1 1.4 1.4v8a1.4 1.4 0 0 1-1.4 1.4H3.4z"/><path d="M4.8 6.6h9.8A1.4 1.4 0 0 1 16 8v8a1.4 1.4 0 0 1-1.4 1.4H4.8A1.4 1.4 0 0 1 3.4 16V8a1.4 1.4 0 0 1 1.4-1.4z M16 10.4l4.6-2.6v8.4L16 13.6 M7.9 10.6a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0z M6.6 15.4c.6-1.3 1.7-2 3.1-2s2.5.7 3.1 2"/></svg></span><small>Profile 03</small><h3>Video or group formats</h3><p>You face recorded video questions, a team-based discussion or a blind interview and want to practise the format.</p><a href="/profile-review.html?path=MBA">This is me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul>
+  <ul class="pw" data-rv><li style="--d:0"><span class="pw-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect x="8" y="24" width="48" height="30" rx="3" fill="#CFEDEA" stroke="#0E1F31" stroke-width="1.6"/><rect x="16" y="8" width="32" height="32" rx="2.5" fill="#fff" stroke="#0E1F31" stroke-width="1.6"/><path d="M22 16h20M22 22h20M22 28h12" stroke="#9DCFD0" stroke-width="2" stroke-linecap="round"/><path d="M8 28l24 15 24-15v23a3 3 0 0 1-3 3H11a3 3 0 0 1-3-3z" fill="#008792" stroke="#0E1F31" stroke-width="1.6" stroke-linejoin="round"/><circle cx="32" cy="44" r="4" fill="#F2A93B" stroke="#0E1F31" stroke-width="1.2"/></svg></span><small>Profile 01</small><h3>Just got an invite</h3><p>You have an interview coming up and want to prepare properly in the time you have.</p><a href="/profile-review.html?path=MBA">This is me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--d:1"><span class="pw-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 10h28a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H22l-7 6v-6h-5a4 4 0 0 1-4-4V14a4 4 0 0 1 4-4z" fill="#008792" stroke="#0E1F31" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 18h20M13 24h12" stroke="#fff" stroke-width="2" stroke-linecap="round"/><path d="M28 28h24a4 4 0 0 1 4 4v13a4 4 0 0 1-4 4h-3v6l-7-6H28a4 4 0 0 1-4-4V32a4 4 0 0 1 4-4z" fill="#fff" stroke="#0E1F31" stroke-width="1.6" stroke-linejoin="round"/><circle cx="33" cy="38.5" r="2.2" fill="#5FD3C8"/><circle cx="40" cy="38.5" r="2.2" fill="#5FD3C8"/><circle cx="47" cy="38.5" r="2.2" fill="#F2A93B"/></svg></span><small>Profile 02</small><h3>Nervous about interviews</h3><p>You know your story but worry about rambling, freezing or sounding rehearsed.</p><a href="/profile-review.html?path=MBA">This is me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li style="--d:2"><span class="pw-ic"><svg class="ill" viewBox="0 0 64 64" aria-hidden="true"><rect x="11" y="10" width="42" height="30" rx="3.5" fill="#0E1F31" stroke="#0E1F31" stroke-width="1.6"/><rect x="14.5" y="13.5" width="35" height="23" rx="1.5" fill="#CFEDEA"/><circle cx="32" cy="22" r="4.6" fill="#008792"/><path d="M23.5 36.5c1.6-5 4.6-7.5 8.5-7.5s6.9 2.5 8.5 7.5" fill="#008792"/><path d="M5 44h54l-4 7H9z" fill="#E3F1F2" stroke="#0E1F31" stroke-width="1.6" stroke-linejoin="round"/><circle cx="45" cy="17.5" r="2" fill="#F2A93B"/></svg></span><small>Profile 03</small><h3>Video or group formats</h3><p>You face recorded video questions, a team-based discussion or a blind interview and want to practise the format.</p><a href="/profile-review.html?path=MBA">This is me <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul>
 </div></section>
 
 <section class="ugz ugz-appr"><div class="wrap">
@@ -93,6 +101,20 @@ body#top main section.v3-who{background:#F4F9F9!important}
 .g3-n{display:block;font-size:13px;font-weight:600;color:#008792;margin-bottom:40px;transition:color .4s}
 .g3 h3{font-size:19px;font-weight:600;line-height:1.3;margin:0 0 10px;color:#0E1F31;transition:color .4s}
 .g3 p{margin:0;font-size:15px;line-height:1.6;color:#4b5b66;text-align:left;transition:color .4s}
+.g3 li{background:#fff;transition:color .4s,background .6s}
+.g3 li::after{content:"";position:absolute;z-index:-1;width:240px;height:240px;border-radius:50%;background:radial-gradient(closest-side,rgba(95,211,200,.38),transparent);right:-90px;top:-90px;opacity:0;transition:opacity .7s;animation:g3d 6s ease-in-out infinite alternate;pointer-events:none}
+@keyframes g3d{to{transform:translate(-60px,70px) scale(1.15)}}
+.g3 li.lit{background:#F4F9F9}
+.g3 li.lit::after{opacity:1}
+.g3-n{display:inline-grid!important;place-items:center;min-width:40px;height:40px;padding:0 8px;border-radius:12px;background:#E3F1F2;transition:background .5s,color .5s,transform .5s cubic-bezier(.22,1,.36,1)!important}
+.g3 li.lit .g3-n{background:#008792;color:#fff;transform:scale(1.08) rotate(-4deg)}
+.g3 li.lit h3{color:#00515A}
+.g3-bar{position:absolute;left:0;bottom:0;height:3px;width:0;background:linear-gradient(90deg,#008792,#5FD3C8)}
+.g3 li.lit .g3-bar{animation:g3b 2.8s linear forwards}
+@keyframes g3b{to{width:100%}}
+.g3 li:hover .g3-n{background:rgba(255,255,255,.14)}
+.g3 li:hover::after{opacity:0}
+@media (prefers-reduced-motion:reduce){.g3 li::after{animation:none}.g3 li.lit .g3-bar{animation:none;width:100%}}
 .g3 li:hover .g3-n{color:#9DEBE3}.g3 li:hover h3{color:#fff}.g3 li:hover p{color:#D5F0F1}
 .p3{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .p3 li{display:flex;flex-direction:column;background:#fff;border-radius:22px;padding:36px 32px 32px;border:1px solid #E1ECED;transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s}
@@ -283,6 +305,10 @@ main section.ugz-hero::before{content:"";position:absolute;left:0;right:0;top:0;
 .ugz-st.on .ugz-ic .w{fill:#008792}
 .ugz-node{background:#F4F9F9!important}
 .ugz-st.on .ugz-node{background:#008792!important}
+.ugz-tiles li{transition:transform .35s,box-shadow .35s,background .6s}
+.ugz-tiles li.lit{background:#F4F9F9;box-shadow:0 20px 44px -24px rgba(0,81,90,.35)}
+.ugz-tiles li.lit::after{width:calc(100% - 48px);background:linear-gradient(90deg,#008792,#5FD3C8);transition:width 2.6s linear}
+.ugz-tiles li.lit small{background:#008792;color:#fff}
 /* countries */
 main section.ugz-ct .ct2-panel{background:#fff}
 /* roadmap */
@@ -310,6 +336,8 @@ main section.ugz-ct .ct2-panel{background:#fff}
 .ugz-prom li{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #E3F1F2;border-radius:16px;padding:20px}
 .ugz-prom .ugz-ti{width:46px;height:46px;margin:0;flex:none;border-radius:12px}
 .ugz-prom .ugz-ti svg{width:22px;height:22px}
+.ugz-prom .ugz-ill{width:64px!important;height:64px!important;border-radius:16px!important;background:linear-gradient(160deg,#F4F9F9,#E3F1F2)!important;border:1px solid #DCEFF0}
+.ugz-prom .ugz-ill .ill{width:46px!important;height:46px!important}
 .ugz-prom b{display:block;font-size:16.5px;color:#0E1F31;margin-bottom:4px}
 .ugz-prom div>span{display:block;font-size:14.5px;line-height:1.55;color:#5b6b75}
 .ugz-par{background:linear-gradient(135deg,#006B73,#00515A 55%,#003F45);border-radius:16px;padding:22px 24px;color:#fff}
@@ -371,6 +399,11 @@ main section.ugz-end{padding:40px 0 104px!important}
 @media (max-width:560px){.ugz-rd{grid-template-columns:1fr}}
 </style>
 <script>
+(function(){var g=document.querySelector('.ugz-tiles');if(!g)return;var li=[].slice.call(g.children),i=-1,t,on=false;if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+function step(){if(i>=0)li[i].classList.remove('lit');i=(i+1)%li.length;void li[i].offsetWidth;li[i].classList.add('lit')}
+function play(){clearInterval(t);step();t=setInterval(step,2800)}
+g.addEventListener('mouseenter',function(){clearInterval(t);if(i>=0)li[i].classList.remove('lit')});g.addEventListener('mouseleave',function(){if(on)play()});
+if('IntersectionObserver' in window){new IntersectionObserver(function(es){es.forEach(function(e){on=e.isIntersecting;if(on)play();else clearInterval(t)})},{threshold:.25}).observe(g)}else play();})();
 (function(){var ol=document.querySelector('.ugz-path');if(!ol)return;var st=[].slice.call(ol.querySelectorAll('.ugz-st'));
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px'});st.forEach(function(s){io.observe(s)})}else st.forEach(function(s){s.classList.add('in')});
 var tick=false;function upd(){tick=false;var r=ol.getBoundingClientRect(),mid=innerHeight*.6,h=Math.max(0,Math.min(r.height-60,mid-r.top-30));ol.style.setProperty('--fill',h+'px');
@@ -388,14 +421,16 @@ html body#top main > section.ugz-who{background:#F4F9F9!important}
 .pw li::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(135deg,#006B73,#00515A 55%,#003F45);opacity:0;transition:opacity .4s}
 .pw li:hover{transform:translateY(-4px);box-shadow:0 20px 44px rgba(0,81,90,.16);border-color:transparent}
 .pw li:hover::before{opacity:1}
-.pw-ic{display:grid;place-items:center;width:60px;height:60px;border-radius:16px;background:#F4F9F9;color:#008792;margin-bottom:22px;transition:background .4s,color .4s}
+.pw-ic{display:grid;place-items:center;width:78px;height:78px;border-radius:20px;background:linear-gradient(160deg,#F4F9F9,#E3F1F2);border:1px solid #DCEFF0;margin-bottom:22px;transition:transform .4s cubic-bezier(.22,1,.36,1)}
+.pw-ic .ill{width:58px!important;height:58px!important}
+.pw li:hover .pw-ic{transform:translateY(-3px) rotate(-3deg)}
 .pw-ic .ugz-ic{width:30px;height:30px}
 .pw small{font-size:12.5px;font-weight:600;color:#008792;margin-bottom:8px;transition:color .4s}
 .pw h3{font-size:20px;margin:0 0 10px;color:#0E1F31;text-align:left;transition:color .4s}
 .pw p{font-size:15px;line-height:1.65;color:#5b6b75;margin:0 0 22px;flex:1;transition:color .4s}
 .pw a{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;font-weight:600;color:#008792;text-decoration:none;transition:color .4s}
 .pw a svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
-.pw li:hover .pw-ic{background:rgba(255,255,255,.12);color:#9DEBE3}
+.pw li:hover .pw-ic{background:#fff;border-color:#fff}
 .pw li:hover .pw-ic .f{fill:rgba(255,255,255,.18)}
 .pw li:hover small{color:#9DEBE3}
 .pw li:hover h3,.pw li:hover a{color:#fff}
