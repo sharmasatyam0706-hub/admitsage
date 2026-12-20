@@ -199,6 +199,46 @@ main section.prx-faq{padding:88px 0!important;border-top:1px solid #EEF5F5}
 .pe-wa span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#25D366}
 .pe-wa svg{width:16px;height:16px;fill:#fff}
 .pe-wa svg *{fill:#fff!important}
+.prx-card{background:#fff;border:1px solid #E3F1F2;border-radius:22px;overflow:hidden;box-shadow:0 30px 70px -50px rgba(0,81,90,.35)}
+.prx-card-top{padding:28px 28px 24px}
+.prx-card .prx-res{border-radius:0;padding:24px 24px 22px}
+.prx-side{display:block!important}
+.prx-grid{align-items:center!important}
+html body#top main > section.cv{background:#F4F9F9!important;padding:96px 0!important}
+.cv-g{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:28px;align-items:stretch;max-width:1080px;margin:0 auto}
+.cv-tabs{display:grid;gap:10px;align-content:start}
+.cv-t{position:relative;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;text-align:left;width:100%;background:#fff;border:1px solid #E3F1F2;border-radius:16px;padding:18px 20px;cursor:pointer;overflow:hidden;font:inherit;color:inherit;transition:border-color .3s,box-shadow .3s,transform .3s}
+.cv-t:hover{border-color:#BFE3E4;transform:translateX(3px)}
+.cv-n{display:grid;place-items:center;width:44px;height:44px;border-radius:12px;background:#F4F9F9;color:#008792;font-size:14px;font-weight:600;transition:background .3s,color .3s}
+.cv-tt b{display:block;font-size:17px;color:#0E1F31}
+.cv-tt small{display:block;font-size:13.5px;color:#5b6b75;margin-top:2px}
+.cv-t.on{border-color:#008792;box-shadow:0 18px 40px -26px rgba(0,81,90,.5)}
+.cv-t.on .cv-n{background:#008792;color:#fff}
+.cv-bar{position:absolute;left:0;right:0;bottom:0;height:3px}
+.cv-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#008792,#5FD3C8)}
+.cv-g.run .cv-t.on .cv-bar i{animation:cvb 6s linear forwards}
+@keyframes cvb{to{width:100%}}
+.cv-panel{position:relative;background:linear-gradient(135deg,#006B73,#00515A 55%,#003F45);border-radius:22px;padding:36px;color:#fff;overflow:hidden}
+.cv-panel::after{content:"";position:absolute;right:-120px;top:-140px;width:340px;height:340px;border-radius:50%;background:radial-gradient(closest-side,rgba(95,211,200,.28),transparent);pointer-events:none}
+.cv-p{position:relative;z-index:1;animation:cvin .5s cubic-bezier(.22,1,.36,1)}
+.cv-p[hidden]{display:none!important}
+@keyframes cvin{from{opacity:0;transform:translateY(10px)}}
+.cv-ph{display:flex;align-items:center;gap:16px;padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid rgba(255,255,255,.14)}
+.cv-ic{display:grid;place-items:center;width:58px;height:58px;border-radius:16px;background:rgba(255,255,255,.1);color:#9DEBE3;flex:none}
+.cv-ic svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.cv-ic .f{fill:rgba(157,235,227,.18);stroke:none}
+.cv-ph small{display:block;font-size:12.5px;font-weight:600;color:#9DEBE3}
+.cv-ph h3{font-size:26px;margin:2px 0 0;color:#fff!important;text-align:left}
+.cv-cols{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.cv-k{font-size:13px!important;font-weight:600;color:#9DEBE3!important;margin:0 0 12px!important;text-align:left!important}
+.cv-cols ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cv-cols li{position:relative;padding-left:22px;font-size:15px;line-height:1.55;color:#E6F6F5!important}
+.cv-cols li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:2px;background:#5FD3C8}
+.cv-qa li{padding:12px 14px 12px 36px;background:rgba(255,255,255,.08);border-radius:12px;color:#fff!important}
+.cv-qa li::before{content:"?";left:14px;top:12px;width:auto;height:auto;background:none;color:#5FD3C8;font-weight:700}
+@media (prefers-reduced-motion:reduce){.cv-g.run .cv-t.on .cv-bar i{animation:none;width:100%}.cv-p{animation:none}}
+@media (max-width:960px){.cv-g{grid-template-columns:1fr}.cv-tabs{grid-template-columns:1fr 1fr}.cv-tt small{display:none}}
+@media (max-width:600px){html body#top main > section.cv{padding:64px 0!important}.cv-t{padding:14px;grid-template-columns:36px 1fr;gap:10px}.cv-n{width:36px;height:36px}.cv-tt b{font-size:15px}.cv-panel{padding:24px}.cv-cols{grid-template-columns:1fr;gap:22px}.cv-ph h3{font-size:22px}}
 </style>
 
 <section class="prx-hero"><div class="wrap">
@@ -210,21 +250,19 @@ main section.prx-faq{padding:88px 0!important;border-top:1px solid #EEF5F5}
 
 <section class="ev prx-main"><div class="wrap prx-grid">
   <aside class="prx-side">
-    <div class="prx-box">
+    <div class="prx-card">
+      <div class="prx-card-top">
       <p class="prx-box-k">What you get</p>
       <ul class="prx-get"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>An honest read of your strengths and gaps</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>A realistic range of schools for your profile</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>The one or two changes that would help most</li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Clear next steps, whether or not we work together</li></ul>
-    </div>
-    <div class="prx-box prx-res" data-rv>
+      </div>
+      <div class="prx-res" data-rv>
       <p class="prx-box-k">Round 1 2026 results</p>
       <div class="prx-rings">
         <div class="prx-ring"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" style="--o:0"/></svg><div><b>$770K+</b></div><span>in merit scholarships received by our clients</span></div>
         <div class="prx-ring"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" style="--o:0"/></svg><div><b>100%</b></div><span>of applicants admitted to a top-3 choice</span></div>
         <div class="prx-ring"><svg viewBox="0 0 84 84" aria-hidden="true"><circle class="bg" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36" style="--o:0"/></svg><div><b>1:1</b></div><span>every call and edit is with Satyam</span></div>
       </div>
-    </div>
-    <div class="prx-box">
-      <div class="prx-by"><span class="prx-by-m" aria-hidden="true">SS</span><div><b>Reviewed by Satyam Sharma</b><span>Founder, AdmitSage · Georgetown McDonough MBA ’29, Dean’s Fellow</span></div></div>
-      <p class="prx-q">“He called out the weak spots in my application right away, helped me present my real estate work properly, and stayed hands on through every draft.” <b>Harsh Agarwal</b>, HEC Paris and ESSEC</p>
+      </div>
     </div>
   </aside>
   <div class="prx-form">
@@ -310,33 +348,14 @@ main section.prx-faq{padding:88px 0!important;border-top:1px solid #EEF5F5}
 
 <section class="px-marq pr-logos"><div class="wrap"><p>Our clients have been admitted to</p></div><div class="px-marq-in"><div class="px-marq-tr"><img src="/logo-lbs.png" alt="London Business School" loading="lazy"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"><img src="/logo-hec.png" alt="HEC Paris" loading="lazy"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"><img src="/logo-imperial-v2.png" alt="Imperial Business School" loading="lazy"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"><img src="/logo-essec.png" alt="ESSEC" loading="lazy"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"><img src="/logo-nus.png" alt="National University of Singapore" loading="lazy"><img src="/logo-ie.png" alt="IE Business School" loading="lazy"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"><img src="/logo-insead-v2.png" alt="INSEAD" loading="lazy"><img src="/logo-lbs.png" alt="London Business School" loading="lazy"><img src="/logo-cornell.png" alt="Cornell Johnson" loading="lazy"><img src="/logo-hec.png" alt="HEC Paris" loading="lazy"><img src="/logo-tepper.png" alt="Carnegie Mellon Tepper" loading="lazy"><img src="/logo-imperial-v2.png" alt="Imperial Business School" loading="lazy"><img src="/logo-marshall.png" alt="USC Marshall" loading="lazy"><img src="/logo-essec.png" alt="ESSEC" loading="lazy"><img src="/logo-mcdonough.png" alt="Georgetown McDonough" loading="lazy"><img src="/logo-nus.png" alt="National University of Singapore" loading="lazy"><img src="/logo-ie.png" alt="IE Business School" loading="lazy"><img src="/logo-warwick.png" alt="Warwick Business School" loading="lazy"><img src="/logo-kenan-flagler.png" alt="UNC Kenan-Flagler" loading="lazy"><img src="/logo-simon.png" alt="Rochester Simon" loading="lazy"><img src="/logo-insead-v2.png" alt="INSEAD" loading="lazy"></div></div></section>
 
-<section class="prx-rep"><div class="wrap prx-rep-g">
-  <div>
-    <h2>What your evaluation covers</h2>
-    <p class="prx-rep-p">The same four areas admissions committees read. You get a clear view of each, not a generic score.</p>
-    <ol class="prx-dims"><li style="--d:0"><span>01</span><div><b>Academics</b><p>Grades, coursework and test scores, read against the programmes you are aiming for.</p></div></li><li style="--d:1"><span>02</span><div><b>Experience</b><p>The depth and direction of your work, internships and projects.</p></div></li><li style="--d:2"><span>03</span><div><b>Story and goals</b><p>Whether your goals are clear, credible and connected to your past.</p></div></li><li style="--d:3"><span>04</span><div><b>School fit</b><p>Which schools are ambitious, realistic and safe for your profile.</p></div></li></ol>
-  </div>
-  <div>
-    <div class="prx-sheet" data-rv>
-      <div class="prx-sh-top"><b>Profile evaluation</b><small>Sample · illustrative</small></div>
-      <div class="prx-bar"><div>Academics<em>Strong</em></div><span><i style="--w:82%"></i></span></div>
-      <div class="prx-bar"><div>Experience<em>Solid</em></div><span><i style="--w:70%"></i></span></div>
-      <div class="prx-bar"><div>Story and goals<em class="w">Needs focus</em></div><span><i style="--w:46%"></i></span></div>
-      <div class="prx-bar"><div>Test readiness<em>On track</em></div><span><i style="--w:64%"></i></span></div>
-      <div class="prx-tiers"><div><b>3</b><span>Ambitious</span></div><div><b>4</b><span>Realistic</span></div><div><b>2</b><span>Safe</span></div></div>
-      <div class="prx-note"><span>→</span><span><b>First thing to fix:</b> connect your work so far to one clear post-programme goal.</span></div>
-    </div>
-    <p class="prx-cap">An example of the read you get. Yours is written for your profile.</p>
-  </div>
-</div></section>
 
-<section class="pr-how"><div class="wrap">
-  <div class="pr-head"><h2>What happens after you send it</h2><p>Three simple steps. No obligation at any point.</p></div>
-  <ol class="pr-steps">
-    <li><span>1</span><h3>You share your profile</h3><p>Two minutes, five short steps. Your answers go straight to Satyam on WhatsApp.</p></li>
-    <li><span>2</span><h3>Satyam reviews it</h3><p>He reads your background against the schools and programmes you are aiming for.</p></li>
-    <li><span>3</span><h3>A free 15-minute call</h3><p>An honest read of where you stand, realistic schools and the first thing to fix.</p></li>
-  </ol>
+
+<section class="cv"><div class="wrap">
+  <div class="prx-hd"><h2>What your evaluation covers</h2><p>The same four areas admissions committees read. You get a clear view of each, not a generic score.</p></div>
+  <div class="cv-g">
+    <div class="cv-tabs" role="tablist" aria-label="Evaluation areas"><button type="button" role="tab" class="cv-t on" aria-selected="true" data-i="0"><span class="cv-n">01</span><span class="cv-tt"><b>Academics</b><small>Grades, tests and readiness</small></span><i class="cv-bar"><i></i></i></button><button type="button" role="tab" class="cv-t" aria-selected="false" data-i="1"><span class="cv-n">02</span><span class="cv-tt"><b>Experience</b><small>Work, impact and leadership</small></span><i class="cv-bar"><i></i></i></button><button type="button" role="tab" class="cv-t" aria-selected="false" data-i="2"><span class="cv-n">03</span><span class="cv-tt"><b>Story and goals</b><small>Why this, why now</small></span><i class="cv-bar"><i></i></i></button><button type="button" role="tab" class="cv-t" aria-selected="false" data-i="3"><span class="cv-n">04</span><span class="cv-tt"><b>School fit</b><small>Where you should apply</small></span><i class="cv-bar"><i></i></i></button></div>
+    <div class="cv-panel"><div class="cv-p" data-i="0"><div class="cv-ph"><span class="cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M4 6.5l8-3.5 8 3.5-8 3.5z"/><path d="M4 6.5l8-3.5 8 3.5-8 3.5z M7 8v5c1.6 1.4 3.3 2 5 2s3.4-.6 5-2V8 M20 6.5V12 M7 19h10 M9 21h6"/></svg></span><div><small>Area 01</small><h3>Academics</h3></div></div><div class="cv-cols"><div><p class="cv-k">What Satyam looks at</p><ul><li>Your GPA and the rigour of your coursework</li><li>GMAT, GRE, SAT or English scores, and whether a retake is worth it</li><li>How ready you are for a quantitative programme</li></ul></div><div class="cv-qa"><p class="cv-k">Questions you get answered</p><ul><li>Is my score competitive for my target schools?</li><li>Should I retake, or spend that time elsewhere?</li></ul></div></div></div><div class="cv-p" data-i="1" hidden><div class="cv-ph"><span class="cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect class="f" x="3.5" y="7.5" width="17" height="12.5" rx="2"/><path d="M5.1 7.5h13.8a1.6 1.6 0 0 1 1.6 1.6v9.3a1.6 1.6 0 0 1-1.6 1.6H5.1a1.6 1.6 0 0 1-1.6-1.6V9.1a1.6 1.6 0 0 1 1.6-1.6z M9 7.5V5.6A1.6 1.6 0 0 1 10.6 4h2.8A1.6 1.6 0 0 1 15 5.6v1.9 M3.5 12.5h17"/></svg></span><div><small>Area 02</small><h3>Experience</h3></div></div><div class="cv-cols"><div><p class="cv-k">What Satyam looks at</p><ul><li>How your roles and responsibility have grown</li><li>Impact you can show with real outcomes</li><li>Leadership in and outside work</li></ul></div><div class="cv-qa"><p class="cv-k">Questions you get answered</p><ul><li>Is my experience strong enough to apply now?</li><li>What in my background will stand out?</li></ul></div></div></div><div class="cv-p" data-i="2" hidden><div class="cv-ph"><span class="cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M5 3.8h9l5 5v11.4H5z"/><path d="M14 3.8H5v16.4h14V8.8z M14 3.8v5h5 M8 12.5h8 M8 16h5"/></svg></span><div><small>Area 03</small><h3>Story and goals</h3></div></div><div class="cv-cols"><div><p class="cv-k">What Satyam looks at</p><ul><li>How clear and specific your short- and long-term goals are</li><li>How your past choices connect to where you want to go</li><li>Why this programme, and why now</li></ul></div><div class="cv-qa"><p class="cv-k">Questions you get answered</p><ul><li>Is my career goal believable to an admissions committee?</li><li>What is the one story my application should tell?</li></ul></div></div></div><div class="cv-p" data-i="3" hidden><div class="cv-ph"><span class="cv-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="f" d="M12 3a6 6 0 0 0-6 6c0 4.5 6 11 6 11s6-6.5 6-11a6 6 0 0 0-6-6z"/><path d="M12 3a6 6 0 0 0-6 6c0 4.5 6 11 6 11s6-6.5 6-11a6 6 0 0 0-6-6z M9.6 9l1.7 1.7 3.1-3.2"/></svg></span><div><small>Area 04</small><h3>School fit</h3></div></div><div class="cv-cols"><div><p class="cv-k">What Satyam looks at</p><ul><li>A balanced list of ambitious, realistic and safe schools</li><li>The right countries, formats and intakes for you</li><li>Where your profile has the best chance of standing out</li></ul></div><div class="cv-qa"><p class="cv-k">Questions you get answered</p><ul><li>Where should I apply, and how many schools?</li><li>Which schools are a stretch, and which are a good bet?</li></ul></div></div></div></div>
+  </div>
 </div></section>
 
 <section class="pr-tx"><div class="wrap">
@@ -409,6 +428,13 @@ document.querySelector('.qs-prev').addEventListener('click',function(){step(-1);
 var reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,timer,paused=false;function play(){clearInterval(timer);if(reduce)return;timer=setInterval(function(){if(!paused)step(1)},5000)}function hold(){clearInterval(timer);setTimeout(play,8000)}
 t.addEventListener('mouseenter',function(){paused=true});t.addEventListener('mouseleave',function(){paused=false});t.addEventListener('touchstart',function(){hold()},{passive:true});
 t.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();step(1);hold()}if(e.key==='ArrowLeft'){e.preventDefault();step(-1);hold()}});play();})();
+</script>
+<script>
+(function(){var g=document.querySelector('.cv-g');if(!g)return;var t=[].slice.call(g.querySelectorAll('.cv-t')),p=[].slice.call(g.querySelectorAll('.cv-p')),i=0,timer,held=false,r=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function go(k){i=k;t.forEach(function(b,j){b.classList.toggle('on',j===k);b.setAttribute('aria-selected',j===k?'true':'false')});p.forEach(function(x,j){x.hidden=j!==k})}
+function play(){clearInterval(timer);if(r||held)return;g.classList.add('run');timer=setInterval(function(){go((i+1)%t.length);var b=t[i].querySelector('.cv-bar i');b.style.animation='none';b.offsetWidth;b.style.animation=''},6000)}
+t.forEach(function(b,j){b.addEventListener('click',function(){held=true;g.classList.remove('run');clearInterval(timer);go(j)})});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)play();else clearInterval(timer)})},{threshold:.3});io.observe(g)}else play();})();
 </script>
 
 </main>
