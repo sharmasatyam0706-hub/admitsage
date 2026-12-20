@@ -227,8 +227,6 @@ body#top main section.px-who2 .w2-panels{min-height:300px}
 b.forEach(function(x,i){x.addEventListener('click',function(){b.forEach(function(y,j){y.classList.toggle('on',i===j);y.setAttribute('aria-selected',i===j?'true':'false');p[j].hidden=i!==j})})});})();
 </script>
 <style>
-@media (max-width:640px){body#top main section.cth{padding:32px 0 48px!important}.cth-form .cx-form{padding:22px}.cth-act{padding:14px;gap:12px}}
-
 .qs{margin-top:8px}
 .qs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:20px}
 .qs-head h2{font-size:clamp(22px,2.6vw,28px);margin:0;text-align:left;letter-spacing:-.01em}
@@ -245,6 +243,10 @@ b.forEach(function(x,i){x.addEventListener('click',function(){b.forEach(function
 .qs-track figcaption img,.qs-ini{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:center 22%;filter:none!important;flex:none}
 .qs-ini{display:grid;place-items:center;background:#E3F1F2;color:#008792;font-weight:600}
 .qs-track figcaption b{display:block;font-size:14.5px;color:#0E1F31;font-weight:600}
+@media (max-width:980px){.qs-track figure{flex-basis:calc((100% - 20px)/2)}}
+@media (max-width:640px){.qs-track figure{flex-basis:86%}}
+.qs-head{flex-direction:column;align-items:center!important;text-align:center}
+.qs-head h2,.ct-steps h2,.ct-proof-k{text-align:center!important}
 .qs-head{flex-direction:column;align-items:center!important;text-align:center}
 .qs-head h2{text-align:center!important}
 .qs{min-width:0;max-width:100%;overflow:hidden}
