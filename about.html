@@ -104,6 +104,55 @@ var chs=[].slice.call(document.querySelectorAll('.st2-ch')),nav=[].slice.call(do
 })();
 </script>
 
+<section class="block adv" id="advisors">
+  <style>
+  .adv-grid{list-style:none;margin:0 auto;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,310px));justify-content:center;gap:28px}
+  .adv-card{position:relative;aspect-ratio:3/4;border-radius:18px;overflow:hidden;background:linear-gradient(180deg,#e6f5f6,#cfe9eb);box-shadow:0 24px 48px -30px rgba(14,31,49,.45)}
+  .adv-ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+  .adv-panel{position:absolute;left:12px;right:12px;bottom:12px;background:#008792;color:#fff;border-radius:12px;padding:16px 18px}
+  .adv-panel h3{margin:0;font:600 19px/1.25 "Poppins",sans-serif;color:#fff}
+  .adv-role{margin:4px 0 0;font:400 13.5px/1.45 "Poppins",sans-serif;color:#e4f9fb}
+  .adv-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
+  .adv-more>div{overflow:hidden}
+  .adv-card:hover .adv-more,.adv-card:focus-within .adv-more{grid-template-rows:1fr}
+  .adv-bio{margin:10px 0 0;padding-top:10px;border-top:1px solid rgba(255,255,255,.25);font-size:13px;line-height:1.55;color:#e4f9fb}
+  .adv-links{margin:10px 0 0;font:600 12.5px/1 "Poppins",sans-serif}
+  .adv-links a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.5);padding-bottom:2px}
+  .adv-links a:hover,.adv-links a:focus-visible{border-color:#fff}
+  .adv-note{max-width:760px;margin:26px auto 0;text-align:center;font-size:13.5px;color:#5e5e5e}
+  @media (hover:none){.adv-more{grid-template-rows:1fr}}
+  @media (max-width:760px){.adv-grid{grid-template-columns:minmax(0,340px);gap:24px}.adv-card{aspect-ratio:auto;display:flex;flex-direction:column;background:#e6f5f6}.adv-ph{position:relative;inset:auto;height:auto;aspect-ratio:1/1}.adv-panel{position:relative;left:auto;right:auto;bottom:auto;margin:-48px 12px 12px}.adv-more{grid-template-rows:1fr}}
+  @media (prefers-reduced-motion:reduce){.adv-more{transition:none}}
+  </style>
+  <div class="wrap">
+    <div class="sec-head"><h2>The people who advise <span class="hl">AdmitSage.</span></h2></div>
+    <ul class="adv-grid">
+      <li class="adv-card">
+        <img class="adv-ph" src="/anupam-satyasheel.webp" alt="Anupam Satyasheel" width="531" height="644" loading="lazy" decoding="async">
+        <div class="adv-panel">
+          <h3>Anupam Satyasheel</h3>
+          <p class="adv-role">NYU Stern MBA · Founder &amp; CEO, Occams Advisory</p>
+          <div class="adv-more"><div>
+            <p class="adv-bio">Former Wall Street executive at Barclays and Bank of America Merrill Lynch.</p>
+            <p class="adv-links"><a href="https://www.linkedin.com/in/anupamsatyasheel/" target="_blank" rel="noopener">LinkedIn</a></p>
+          </div></div>
+        </div>
+      </li>
+      <li class="adv-card" tabindex="0">
+        <img class="adv-ph" src="/len-rodman.webp" alt="Len Rodman" width="447" height="447" loading="lazy" decoding="async">
+        <div class="adv-panel">
+          <h3>Len Rodman</h3>
+          <p class="adv-role">NYU Stern MBA ’06 · Portfolio Manager, Rothschild Capital Partners</p>
+          <div class="adv-more"><div>
+            <p class="adv-bio">Has managed equity portfolios at the New York investment firm since 2011.</p>
+          </div></div>
+        </div>
+      </li>
+    </ul>
+    <p class="adv-note">Your application stays one-to-one with Satyam. Our advisors don’t work on client applications.</p>
+  </div>
+</section>
+
 <section class="block testimonials ts" id="voices">
   <div class="wrap">
     <h2>What our clients <span class="hl">say</span></h2>
